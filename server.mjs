@@ -177,6 +177,8 @@ function send(req, res, status, body, type = 'application/json; charset=utf-8', 
 function serve() {
   const db = openDb();
   const page = readFileSync(file('index.html'));
+  // Visitor statistics (analytics.js), served from this origin so the page loads no other company's script.
+  const scripts = { '/analytics.js': readFileSync(file('analytics.js')), '/vendor/posthog/posthog.js': readFileSync(file('vendor/posthog/posthog.js')) };
   const facetsJson = JSON.stringify(facets(db));
   const CACHE = 'public, max-age=300';
   createServer(async (req, res) => {
@@ -195,6 +197,7 @@ function serve() {
       }
       if (req.method !== 'GET' && req.method !== 'HEAD') { res.writeHead(405, { allow: 'GET' }).end(); return; }
       if (url.pathname === '/') return send(req, res, 200, page, 'text/html; charset=utf-8', 'no-cache');
+      if (scripts[url.pathname]) return send(req, res, 200, scripts[url.pathname], 'text/javascript; charset=utf-8', CACHE);
       if (url.pathname === '/api/shops') return json(search(db, Object.fromEntries(url.searchParams)), CACHE);
       if (url.pathname === '/api/facets') return send(req, res, 200, facetsJson, undefined, CACHE);
       if (url.pathname.startsWith('/api/shops/')) {
