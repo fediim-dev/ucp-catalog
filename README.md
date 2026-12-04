@@ -20,6 +20,7 @@ Written with Node 25. No dependencies.
 | `GET /api/shops?q=&country=&capability=…&limit=&cursor=` | One page of matching domains: `{ total, items, nextCursor }`. Filters: `type region country category platform delivery version list capability transport paymentHandler`; `limit` 1–100, default 20; pass `nextCursor` back as `cursor` |
 | `GET /api/shops/<domain>` | One domain |
 | `GET /api/facets` | Metadata and the values of every filter, with counts |
+| `GET /.well-known/ucp` | The UCP platform profile (`platform-profile.json`) that the Aboard hub names in its `UCP-Agent` header when it searches shops |
 | `POST /mcp` | MCP server (streamable HTTP, stateless) with tools `search_shops`, `get_shop`, `list_filter_values` |
 
 Add it to Claude Code: `claude mcp add --transport http ucp-catalog https://<host>/mcp`.
