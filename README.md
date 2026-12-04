@@ -68,18 +68,31 @@ The `ucp-shop-discovery` scheduled task searches two European countries a day, i
 
 ## Candidate sources
 
-Domain lists compiled by research agents, plus domains taken from these top-site lists, downloaded December 2026:
+Domain lists compiled by research agents, plus domains taken from the top-site lists below, downloaded December 2026.
 
-- [Tranco](https://tranco-list.eu), which combines other providers' rankings. Its page gives their terms, among them
-  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the Chrome UX Report,
-  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for Cloudflare Radar and
-  [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) for Majestic.
-- [CrUX top lists](https://github.com/zakird/crux-top-lists), a cache of Google's Chrome UX Report data.
+| Source | License |
+|---|---|
+| [Chrome UX Report](https://developer.chrome.com/docs/crux/) by Google, through [CrUX top lists](https://github.com/zakird/crux-top-lists) and Tranco | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): credit, share alike |
+| [Cloudflare Radar](https://radar.cloudflare.com), through Tranco | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit, non-commercial use only |
+| [Majestic](https://majestic.com), through Tranco | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/): credit |
+| Cisco Umbrella and Farsight, through Tranco | No named license |
 
-The downloaded lists are not part of this repository. A `list` value ending in `-top` means the domain came from one of them.
+The licenses of the Tranco providers are as [Tranco](https://tranco-list.eu) states them. Tranco is described in
+Le Pochat et al., [Tranco: A Research-Oriented Top Sites Ranking Hardened Against Manipulation](https://tranco-list.eu/assets/tranco-ndss19.pdf).
+None of these providers endorses this catalog.
+
+Changes made to the source lists: they were merged, only domains with a UCP profile are in the catalog, and details
+collected from each site were added. The downloaded lists are not part of this repository. A `list` value ending in
+`-top` means the domain came from one of them.
 
 ## License
 
-The code is under the [MIT license](LICENSE). The license does not cover the data (`candidates/`, `catalog.json`,
-`catalog.csv`, `enrich.jsonl`): the domain lists keep their sources' terms, and descriptions and product names
-belong to the shops they were collected from.
+The code is under the [MIT license](LICENSE).
+
+The MIT license does not cover the data (`candidates/`, `catalog.json`, `catalog.csv`, `enrich.jsonl`), and no other
+license is granted for it here. If you reuse the data:
+
+- Domains taken from the top-site lists stay under the terms above: credit the sources, share adaptations under the
+  same terms where CC BY-SA applies, and do not use them commercially where CC BY-NC applies. The catalog does not
+  record which provider a domain came from, so treat every `-top` entry as subject to all of them.
+- Descriptions and product names belong to the sites they were collected from.
