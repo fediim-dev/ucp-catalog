@@ -60,7 +60,7 @@ function prep(db, sql) {
 const totals = new Map();
 const row = (r) => Object.fromEntries(Object.entries(r).map(([k, v]) => [k, LISTS.includes(k) ? JSON.parse(v) : v]));
 
-/** One page of domains matching the filters, ordered by domain. Pass nextCursor back as cursor for the next page; cursors expire when the database is rebuilt. */
+/** One page of domains matching the filters: best match first when q has words, otherwise by domain. Pass nextCursor back as cursor for the next page; cursors expire when the database is rebuilt. */
 export function search(db, p = {}) {
   const where = [];
   const args = [];
@@ -78,11 +78,16 @@ export function search(db, p = {}) {
     if (totals.size >= 10_000) totals.clear(); // ponytail: crude bound; an LRU if many distinct searches evict hot ones
     totals.set(key, (total = prep(db, `SELECT count(*) AS n FROM shops WHERE ${filter}`).get(...args).n));
   }
-  const items = prep(db, `SELECT rowid AS cursor, * FROM shops WHERE ${filter} AND rowid > ? ORDER BY rowid LIMIT ?`)
-    .all(...args, Math.trunc(Number(p.cursor)) || 0, limit + 1).map(row);
+  const cursor = Math.max(Math.trunc(Number(p.cursor)) || 0, 0);
+  // With words, rank by bm25 and page by offset (rank order has no stable key); otherwise page by rowid.
+  const items = (words.length
+    ? prep(db, `SELECT shops.rowid AS cursor, shops.* FROM shops JOIN (SELECT rowid AS r, bm25(fts) AS rank FROM fts WHERE fts MATCH ?) m ON m.r = shops.rowid WHERE ${filter} ORDER BY m.rank, shops.rowid LIMIT ? OFFSET ?`)
+      .all(args.at(-1), ...args, limit + 1, cursor)
+    : prep(db, `SELECT rowid AS cursor, * FROM shops WHERE ${filter} AND rowid > ? ORDER BY rowid LIMIT ?`)
+      .all(...args, cursor, limit + 1)).map(row);
   const more = items.length > limit;
   if (more) items.pop();
-  const nextCursor = more ? String(items.at(-1).cursor) : null;
+  const nextCursor = more ? String(words.length ? cursor + limit : items.at(-1).cursor) : null;
   for (const i of items) delete i.cursor;
   return { total, items, nextCursor };
 }
@@ -119,7 +124,7 @@ const filterProps = {
 const TOOLS = [
   {
     name: 'search_shops',
-    description: 'Search domains (mostly online shops) that publish a Universal Commerce Protocol (UCP) profile at /.well-known/ucp. Filters combine with AND; exact values are listed by list_filter_values. Returns total, one page of items ordered by domain (each with its UCP endpoints, transports and capabilities), and nextCursor while there are more pages. Category, country and region are guesses and empty for many domains.',
+    description: 'Search domains (mostly online shops) that publish a Universal Commerce Protocol (UCP) profile at /.well-known/ucp. Filters combine with AND; exact values are listed by list_filter_values. Returns total, one page of items (best match first when q is given, otherwise by domain) (each with its UCP endpoints, transports and capabilities), and nextCursor while there are more pages. Category, country and region are guesses and empty for many domains.',
     inputSchema: { type: 'object', properties: filterProps },
     annotations: { readOnlyHint: true },
   },
@@ -180,6 +185,8 @@ function serve() {
   // Visitor statistics (analytics.js), served from this origin so the page loads no other company's script.
   const scripts = { '/analytics.js': readFileSync(file('analytics.js')), '/vendor/posthog/posthog.js': readFileSync(file('vendor/posthog/posthog.js')) };
   const facetsJson = JSON.stringify(facets(db));
+  // The UCP platform profile that Aboard's hub sends as its UCP-Agent (https://<host>/.well-known/ucp).
+  const profile = readFileSync(file('platform-profile.json'));
   const CACHE = 'public, max-age=300';
   createServer(async (req, res) => {
     const url = new URL(req.url, 'http://localhost');
@@ -199,6 +206,7 @@ function serve() {
       if (url.pathname === '/') return send(req, res, 200, page, 'text/html; charset=utf-8', 'no-cache');
       if (scripts[url.pathname]) return send(req, res, 200, scripts[url.pathname], 'text/javascript; charset=utf-8', CACHE);
       if (url.pathname === '/api/shops') return json(search(db, Object.fromEntries(url.searchParams)), CACHE);
+      if (url.pathname === '/.well-known/ucp') return send(req, res, 200, profile, 'application/json; charset=utf-8', CACHE);
       if (url.pathname === '/api/facets') return send(req, res, 200, facetsJson, undefined, CACHE);
       if (url.pathname.startsWith('/api/shops/')) {
         const s = getShop(db, decodeURIComponent(url.pathname.slice(11)));
@@ -223,6 +231,14 @@ if (process.argv.includes('--selftest')) {
   assert.deepStrictEqual(search(db, { transport: 'mcp', capability: 'dev.ucp.shopping.checkout' }).total, 2);
   assert.deepStrictEqual(search(db, { q: 'kolobez' }).items.map((s) => s.domain), ['a.cz']); // prefix and diacritics
   assert.deepStrictEqual(search(db, { q: '"); DROP' }).total, 0);
+  const ranked = buildDb(':memory:', { generated: '2026-12-03', probed: 3, shops: [
+    shop('a-once.com', { description: 'Shoes and socks' }), shop('b-twice.com', { description: 'Running shoes, trail shoes', offeredProducts: 'Shoes' }), shop('c-none.com', { description: 'Hats' }),
+  ] });
+  assert.deepStrictEqual(search(ranked, { q: 'shoes' }).items.map((s) => s.domain), ['b-twice.com', 'a-once.com']); // best match first
+  const p1 = search(ranked, { q: 'shoes', limit: 1 });
+  assert.deepStrictEqual([p1.total, p1.items[0].domain, p1.nextCursor], [2, 'b-twice.com', '1']);
+  const p2 = search(ranked, { q: 'shoes', limit: 1, cursor: p1.nextCursor });
+  assert.deepStrictEqual([p2.items.map((s) => s.domain), p2.nextCursor], [['a-once.com'], null]); // each match once across pages
   const first = search(db, { limit: 2 });
   assert.deepStrictEqual([first.total, first.nextCursor, search(db, { limit: 2, cursor: first.nextCursor }).items.map((s) => s.domain)], [3, '2', ['c.com']]);
   assert.deepStrictEqual(getShop(db, 'www.a.cz').transports, ['mcp']);

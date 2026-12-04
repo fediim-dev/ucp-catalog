@@ -1,6 +1,6 @@
 FROM node:25-alpine
 WORKDIR /app
-COPY server.mjs index.html catalog.json analytics.js ./
+COPY server.mjs index.html catalog.json analytics.js platform-profile.json ./
 COPY vendor vendor
 # Build catalog.db into the image so containers start without the import.
 RUN node server.mjs --build-db
