@@ -185,7 +185,8 @@ function serve() {
   // Visitor statistics (analytics.js), served from this origin so the page loads no other company's script.
   const scripts = { '/analytics.js': readFileSync(file('analytics.js')), '/vendor/posthog/posthog.js': readFileSync(file('vendor/posthog/posthog.js')) };
   const facetsJson = JSON.stringify(facets(db));
-  // The UCP platform profile that Aboard's hub sends as its UCP-Agent (https://<host>/.well-known/ucp).
+  // The UCP platform profile that Aboard's hub sends as its UCP-Agent (https://<host>/profiles/aboard.json).
+  // Not at /.well-known/ucp: that path is where shops publish business profiles, and this one is not a shop's.
   const profile = readFileSync(file('platform-profile.json'));
   const CACHE = 'public, max-age=300';
   createServer(async (req, res) => {
@@ -206,7 +207,7 @@ function serve() {
       if (url.pathname === '/') return send(req, res, 200, page, 'text/html; charset=utf-8', 'no-cache');
       if (scripts[url.pathname]) return send(req, res, 200, scripts[url.pathname], 'text/javascript; charset=utf-8', CACHE);
       if (url.pathname === '/api/shops') return json(search(db, Object.fromEntries(url.searchParams)), CACHE);
-      if (url.pathname === '/.well-known/ucp') return send(req, res, 200, profile, 'application/json; charset=utf-8', CACHE);
+      if (url.pathname === '/profiles/aboard.json') return send(req, res, 200, profile, 'application/json; charset=utf-8', CACHE);
       if (url.pathname === '/api/facets') return send(req, res, 200, facetsJson, undefined, CACHE);
       if (url.pathname.startsWith('/api/shops/')) {
         const s = getShop(db, decodeURIComponent(url.pathname.slice(11)));
