@@ -1,0 +1,7 @@
+results.jsonl
+misses.txt
+.DS_Store
+catalog.db
+catalog.db.tmp
+# downloaded top-site lists: local only
+candidates/*-top.txt

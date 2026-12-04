@@ -1,0 +1,7 @@
+results.jsonl
+misses.txt
+enrich.jsonl
+candidates
+catalog.csv
+catalog.db*
+.git

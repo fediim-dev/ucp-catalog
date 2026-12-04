@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UCP catalog</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: light-dark(#f6f7f9, #0e1116);
+    --panel: light-dark(#fff, #161b22);
+    --text: light-dark(#14171c, #e6e9ee);
+    --muted: light-dark(#5d6573, #9aa3b1);
+    --line: light-dark(#e3e6eb, #262d38);
+    --accent: light-dark(#4f46e5, #8b85ff);
+    --accent-soft: light-dark(#eef0ff, #22234a);
+    --mcp: light-dark(#0f766e, #4fd1c5);
+    --mcp-soft: light-dark(#e6f6f4, #10302d);
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  header { background: var(--panel); border-bottom: 1px solid var(--line); }
+  .top { max-width: 1240px; margin: 0 auto; padding: 28px 24px 22px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: end; justify-content: space-between; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: -0.02em; }
+  h1 span { color: var(--accent); }
+  .sub { margin: 4px 0 0; color: var(--muted); }
+  .stats { display: flex; gap: 28px; }
+  .stat b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+  .stat small { color: var(--muted); }
+
+  main { max-width: 1240px; margin: 0 auto; padding: 24px; display: grid; grid-template-columns: 260px 1fr; gap: 24px; align-items: start; }
+  aside { position: sticky; top: 16px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: grid; gap: 12px; }
+  label { display: grid; gap: 4px; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  select, input { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; width: 100%; text-transform: none; letter-spacing: 0; font-weight: 400; }
+  button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: var(--panel); color: var(--text); border-radius: 8px; padding: 8px 14px; }
+  button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+  button:disabled { opacity: 0.4; cursor: default; }
+  #reset { background: none; border: 0; color: var(--accent); padding: 0; justify-self: start; }
+
+  .search { position: relative; margin-bottom: 14px; }
+  .search input { font-size: 16px; padding: 13px 16px; border-radius: var(--radius); background: var(--panel); }
+  .bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; color: var(--muted); }
+  .pager { display: flex; gap: 8px; }
+
+  #rows { display: grid; gap: 10px; }
+  #rows.loading { opacity: 0.55; transition: opacity 0.15s 0.1s; }
+  article { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; display: grid; grid-template-columns: 40px 1fr; gap: 4px 14px; }
+  article:hover { border-color: light-dark(#c9cdf5, #3a3f6e); }
+  .avatar { grid-row: span 3; width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; font-weight: 700; color: #fff; text-transform: uppercase; }
+  .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .domain { font-weight: 650; font-size: 15px; }
+  .desc { color: var(--muted); margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+  .chip { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); white-space: nowrap; }
+  .chip.mcp { background: var(--mcp-soft); color: var(--mcp); border-color: transparent; font-weight: 600; }
+  .chip.cat { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+  details { grid-column: 2; font-size: 13px; }
+  summary { cursor: pointer; color: var(--muted); width: max-content; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 8px 0 0; }
+  dt { color: var(--muted); }
+  dd { margin: 0; overflow-wrap: anywhere; }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+
+  @media (max-width: 800px) {
+    main { grid-template-columns: 1fr; }
+    main, .top { padding-inline: 16px; }
+    aside { position: static; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+    .stats { gap: 16px; }
+    .stat b { font-size: 17px; white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div>
+      <h1>UCP <span>catalog</span></h1>
+      <p class="sub">Domains that publish a <a href="https://ucp.dev" target="_blank" rel="noopener">Universal Commerce Protocol</a> profile.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="s-domains">–</b><small>domains with UCP</small></div>
+      <div class="stat"><b id="s-probed">–</b><small>domains checked</small></div>
+      <div class="stat"><b id="s-date">–</b><small>last checked</small></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <aside id="filters" aria-label="Filters">
+    <label>Region<select name="region"><option value="">All</option></select></label>
+    <label>Country<select name="country"><option value="">All</option></select></label>
+    <label>Category<select name="category"><option value="">All</option></select></label>
+    <label>Platform<select name="platform"><option value="">All</option></select></label>
+    <label>Transport<select name="transport"><option value="">All</option></select></label>
+    <label>Capability<select name="capability"><option value="">All</option></select></label>
+    <label>Payment<select name="paymentHandler"><option value="">All</option></select></label>
+    <label>Delivery<select name="delivery"><option value="">All</option></select></label>
+    <label>Type<select name="type"><option value="">All</option></select></label>
+    <button id="reset" type="button">Clear filters</button>
+  </aside>
+
+  <section aria-label="Results">
+    <div class="search"><input id="q" name="q" type="search" placeholder="Search domain, products, description…" aria-label="Search" autocomplete="off"></div>
+    <div class="bar">
+      <span id="count" aria-live="polite"></span>
+      <div class="pager"><button id="prev" type="button">← Previous</button><button id="next" type="button">Next →</button></div>
+    </div>
+    <div id="rows"></div>
+    <div class="bar" style="justify-content: end; margin-top: 12px;">
+      <div class="pager"><button id="prev2" type="button">← Previous</button><button id="next2" type="button">Next →</button></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const LIMIT = 30;
+const nf = new Intl.NumberFormat();
+const regionNames = new Intl.DisplayNames(['en'], { type: 'region' });
+const fields = [...document.querySelectorAll('#filters select'), $('q')];
+const flag = (cc) => /^[A-Z]{2}$/.test(cc) ? String.fromCodePoint(...[...cc].map((c) => 0x1f1a5 + c.charCodeAt())) : '';
+const country = (cc) => { try { return `${flag(cc)} ${regionNames.of(cc)}`; } catch { return cc; } };
+const short = (name) => name.replace(/^dev\.ucp\.(shopping\.)?/, '');
+let pages = ['']; // cursors of the pages seen so far, for Previous
+let controller;
+
+function el(tag, props = {}, ...children) {
+  const e = Object.assign(document.createElement(tag), props);
+  e.append(...children.filter((c) => c !== '' && c != null));
+  return e;
+}
+
+function params() {
+  const p = new URLSearchParams();
+  for (const f of fields) if (f.value.trim()) p.set(f.name, f.value.trim());
+  return p;
+}
+
+function card(s) {
+  let hue = 0;
+  for (const c of s.domain) hue = (hue * 31 + c.charCodeAt()) % 360;
+  const chips = [
+    s.country && el('span', { className: 'chip', textContent: country(s.country) }),
+    s.category && el('span', { className: 'chip cat', textContent: s.category }),
+    s.platform && el('span', { className: 'chip', textContent: s.platform }),
+    ...s.transports.map((t) => el('span', { className: `chip${t === 'mcp' ? ' mcp' : ''}`, textContent: t.toUpperCase() })),
+    s.delivery && el('span', { className: 'chip', textContent: s.delivery }),
+  ];
+  const info = [
+    ['Products', s.offeredProducts], ['Region', s.region], ['UCP version', s.version], ['Language', s.language],
+    ['Capabilities', s.capabilities.map(short).join(', ')], ['Payment', s.paymentHandlers.join(', ')],
+    ['Endpoints', s.endpoints.join('\n')], ['Type', s.type], ['Source list', s.list],
+  ].filter(([, v]) => v);
+  return el('article', {},
+    el('div', { className: 'avatar', textContent: s.domain[0], ariaHidden: 'true', style: `background: hsl(${hue} 55% 50%)` }),
+    el('div', { className: 'head' },
+      el('a', { className: 'domain', href: `https://${s.domain}`, target: '_blank', rel: 'noopener', textContent: s.domain }),
+      el('a', { href: s.profileUrl, target: '_blank', rel: 'noopener', textContent: 'UCP profile ↗', style: 'font-size: 12px' })),
+    s.description ? el('p', { className: 'desc', textContent: s.description, title: s.description }) : '',
+    el('div', { className: 'chips' }, ...chips),
+    el('details', {}, el('summary', { textContent: 'Details' }),
+      el('dl', {}, ...info.flatMap(([k, v]) => [el('dt', { textContent: k }), el('dd', { textContent: v, style: 'white-space: pre-line' })]))));
+}
+
+async function load() {
+  const p = params();
+  history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
+  p.set('limit', LIMIT);
+  p.set('cursor', pages.at(-1));
+  controller?.abort();
+  controller = new AbortController();
+  $('rows').classList.add('loading');
+  let r;
+  try {
+    r = await (await fetch(`/api/shops?${p}`, { signal: controller.signal })).json();
+  } catch (e) {
+    if (e.name !== 'AbortError') $('rows').replaceChildren(el('p', { className: 'empty', textContent: 'Could not load the catalog. Try again.' }));
+    return;
+  }
+  $('rows').classList.remove('loading');
+  const from = (pages.length - 1) * LIMIT;
+  $('count').textContent = r.total ? `${nf.format(from + 1)}–${nf.format(from + r.items.length)} of ${nf.format(r.total)}` : 'No matches';
+  $('rows').replaceChildren(...(r.items.length ? r.items.map(card) : [el('p', { className: 'empty', textContent: 'Nothing matches these filters.' })]));
+  for (const id of ['prev', 'prev2']) $(id).disabled = pages.length === 1;
+  for (const id of ['next', 'next2']) { $(id).disabled = !r.nextCursor; $(id).dataset.cursor = r.nextCursor ?? ''; }
+}
+
+function restart() { pages = ['']; load(); }
+function go(delta) {
+  if (delta > 0) pages.push($('next').dataset.cursor); else pages.pop();
+  load().then(() => scrollTo({ top: 0, behavior: 'smooth' }));
+}
+
+let timer;
+$('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(restart, 200); });
+for (const s of document.querySelectorAll('#filters select')) s.addEventListener('change', restart);
+for (const id of ['next', 'next2']) $(id).addEventListener('click', () => go(1));
+for (const id of ['prev', 'prev2']) $(id).addEventListener('click', () => go(-1));
+$('reset').addEventListener('click', () => { for (const f of fields) f.value = ''; restart(); });
+
+(async () => {
+  let f;
+  try {
+    f = await (await fetch('/api/facets')).json();
+  } catch {
+    $('rows').replaceChildren(el('p', { className: 'empty', textContent: 'Could not reach the catalog server. This page needs it: run "node server.mjs" and open http://localhost:3000.' }));
+    return;
+  }
+  $('s-domains').textContent = nf.format(f.domains);
+  $('s-probed').textContent = nf.format(f.probed);
+  $('s-date').textContent = f.generated.slice(0, 10);
+  const url = new URLSearchParams(location.search);
+  for (const s of document.querySelectorAll('#filters select')) {
+    for (const { value, count } of f.filters[s.name] ?? []) {
+      const text = s.name === 'country' ? country(value) : s.name === 'capability' ? short(value) : value;
+      s.add(new Option(`${text} (${nf.format(count)})`, value));
+    }
+    s.value = url.get(s.name) ?? '';
+  }
+  $('q').value = url.get('q') ?? '';
+  load();
+})();
+</script>
+</body>
+</html>
