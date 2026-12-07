@@ -191,6 +191,8 @@ function serve() {
   const CACHE = 'public, max-age=300';
   createServer(async (req, res) => {
     const url = new URL(req.url, 'http://localhost');
+    // One line per request, path only (no query string, so searches stay private).
+    res.on('finish', () => console.log(req.method, url.pathname, res.statusCode, (req.headers['user-agent'] || '-').slice(0, 80)));
     const json = (v, cache) => send(req, res, 200, JSON.stringify(v), undefined, cache);
     try {
       if (url.pathname === '/mcp') {
