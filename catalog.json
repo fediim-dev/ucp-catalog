@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T21:30:50.912Z",
- "probed": 281039,
+ "generated": "2026-12-07T14:19:58.040Z",
+ "probed": 281367,
  "counts": {
-  "ucp": 10759,
-  "blocked": 30377,
-  "no-profile": 154033,
-  "throttled": 371,
-  "unreachable": 85499
+  "ucp": 10829,
+  "blocked": 30405,
+  "no-profile": 154234,
+  "throttled": 228,
+  "unreachable": 85671
  },
  "shops": [
   {
@@ -388,6 +388,55 @@
    "delivery": "shipping"
   },
   {
+   "domain": "1861.ca",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-CZ",
+   "profileUrl": "https://1861.ca/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://boutique1861.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-ca",
+   "description": "Shop the latest women’s clothing and accessories - prom dress, bridesmaid dress, bridal dress, tops, dreses, basics & essentials, shoes and home decor. Fast shipping everywhere in Canada. New arrivals every Friday at noon!",
+   "category": "Beauty & personal care",
+   "offeredProducts": "Cosmétique / Cosmetics; Décor; Hauts / Tops; Robes / Dresses; Papeterie / Stationery; Bas / Bottoms; Tricots / Sweaters; Foulards / Scarves",
+   "country": "CA",
+   "region": "North America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "19grams.coffee",
    "status": "ucp",
    "platform": "Shopify",
@@ -433,6 +482,45 @@
    "country": "DE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "1a-ledshop.at",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://www.1a-ledshop.de/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/4b9c7402-7752-4efc-8730-46e8a9e0f3dd",
+    "https://www.wixapis.com/ecom/ucp/4b9c7402-7752-4efc-8730-46e8a9e0f3dd/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.common.ask",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "LED Streifen für Wohnräume, Küche, Bad und Außen, dazu passende Profile und Trafos. Persönliche Beratung bei 1a-Ledshop.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": ""
   },
   {
    "domain": "1ashop.ro",
@@ -11429,6 +11517,55 @@
    "offeredProducts": "Fitness Geschenkgutschein; 100% Whey Protein Pina Colada - 2270g Dose; PRO BIOTICS Kapseln; Protein Porridge - 600g; Magnesium Complex - 180 Kapseln",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "allaboutagirl.co.nz",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-NZ",
+   "profileUrl": "https://www.allaboutagirl.co.nz/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://allaboutagirl.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-nz",
+   "description": "Women's clothing in Christchurch and online NZ, Foxwood, Homelee, Elm and Betty Basics, a wide range of sizes. In store at Bush Inn, online or click and collect.",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Tees; Dresses; Sweatshirts, Crews & Hoodies; Tops; Skirts; Jeans; Pants; Sweatpants & Joggers",
+   "country": "NZ",
+   "region": "Asia-Pacific",
    "delivery": "shipping"
   },
   {
@@ -32636,6 +32773,53 @@
    "delivery": ""
   },
   {
+   "domain": "babbily.eu",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-GB",
+   "profileUrl": "https://babbily.eu/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://babbily.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Robuste Bio Kinderhosen, die dein Kind gern anzieht — bequem, mitwachsend, langlebig und mit verstärkten Knien. Für den Alltag und Spielplatz. Entdecke Babbily.",
+   "category": "",
+   "offeredProducts": "Leggings; Hosen; Kurze Hosen; Kleider; Oberteile; Gutschein; Skort",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "babiesworld.com.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -37055,6 +37239,55 @@
    "offeredProducts": "Power Banks; Audios; Chargers; Cables; Security; Docks; Bundle; Power Strips",
    "country": "US",
    "region": "North America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "bashminton.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://bashminton.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://9afa60-be.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Badmintonschläger, Schuhe & Zubehör von Yonex, Li-Ning, Victor & Hundred ✔ Gratis Versand ✔ Schnelle Lieferung ✔ Riesige Auswahl im BASH Badminton-Shop",
+   "category": "",
+   "offeredProducts": "Herrenshirt; Saiten; Schläger; Herrenschuhe; Bälle; Streetwear; Zubehör; Taschen & Rucksäcke",
+   "country": "AT",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -42183,6 +42416,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "bellodonna.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://bellodonna.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://2b9197-2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Hochwertiges, handgefertigtes Hundezubehör aus Paracord und Biothane: personalisierte Hundeleinen, Halsbänder, wasserfeste Brustgeschirre und einzigartige Hundemarken. Perfekt für jeden Hund und jeden Stil. Jetzt endecken und Shoppen",
+   "category": "",
+   "offeredProducts": "Halstuch; Halsband",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "bellsofsteel.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -44367,6 +44647,53 @@
    "offeredProducts": "Smoking Pipes; Rolling Papers; Zapalovače; Clothing; Loose Tobacco; Papírky; Konopné čaje; Přenosné vaporizéry",
    "country": "CZ",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "besteckeinsatzfinder.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://besteckeinsatzfinder.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://vasalat.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Dein Shop für den 100% passenden Besteckeinsatz. Top Marken wie Blum, Ninka, Hettich & mehr. Schneller Versand, noch am selben Werktag – mit Besteckeinsatz-Konfigurator der passende Einsätze vorschlägt - nur bei Besteckeinsatzfinder.com",
+   "category": "",
+   "offeredProducts": "Besteckeinsatz",
+   "country": "AT",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -61766,6 +62093,53 @@
    "delivery": ""
   },
   {
+   "domain": "budgetbeds.co.nz",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-NZ",
+   "profileUrl": "https://budgetbeds.co.nz/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://budgetbed.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-nz",
+   "description": "Shop cheap beds & headboards across New Zealand at Budget Beds. Enjoy unbeatable prices with quality you can trust. Order yours today!",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "Beds & Bed Frames; Mattresses; Beds; HeadBoards; Bedroom Furniture Sets; Bedding; pillow; Bunk Bed",
+   "country": "NZ",
+   "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
    "domain": "budgetheating.com",
    "status": "ucp",
    "platform": "",
@@ -75263,6 +75637,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "chesterfieldatelier.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-AT",
+   "profileUrl": "https://www.chesterfieldatelier.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://gj0vn9-qi.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Chesterfield Atelier – handgefertigte Chesterfield-Sofas und Sessel aus vollnarbigem Leder. Zeitlose Eleganz, höchste Qualität. Jetzt entdecken.",
+   "category": "",
+   "offeredProducts": "Chesterfield Schlafsofa 3 Sitzer RUBY; Chesterfield Ecksofa 300 × 300 cm RUBY; Chesterfield Ecksofa 260 × 300 cm RUBY; Chesterfield Ecksofa 300 × 260 cm RUBY; Chesterfield Ecksofa 260 × 260 cm RUBY",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "chevignon.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -83472,6 +83893,52 @@
    "delivery": "shipping"
   },
   {
+   "domain": "computerfund.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://computerfund.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://dd5fc0-2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Refurbished PC, gebrauchte Hardware | Gaming Pc | Office Pc | Retro Computer | Hardware Komponenten | kostenloser Versand AT & DE",
+   "category": "Electronics",
+   "offeredProducts": "Notebook / Netbook; Office PC; Retro Laptop; Gaming PC; Retro PC",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "condimaniac.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -85595,6 +86062,53 @@
    "offeredProducts": "Doomsday Tank Case (Two Faces of Fate); Doomsday Tank Case (Throne of Blades); Doomsday Tank Case (Shattered Descent); Doomsday Tank Case (Runestorm); Doomsday Tank Case (Rune Caster)",
    "country": "IN",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "coso5.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://coso5.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://7c5537-2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Entdecke die Welt der Sammler bei Collector's Society 5, dein Shop für Sammelkarten aus Österreich. Von TCG wie Pokémon, One Piece, und Lorcana bis hin zu Zubehör. Ob Anfänger oder erfahrener Sammler, bei uns findest du etwas für deine Sammlung. UPGRADE YOUR COLLECTION!",
+   "category": "Sports & outdoors",
+   "offeredProducts": "Pokemon; Lorcana; One Piece; Topps; Zubehör; Sport; Dragon Ball Super Fusion World",
+   "country": "AT",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -93607,6 +94121,55 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "damnplastic.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-GB",
+   "profileUrl": "https://damnplastic.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://damnplasticgmbh.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "DAMN PLASTIC - Nachhaltig ist langweilig? Stimmt nicht! Nachhaltigkeit kann sexy, cool & einfach sein, gegen greenwashing. Für die Zukunft. It's not about damn plastic, it's about damn people!",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Fashion; ACCESSORIES",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "damsonmadder.com",
@@ -102733,6 +103296,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "directonsale.com.au",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-AU",
+   "profileUrl": "https://directonsale.com.au/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://dos001.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-au",
+   "description": "Australian-owned online store with hand-picked home, garden and hardware products at sharp prices. The good stuff. Found. Fast shipping Australia-wide.",
+   "category": "Sports & outdoors",
+   "offeredProducts": "Christmas Decorations; Outdoor Furniture; Portable Fans; Outdoor Lighting; Garden Tools; Gazebos & Marquees; Ceiling Fans; Camping & Outdoor",
+   "country": "AU",
+   "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
    "domain": "dirteaworld.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -107399,6 +108009,53 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "drdenim.com.au",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-AU",
+   "profileUrl": "https://drdenim.com.au/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://dr-denim.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-au",
+   "description": "The official online store for Dr Denim Jeans in Australia & New Zealand. Go straight to the source with the biggest range of mens and womens denim, plus free delivery available. Shop online now!",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Womens Jeans; Mens Jeans; Womens Tops; Unisex; Mens Shorts; Womens Skirts; Mens Tops; Mens Tees & Shirts",
+   "country": "AU",
+   "region": "Asia-Pacific",
+   "delivery": "shipping"
   },
   {
    "domain": "dream2000.com",
@@ -123993,6 +124650,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "ersatzteilwelt.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-GB",
+   "profileUrl": "https://ersatzteilwelt.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://otb-ersatzteilwelt.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "OTB Landtechnik - Ihr Online Shop für Ersatzteile & Co ✓ Große Produktauswahl ✓ Blitzversand ✓ Steyr Ersatzteile zu Top Preisen ✓ OTB Lacke und Spraydosen ✓ Versand ab Lager aus Österreich ✓ Kauf auf Rechnung",
+   "category": "",
+   "offeredProducts": "Dichtung für Vorfilter – Perkins 3.152 / 4.236 (Bauernfreund 350 S / 450 S, Lindner 1450 bis 1700); Kraftstoffpumpe mit Dichtung – Lindner LW 20, Ersatz für Same 245191400; Kraftstoffpumpe mit Dichtung – Perkins 3.152 (Lindner 1450 bis 1600), Ersatz für Massey Ferguson 2641704; Zylinderkopfschraube ",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "escapure.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -126295,6 +126999,53 @@
    "offeredProducts": "Jewelry",
    "country": "IN",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "ethicamper.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://ethicamper.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://ethicamper.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Camping. Outdoor. Reisen - bei uns findest du hochwertige Produkte für unterwegs. Campinggeschirr aus Emaillle und Edelstahl - ohne Melamin und ohne Schadstoffe. Reisebesteck, Campingmöbel aus europäischer Produktion und umweltbewusste Essentials. Entdecke unser kleines, aber umso feineres Sortiment",
+   "category": "Sports & outdoors",
+   "offeredProducts": "Campinggeschirr; Campingbesteck; Messer; Campingstuhl; Solarlampe; Teller; Campinghocker; Seife",
+   "country": "AT",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -129348,6 +130099,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "expert24.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-GB",
+   "profileUrl": "https://expert24.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://delicando-consumer.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Finden Sie mehr als 10.000 Artikel aus aller Welt im delicando Spirituosen Online Shop: Whisky ✓ Rum ✓ Vodka ✓ Tequila ✓ Gin ✓ Wein ➤ Jetzt bestellen!",
+   "category": "",
+   "offeredProducts": "Wein & Schaumwein; Whisky; Rum; Weitere Kategorien; Gin; Cognac; Vodka; Likör",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "expomx.in",
    "status": "ucp",
    "platform": "Shopify",
@@ -129739,6 +130537,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "eydl.shop",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-GB",
+   "profileUrl": "https://eydl.shop/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://4mkx2e-2t.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "handgefertigter Holzschmuck aus Österreich - so einzigartig wie Du • in 1-3 Tagen bei dir • 30 Tage Rückgabe • GRATIS Versand ab €99,00",
+   "category": "Books, art & hobby",
+   "offeredProducts": "eydl Bag; just read | Lieblingsband; book bestie | Lieblingsband; Buchmaus | Lieblingsband; book lover | Lieblingsband",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "eyejack.in",
    "status": "ucp",
    "platform": "Shopify",
@@ -130012,6 +130857,49 @@
    "offeredProducts": "Kit; sale item; Bundle; Accessories; Gift Cards",
    "country": "GB",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "ezibuy.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-AU",
+   "profileUrl": "https://ezibuy.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://erx74j-ri.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-nz",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AU",
+   "region": "Asia-Pacific",
    "delivery": "shipping"
   },
   {
@@ -149568,6 +150456,37 @@
    "delivery": "shipping"
   },
   {
+   "domain": "garden-shop.at",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://garden-shop.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.garden-shop.at/wp-json/gs-ucp/v1"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Gartenbedarf online kaufen: Garten- und Zimmerpflanzen, Erde, Dünger, Samen & Bewässerung. Entdecke die Vielfalt bei Garten Jünger 🪴",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": ""
+  },
+  {
    "domain": "garden.ro",
    "status": "ucp",
    "platform": "Shopify",
@@ -156445,6 +157364,53 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "goldblatt.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://goldblatt.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://7g3sr6-kt.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "High Protein Bio-Gerichte, frisch gekocht in Österreich. Ohne Zuckerzusatz, in 3 Minuten servierbereit. Gesund essen war nie einfacher – jetzt bestellen!",
+   "category": "Health & supplements",
+   "offeredProducts": "High Protein Bio-Fertiggerichte; Brotbackmischung; Vleisch & Wurst; Umami Würze; Edelaufstriche; Bundle; Topping; Merchandise",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "goldendiscs.ie",
@@ -165429,6 +166395,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "hanfshop-wunderland.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://hanfshop-wunderland.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://z1vt7a-r0.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Hanfshop Wunderland - Top Cannabis Stecklinge & Hanfpflanzen online kaufen. Regional gezüchtet in Österreich. Premium Qualität - Jetzt bestellen!",
+   "category": "",
+   "offeredProducts": "Stecklinge; Dünger; Cannabis Stecklinge; Cannabis Klone",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "hannahats.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -172626,6 +173635,55 @@
    "delivery": "shipping"
   },
   {
+   "domain": "herschel.ca",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-CA",
+   "profileUrl": "https://www.herschel.ca/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://production-herschel-ca.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-ca",
+   "description": "Herschel Supply Co. Canada",
+   "category": "Jewellery & accessories",
+   "offeredProducts": "Bags; Apparel; Accessories; Lifestyle; Luggage",
+   "country": "CA",
+   "region": "North America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "herschel.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -179753,7 +180811,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "asia-top"
+   "list": "asia-top",
+   "description": "",
+   "category": "",
+   "offeredProducts": "トランクマット; フロアマット+トランクマット; フロアマット; セカンドラグマット+サードラグマット; セカンドラグマット; ドアトリムガード; グローブボックスガード; フロントサイドカバーマット",
+   "country": "JP",
+   "region": "Asia-Pacific",
+   "delivery": "shipping"
   },
   {
    "domain": "hotchilli.cz",
@@ -181317,6 +182381,53 @@
    "category": "Home, furniture & garden",
    "offeredProducts": "Rugs; Eco-Washable Rug; Door Mats - Hug Rug; Runners; Home Accessories; Runner; Bath Mats & Rugs; Door Mats",
    "country": "GB",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "hugthelioness.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://hugthelioness.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://877197-18.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Exklusive Halsketten, Armbänder und Ohrschmuck für Damen. In 925 Sterlingsilber und Edelstahl, designed in Wattens, Österreich. Lebe deinen Stil mit Chunky Chains, minimalistischem Design oder Perlen und Kristallen im neuen Look. Finde jetzt dein perfektes Schmuckstück, das zu deinem Stil passt.",
+   "category": "",
+   "offeredProducts": "Halskette; Ohrschmuck; Armband; Set Halskette und Armband; Set Halskette und Ohrringe",
+   "country": "AT",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -196636,6 +197747,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "jazeswim.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://jazeswim.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://jaze-swim.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Everything from swimsuits to bikinis for serious swimmers and sunbathers alike. Ultra-comfortable, chlorine-resistant, stylish and functional. Sustainable, high quality swimwear made in Europe. Developed and tested by professional swimmers.",
+   "category": "Jewellery & accessories",
+   "offeredProducts": "One-Piece Swimsuit; Bikini Bottom; Bikini Top; Swim Cap; Key Chain; Sweater; Hoodie; Mesh Bag",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "jb-jewellery.rs",
    "status": "ucp",
    "platform": "Shopify",
@@ -203126,6 +204284,55 @@
    "delivery": ""
   },
   {
+   "domain": "kabuto.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://kabuto.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://i8v4da-re.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Kabuto Katana Österreich – Premium-Männerpflege mit japanischer Präzision. Entdecke Haarstyling, Haarpflege, After Shave Cologne, Bart-, Haut- und Barber-Profi-Produkte. Alle Formeln vegan und dermatologisch getestet. Exklusiver Vertriebspartner in Österreich – Versand österreichweit, Selbstabholung",
+   "category": "",
+   "offeredProducts": "After Shave Cologne; Kamm; Haarfarbe Spray; Pflege-Shampoo; Fade-Bürste; Barber-Umhang; Enthaarungswachs; Nackenbürste",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "kachava.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -204297,6 +205504,53 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "kamik.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-CA",
+   "profileUrl": "https://kamik.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kamik-outdoors.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-ca",
+   "description": "For 125+ years, Kamik has built real boots for real weather. How you meet the elements says who you are.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "CA",
+   "region": "North America",
+   "delivery": "shipping"
   },
   {
    "domain": "kamincentar.rs",
@@ -206056,6 +207310,55 @@
    "description": "Official website for Sylvester, designing easy, timeless essentials for the everyday.",
    "category": "Apparel & footwear",
    "offeredProducts": "Clothing - 5 Dresses; Clothing - 4 Tops; Clothing - 6 Light Outerwear; Clothing - 3 Skirts; Clothing - 2 Trousers; Clothing - 1 Jackets; Clothing - 7 T-shirts",
+   "country": "NZ",
+   "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "kathmandu.co.nz",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-NZ",
+   "profileUrl": "https://kathmandu.co.nz/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kathmandu-nz.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-nz",
+   "description": "Kathmandu offers a premium range of outdoor clothing, footwear, accessories and gear for men, women and kids. Get adventure-ready and shop online today!",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Tee Shirts; Bottles; Shirts; Travel Knits; Shoulder Bags; Fleece Lightweight; Shorts; Pants",
    "country": "NZ",
    "region": "Asia-Pacific",
    "delivery": "shipping"
@@ -212567,6 +213870,53 @@
    "delivery": ""
   },
   {
+   "domain": "klyo.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://klyo.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://8a13d8-3.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Klyo",
+   "category": "",
+   "offeredProducts": "Schokobrownie; Apfel-Streuselkuchen; Mini Topfenstrudel; Mini Apfelstrudel; Maronischaumtörtchen (vegan)",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "knauermann.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -214422,6 +215772,53 @@
    "category": "Jewellery & accessories",
    "offeredProducts": "Brownies; Celebration Cakes; Bundles; Mince Pies; Konditor Label/ Bags; Tarts & Puds; Other; Cake Accessories",
    "country": "GB",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "konfus-clothing.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://konfus-clothing.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://headless-wear-design.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Entdecke bei konfus™ faire Streetwear, Beachwear und Kunst aus Österreich! Linoldrucke, Bekleidung und Accessoires für Frauen & Männer! ✗ handgezeichnete Designs ✗ hohe Qualität, limitierte Auflagen ✗ plastikfrei verpackt ✗ Spende pro verkauftem Teil x bio, ressourcenschonend, vegan, nachhaltig, GOT",
+   "category": "Apparel & footwear",
+   "offeredProducts": "T-Shirt; Accessoires; Beachponcho; Sweater",
+   "country": "AT",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -216363,6 +217760,49 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "kraftstamm.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://kraftstamm.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kraftstamm.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Erstklassige weibliche Cannabis Stecklinge kaufen für schnelle Ernte & gesundes Wachstum | Hanfpflanzen kaufen in bester Qualität - Kraftstamm.at",
+   "category": "",
+   "offeredProducts": "Hybrid; Indica; Sativa",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "kraina-doznan.pl",
@@ -226132,6 +227572,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "ledfabrik.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://ledfabrik.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://099398-3.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Hochwertige LED-Streifen, LED-Profile & Zubehör online kaufen bei Ledfabrik",
+   "category": "",
+   "offeredProducts": "LED-Controller für 8 Zonen mit RGB+CCT inkl. 2,4 GHz Fernbedienung; LED Streifen mit 1045 Lumen und 12 Watt; LED-Streifen mit 60 Watt bei 12 Volt, IP67; LED-Netzteil mit 36 Watt bei 12 Volt, IP67; Endkappe für LED-Trockenbauprofil LF-AG",
+   "country": "HR",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "ledgrow.hu",
    "status": "ucp",
    "platform": "Shoptet",
@@ -228299,6 +229786,53 @@
    "offeredProducts": "Jewellery; Top; SET; Damenoberteile",
    "country": "US",
    "region": "North America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "leolinmini.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://leolin-babytrage.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kspm3p-2e.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "",
+   "category": "Baby, kids & toys",
+   "offeredProducts": "Zubehör; Babytrage",
+   "country": "AT",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -238626,6 +240160,53 @@
    "offeredProducts": "product",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "lovemymakeup.co.nz",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-NZ",
+   "profileUrl": "https://lovemymakeup.co.nz/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://lovemy-makeup.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-nz",
+   "description": "Shop LA Girl makeup in NZ at LoveMy Makeup. Discover affordable cosmetics, concealers, foundations and beauty essentials with fast NZ delivery.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "General; Eyeshadow; Eyeliner",
+   "country": "NZ",
+   "region": "Asia-Pacific",
    "delivery": "shipping"
   },
   {
@@ -253090,6 +254671,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "marthas.co.nz",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-NZ",
+   "profileUrl": "https://marthas.co.nz/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://marthas-fabric.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-nz",
+   "description": "Martha's is a premier supplier of quality fabrics in New Zealand. Shop online NZ wide for a wide range of fabrics, available at competitive prices.",
+   "category": "",
+   "offeredProducts": "Trims & Tassels; USA Upholstery; USA Prints; UK Upholstery; NZ Linen; NZ Prints; Specials; Embroidered",
+   "country": "NZ",
+   "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
    "domain": "maruzenjunkudo.co.jp",
    "status": "ucp",
    "platform": "Shopify",
@@ -254381,6 +256009,55 @@
    "country": "GB",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "mattandnat.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-CZ",
+   "profileUrl": "https://mattandnat.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://via-vegan-ltd.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-ca",
+   "description": "Premium-quality vegan leather bags, purses, and designer accessories. Cruelty-free. Fashion forward. Made with recycled materials. Shop the official store now.",
+   "category": "Jewellery & accessories",
+   "offeredProducts": "CROSSBODY; SHOES; WALLET; SATCHELS; TOTE; BACKPACK; BELT BAG; SHOULDER BAG",
+   "country": "CA",
+   "region": "North America",
+   "delivery": ""
   },
   {
    "domain": "mattel.com",
@@ -262276,6 +263953,43 @@
    "delivery": ""
   },
   {
+   "domain": "mikeandthemuse.com",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://mikeandthemuse.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/61f66d18-9502-4cf2-85ea-58ba36c3f973",
+    "https://www.wixapis.com/ecom/ucp/61f66d18-9502-4cf2-85ea-58ba36c3f973/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": ""
+  },
+  {
    "domain": "mikebike.cz",
    "status": "ucp",
    "platform": "",
@@ -265523,6 +267237,53 @@
    "offeredProducts": "Flatware; Tableware; Storage; Chef Spoon; Dinnerware; Knife; Cookware Accessory; Cast Iron",
    "country": "US",
    "region": "North America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "mishea.shop",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://mishea.shop/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://jnpefg-wk.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Natur- & Biokosmetik - sanfte, hautfreundliche Pflege, inspiriert von der Natur 🌱 Bewusst ausgewählt für deine tägliche Routine.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AT",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -269567,7 +271328,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "global-top"
+   "list": "global-top",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "shipping"
   },
   {
    "domain": "mollyandmy.de",
@@ -283256,6 +285023,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "natasharihaphotography.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-AT",
+   "profileUrl": "https://natasharihaphotography.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://natasha-riha-photography.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Bring the places you love home with original fine art photography prints. Discover travel-inspired wall art that keeps memories alive. Explore coastal landscapes, Greek islands, Athens, Chalkidiki, European architecture and nature photography. Available in multiple sizes with free shipping.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "Posters, Prints, & Visual Artwork",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "natima.cz",
    "status": "ucp",
    "platform": "Shoptet",
@@ -284328,6 +286142,53 @@
    "offeredProducts": "Vitrine & bufete; Canapele extensibile și fixe; Coltare extensibile & fixe; Accesorii mobila dormitor; Comode; Fotolii; Polite; Canapele Recliner",
    "country": "RO",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "natursteine-deisl.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://natursteine-deisl.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://natursteine-deisl.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "NATURSTEIN DEISL: Österreichs größte Auswahl an Beckenrandsteinen und Poolumrandungen ✓ breites, einzigartiges Sortiment an: Bodenplatten / Terrassenplatten, Pflastersteinen, Mauersteinen, Wandverkleidung, Fliesen, Zierkies, historischen Baumaterialien, uvm. ✓ nachhaltige und europäische Produkte ✓ ",
+   "category": "",
+   "offeredProducts": "Handmuster; Verblender Riemchen Steinoptik; Wandverkleidung Feinstein; Feinsteinzeug Fliese Steinoptik Marmor; Verblender; Feinsteinzeug Terrassenplatten; Poolumrandung Sandstein; Poolumrandung Travertin",
+   "country": "AT",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -286849,6 +288710,53 @@
    "offeredProducts": "Ceiling Fan Light; Indoor Wall Lamp",
    "country": "HK",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "neveragenutrition.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-GB",
+   "profileUrl": "https://neveragenutrition.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://never-age-nutrition1.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Hochwertige Longevity-Supplements mit NAD+ Booster und ausgewählten Nährstoffen. Wissenschaftlich fundiert, von Dritten geprüft und direkt aus Österreich.",
+   "category": "Health & supplements",
+   "offeredProducts": "Longevity-Nahrungsergänzungsmittel-Set; Vitamin-D3-K2-Spray; Thermos-Trinkflasche; Tablettenbox; Longevity-Nahrungsergänzungsmittel",
+   "country": "AT",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -291024,6 +292932,53 @@
    "country": "SK",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "noblessebeige.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-GB",
+   "profileUrl": "https://noblessebeige.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://toolplanet-at.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Premium Laserdateien, 3D-Druckdateien und Plotterdateien zum Download für Unternehmen, Kreative und Manufakturen. Handgezeichnete SVG, DXF, STL & 3MF Dateien mit gewerblicher Nutzung. Noblesse Beige steht für zeitlose Designvorlagen mit architektonischer Handschrift – direkt als Download verfügbar.",
+   "category": "",
+   "offeredProducts": "Digitale Datei; dig",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "nobltravel.com",
@@ -295428,6 +297383,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "nutrisip.de",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://nutrisip.de/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://nutrisip.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Nutrisip - Ihr täglicher Kick Vitamine, Mineralstoffe & Spurenelement am Morgen! Entdecken Sie unser flüssiges Mikronährstoffkonzentrat aus über 75 wertvollen Zutaten auf Basis von Frucht-, Gemüse- und Beerensaftkonzentrat, Kräuter- & Pflanzenextrakten.",
+   "category": "Health & supplements",
+   "offeredProducts": "",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "nutrisolution.fr",
    "status": "ucp",
    "platform": "Shopify",
@@ -296309,6 +298311,55 @@
    "offeredProducts": "Bundle; Shirts & Tops; Accessoires; WMN Fitness Bras; Hoodies; Sweat Jacket; Sweat Pants; WMN Fitness Leggings",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "oakandfort.ca",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-CZ",
+   "profileUrl": "https://oakandfort.ca/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://503d38.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-ca",
+   "description": "OAK + FORT is a modern lifestyle brand that is dedicated to creating and curating thoughtfully designed apparel and objects at an attainable price.",
+   "category": "Jewellery & accessories",
+   "offeredProducts": "Sweaters; Outerwear; Knit Tops; Earring; Skirts; Pants; Cardigan; Scarves",
+   "country": "CA",
+   "region": "North America",
    "delivery": "shipping"
   },
   {
@@ -305082,6 +307133,45 @@
    "delivery": "shipping"
   },
   {
+   "domain": "orthodoxonlineshop.com",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://orthodoxonlineshop.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/5836b43e-a609-459a-b7f5-a74cdc2b4cf1",
+    "https://www.wixapis.com/ecom/ucp/5836b43e-a609-459a-b7f5-a74cdc2b4cf1/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.common.ask",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-al",
+   "description": "Bless you, welcome to Orthodox Online Shop. The unique website with products made in Albania, shipping all over the world - shop on line. We offer the most comprehensive orthodox icons for sale, collections that includes artisan reproductions of famous prototype icons as well as custom made preorder",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AL",
+   "region": "Central & Eastern Europe",
+   "delivery": ""
+  },
+  {
    "domain": "ortomed.rs",
    "status": "ucp",
    "platform": "Shopify",
@@ -312250,6 +314340,53 @@
    "category": "Baby, kids & toys",
    "offeredProducts": "Sub - Meal; Merchandise; Sub - Kids Meal; Sub - Bundle; Sub - Side; Pasta Making Kit; Sub - Sauce; Sub - Gift Box",
    "country": "GB",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "pastazeit.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://pastazeit.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://pastazeit.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Bio, vegan, glutenfrei – und voller Power: Unsere Pasta aus Lupine, Linse, Kürbiskern & Konjak bringt frischen Biss in deinen Teller. Handgemacht in Oberösterreich, verpackt mit Herz – für alle, die mehr von ihrer Nudel wollen.",
+   "category": "",
+   "offeredProducts": "Nudeln; Box; Topping",
+   "country": "AT",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -320017,6 +322154,53 @@
    "offeredProducts": "",
    "country": "",
    "region": "",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "phantom-athletics.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://phantom-athletics.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://phantomathletics.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Phantom Athletics - führendes Label für Kampfsport und Fitnessbekleidung sowie die Erfinder der original Phantom Trainingsmaske 👊 Your Performance. Our Mission. 🤜🤛",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Ringerschuhe; Herren Shirt; Cap; Fightshorts; BJJ; Boxhandschuhe; Schutzausrüstung > Schienbeinschoner; Schutzausrüstung > Zahnschützer",
+   "country": "AT",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -328579,6 +330763,41 @@
    "offeredProducts": "спортивное питание, протеины",
    "country": "MD",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "poynters.co.nz",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.poynters.co.nz/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.poynters.co.nz/api/ucp",
+    "https://www.poynters.co.nz/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-nz",
+   "description": "Discover stylish outdoor furniture in NZ at Poynters, your go-to for quality wooden outdoor lounge furniture and more in Auckland.",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "",
+   "country": "NZ",
+   "region": "Asia-Pacific",
    "delivery": "shipping"
   },
   {
@@ -359465,6 +361684,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "schnitzerei.shop",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-GB",
+   "profileUrl": "https://schnitzerei.shop/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://edpas-2720.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Zirbenholz, Lindenholz oder Ahornholz zum schnitzen und drechseln. Für Bildhauer, Schnitzer und Drechsler. Der SchnitzShop für Anfänger, Kinder und Profis.",
+   "category": "",
+   "offeredProducts": "Holzgeschenke",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "scholl-shoes.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -359592,6 +361858,53 @@
    "category": "",
    "offeredProducts": "",
    "country": "GB",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "schraubengott.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://schraubengott.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://etg0hb-2d.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Willkommen bei Schraubengott.at – Ihrem Experten für hochwertige Holzbauschrauben, metrische Schrauben, Muttern, Unterlegscheiben, Dübel und mehr. Wir bieten ein umfangreiches Sortiment an Befestigungsmaterialien, Montagezubehör und Speziallösungen für Handwerk, Bau und Industrie – alles bequem onli",
+   "category": "",
+   "offeredProducts": "STALOC Turbo Wipes Reinigungstücher 80St.; STALOC Heavy Duty Wipes Reinigungstücher 80St; Illbruck Reinigungstücher AA292, 100 St.; STALOC Biokraftreiniger 1 Liter; STALOC Biokraftreiniger 5 Liter",
+   "country": "AT",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -366210,6 +368523,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "sherloop.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-GB",
+   "profileUrl": "https://sherloop.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://sherloop.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Wähle deinen Schlauchschal aus fertigen Kollektionen, sende uns dein Design, oder lasse designen. Sherloop, ein wirksamer Werbeträger für jede Brand.",
+   "category": "",
+   "offeredProducts": "Sherloop; Geschenkgutschein",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "sheshaayurveda.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -367760,6 +370120,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "shop.easy-therm.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://shop.easy-therm.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://easytherm-infrarotheizung.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "easyTherm® Infrarotheizung online kaufen und bequem nach Hause zustellen lassen. Behaglich und zukunftssicher heizen mit easyTherm® Infrarotheizungen.",
+   "category": "",
+   "offeredProducts": "Infrarotheizung; Lichtrahmen; Funk-Aktor; Heizstrahler; Programmierbarer Funk-Thermostat",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "shop.ford.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -368118,6 +370525,53 @@
    "category": "Home, furniture & garden",
    "offeredProducts": "Produkte; Zeitschriften; Sonderhefte; Bücher",
    "country": "DE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "shop.lashesview.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://shop.lashesview.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://lashesview.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Natürlich schön mit ZAO Naturkosmetik & innovativen Wimpern. Vegane Produkte, zertifiziert & ohne schädliche Stoffe. Für dich & unsere Umwelt.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "KOSMETIK; Balsam; Shampoo; Augencreme; Wimpern; Bodylotion; Haarmaske; Nachfüllbare Make-up-Paletten & -Koffer",
+   "country": "AT",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -387049,6 +389503,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "spirulix.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://spirulix.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://spirulix.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Wir lieben Spirulina so sehr, dass wir sie selbst auf unserer Farm in Reidling in Niederösterreich kultivieren. Weil wir an Innovation in der Landwirtschaft glauben. Mit Spirulina aus eigener Produktion schaffen wir regionale Lebensmittel, die Tradition und neue Ideen verbinden.",
+   "category": "",
+   "offeredProducts": "SPIRULIX; Paket; Raumduft; Merch",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "spitfireaudio.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -387268,6 +389769,53 @@
    "category": "",
    "offeredProducts": "Fotografie; Rezept-PDF; Schokolade; Kuchen; Getränke; Käse; Speck; Süßigkeiten",
    "country": "DE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "splendido.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://splendido.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://b8fc43-2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Goldschmuck 585 & Silberschmuck 925, sorgfältig ausgewählt: Ketten, Ringe, Ohrringe, Armbänder. Gratis Versand & 30 Tage Rückgabe. Splendido Schmuck",
+   "category": "",
+   "offeredProducts": "Halsketten; Ohrschmuck; Armbänder; Ringe; Anhänger; Gift Card",
+   "country": "AT",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -388744,6 +391292,53 @@
    "offeredProducts": "Lyfix Exclusive; Daily Wear Kurti; Sarees",
    "country": "IN",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "spryng.shop",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-US",
+   "profileUrl": "https://spryng.shop/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://0a924q-wf.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Spryng",
+   "category": "",
+   "offeredProducts": "Bone, Joint & Cartilage",
+   "country": "US",
+   "region": "North America",
    "delivery": "shipping"
   },
   {
@@ -391061,6 +393656,45 @@
    "delivery": "shipping"
   },
   {
+   "domain": "staudigl.at",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://staudigl.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/0230c441-d67f-40ce-a7d0-2cf80fc737be",
+    "https://www.wixapis.com/ecom/ucp/0230c441-d67f-40ce-a7d0-2cf80fc737be/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.common.ask",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Entdecke Staudigl, dein Reformhaus und Naturparfumerie in der Wollzeile Wien, mit Naturkosmetik und gesunden Lebensmitteln.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": ""
+  },
+  {
    "domain": "stax.com.au",
    "status": "ucp",
    "platform": "Shopify",
@@ -391605,6 +394239,53 @@
    "category": "",
    "offeredProducts": "Brus carbonating bottle 0.8 l.; Pier LED lamp, portable H 25 cm; Stelton Clear+ water filter 3 Pcs; EM77 vacuum jug 0.5 l.; Brus carbonator",
    "country": "DK",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "stelzhammer.shop",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://stelzhammer.shop/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://8btu8e-gg.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Natürliche Pflegeprodukte für Pferde und Hunde – entwickelt aus eigener Erfahrung. Haut- & Fellpflege, Pflegesets und nachhaltige Lösungen von CXEVALO & CANELO.",
+   "category": "",
+   "offeredProducts": "CXEVALO Pferdepflege; CANELO Hundepflege; Geschenksets; CXEVALO Stallbedarf; Geschenkgutschein",
+   "country": "AT",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -392875,6 +395556,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "stofftrio.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-GB",
+   "profileUrl": "https://stofftrio.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://stofftrio.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Wir sind ein Stoffgeschäft in Munderfing, im Bezirk Braunau (Oberösterreich). Bei uns gibt es tolle Stoffe, wie Baumwolle, Jersey, Leinen, Sweat, French Terry oder Bündchenstoff. Wir bieten in unserem Online Shop ein umfangreiches Sortiment an hochqualitativen Stoffen.",
+   "category": "",
+   "offeredProducts": "Baumwolle; Leinen; Jersey Stoffpaket",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "stokomani.fr",
    "status": "ucp",
    "platform": "Shopify",
@@ -393479,6 +396207,55 @@
    "country": "SK",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "storchennest-babyshop.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://storchennest-babyshop.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://zn1w03-p3.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Babyspielzeug, Babykleidung, Kinderartikel, Outdoor u.v.m. Personalisierte Geschenke zur Taufe und Geburt! Jederzeit online bestellen - Schneller Versand! Storchennest Babyshop.",
+   "category": "Baby, kids & toys",
+   "offeredProducts": "Kleidung; Gutscheine",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "store.babyssb.co.jp",
@@ -394864,6 +397641,53 @@
    "category": "",
    "offeredProducts": "Crepe Suit Fabric; Pashmina Suit Fabric; Soft Pashmina Shawl; Chanderi Silk; Georgette Suit Fabric; Organza Suit Fabric; Velvet Suit; Pure Organza Suit Fabric",
    "country": "IN",
+   "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "studiojostore.com.au",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://studiojostore.com.au/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://studio-jo-store.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-au",
+   "description": "Shop Tegan Rae Jewellery at Studio Jo Store — water-safe gold necklaces, hypoallergenic earrings, tarnish free stackable bracelets, Avocado Zinc 100% natural SPF, Organic Hinu Hair Growth Oil & mindful gifts. Timeless pieces for everyday energy, movement and ritual-first living.",
+   "category": "Jewellery & accessories",
+   "offeredProducts": "EARRINGS; Bracelet; RING; Necklaces; Sunscreen; DRESSES; Hair Clip; Shirts & Tops",
+   "country": "AU",
    "region": "Asia-Pacific",
    "delivery": "shipping"
   },
@@ -396971,6 +399795,55 @@
    "category": "Jewellery & accessories",
    "offeredProducts": "Underwear-new; Cycling Shorts; Dry Feel Langot; UNO - Luxe; gift bag cart; gift pack; Diaper Pants; Thermal Wear",
    "country": "IN",
+   "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "superette.co.nz",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-NZ",
+   "profileUrl": "https://superette.co.nz/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://superette-new-zealand.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-nz",
+   "description": "Discover the latest designer fashion & top brands at Superette. Shop clothing, footwear, accessories & homeware. Find quality, timeless essentials. Shop now!",
+   "category": "Jewellery & accessories",
+   "offeredProducts": "Home - Room Decor - Art; Mens - Accessories - Hats and Beanies; Mens - Tops - Tees and Tops; Womens - Tops - Tees; Womens - Accessories - Other; Womens - Tops - Coats and Jackets; Womens - Jewellery - Earrings; Mens - Bottoms - Swim",
+   "country": "NZ",
    "region": "Asia-Pacific",
    "delivery": "shipping"
   },
@@ -417653,6 +420526,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "tidy-tech.shop",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://tidy-tech.shop/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://773c58-9a.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Wir bieten eine exklusive Auswahl an hochwertigen Handyhaltern und praktischem Zubehör für deinen Schreibtisch. Unser Ziel ist es, dir ein aufgeräumtes und effizientes Arbeitsumfeld zu ermöglichen, ohne dabei auf Stil zu verzichten. Entdecken unsere Produkte und gestalten deinen Arbeitsplatz noch he",
+   "category": "",
+   "offeredProducts": "The Office Bottle (500ml); TraySet; StorageDeck; LaptopStand; LaptopDock",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "tiedex.co.uk",
    "status": "ucp",
    "platform": "Shopify",
@@ -419104,6 +422024,53 @@
    "country": "FR",
    "region": "Western & Northern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "tirolish.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://tirolish.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://tirolish.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Tiroler Spezialitäten direkt aus dem Zillertal: Bergkäse, Speck, Butter & Genusspakete bequem online bestellen. Schnell & sicher in Österreich geliefert.",
+   "category": "",
+   "offeredProducts": "Käse; Fleisch- & Wurstwaren; Schokolade; Sirup; Antipasti; Nudeln; Salz; Konfitüre",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "tirtir.co.kr",
@@ -422828,6 +425795,55 @@
    "delivery": "shipping"
   },
   {
+   "domain": "tortenwelt.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://tortenwelt.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://sj1q1y-ws.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Alles für Backen, Tortendeko & unvergessliche Partys: Über 3.000 Artikel – von Backformen & Fondant bis Partyzubehör. Jetzt online bei Tortenwelt entdecken.",
+   "category": "",
+   "offeredProducts": "Weihnachtsstreusel; HLW Tortendekoration; Weihnachts Zuckerfiguren; Fondant; Weihnachts Partydekoration; Geburtstags Topper; Foto Tortenaufleger; Erstkommunion",
+   "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "tortli.pl",
    "status": "ucp",
    "platform": "Shopify",
@@ -424276,6 +427292,53 @@
    "category": "Beauty & personal care",
    "offeredProducts": "Knäufe; Tassen, Becher & Untertassen; Auflauf- & Backformen; Teetasse; Kannen & Karaffen; Kosmetik & Allzwecktaschen; Haken; Seifenschalen",
    "country": "DE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "trans4matix.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://trans4matix.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://asaezu-qg.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Trans4matix dein Onlineshop für Nahrungsergänzung, Gesundheitsprodukte & mehr. Entdecke außerdem Fitness, Ernährung, Mentaltraining & Coaching in Villach.",
+   "category": "Sports & outdoors",
+   "offeredProducts": "Nahrungsergänzung; Gutschein; Buch; Rezepte; Ernährungskonzept; Trainings- & Ernährungskonzept; Fitness Zubehör",
+   "country": "AT",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -428053,6 +431116,49 @@
    "country": "SK",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "tufina.al",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-DE",
+   "profileUrl": "https://tufina.al/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://tufina.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-al",
+   "description": "Dyqani i vetëm online për ora luksoze në Shqipëri! Zbuloni gamën e gjërë të orave Pionier, Theorema, me cmime speciale dhe ulje ekskluzive!",
+   "category": "Jewellery & accessories",
+   "offeredProducts": "Watches",
+   "country": "AL",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "tuftandneedle.com",
@@ -449016,6 +452122,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "wallner.bio",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://wallner.bio/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/de7e46bc-4701-4b6c-843d-2403e5250429",
+    "https://www.wixapis.com/ecom/ucp/de7e46bc-4701-4b6c-843d-2403e5250429/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Willkommen in unserem Reformhaus und Bio Bistro! Wir stehen für hochwertige Produkte, fachkundige. Beratung und genussvolle, gesunde Ernährung. Ihr Reformhaus Wallner",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": ""
+  },
+  {
    "domain": "wallpapersales.co.uk",
    "status": "ucp",
    "platform": "Shopify",
@@ -455346,6 +458489,53 @@
    "offeredProducts": "T-SHIRT; BOTTOM; OUTERWEAR; HOODIE/SWEATSHIRT; BAG; KNITWEAR; TOPWEAR; SKIRT",
    "country": "JP",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "whyat-fashion.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-GB",
+   "profileUrl": "https://www.whyat.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://whyat-de.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "WHYAT is an independent, family-run fashion brand based in Vienna, founded in 2018 by brothers Philipp and Bernhard Ledl. All pieces are designed in our Vienna Atelier, where most items are also made in small runs with a hands-on approach.",
+   "category": "Jewellery & accessories",
+   "offeredProducts": "Schmuck; Jacken; Kappen; T-Shirts; Hemden; BAG; KNIT; Hosen",
+   "country": "AT",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -463487,6 +466677,53 @@
    "category": "Home, furniture & garden",
    "offeredProducts": "Jumper; Ladies Gloves; mens sweater; Bedding; Hat; Gloves; Fleece; Tights",
    "country": "GB",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "youlookperfect.at",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-AT",
+   "profileUrl": "https://youlookperfect.at/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://youlookperfect.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-at",
+   "description": "Das österreichische Luxury-Loungewear-Label YOU LOOK PERFECT bietet Ihnen edle & hochwertige Merino-Strick-Loungewear, die fair und nachhaltig in der EU produziert wird. Perfekt zum Wohlfühlen und Relaxen. Jetzt in unserem Onlinestore shoppen!",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "",
+   "country": "AT",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
