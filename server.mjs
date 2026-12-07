@@ -192,7 +192,7 @@ function serve() {
   createServer(async (req, res) => {
     const url = new URL(req.url, 'http://localhost');
     // One line per request, path only (no query string, so searches stay private).
-    res.on('finish', () => console.log(req.method, url.pathname, res.statusCode, (req.headers['user-agent'] || '-').slice(0, 80)));
+    res.on('finish', () => console.log(req.method, url.pathname, res.statusCode, (req.headers['user-agent'] || '-').slice(0, 80), 'ae=' + (req.headers['accept-encoding'] || '-')));
     const json = (v, cache) => send(req, res, 200, JSON.stringify(v), undefined, cache);
     try {
       if (url.pathname === '/mcp') {
@@ -209,7 +209,11 @@ function serve() {
       if (url.pathname === '/') return send(req, res, 200, page, 'text/html; charset=utf-8', 'no-cache');
       if (scripts[url.pathname]) return send(req, res, 200, scripts[url.pathname], 'text/javascript; charset=utf-8', CACHE);
       if (url.pathname === '/api/shops') return json(search(db, Object.fromEntries(url.searchParams)), CACHE);
-      if (url.pathname === '/profiles/aboard.json') return send(req, res, 200, profile, 'application/json; charset=utf-8', CACHE);
+      if (url.pathname === '/profiles/aboard.json') {
+        // Never compressed: some agents' HTTP clients cannot decode gzip/br/zstd.
+        res.writeHead(200, { 'content-type': 'application/json; charset=utf-8', 'cache-control': CACHE, 'content-length': profile.length });
+        return res.end(req.method === 'HEAD' ? undefined : profile);
+      }
       if (url.pathname === '/api/facets') return send(req, res, 200, facetsJson, undefined, CACHE);
       if (url.pathname.startsWith('/api/shops/')) {
         const s = getShop(db, decodeURIComponent(url.pathname.slice(11)));
