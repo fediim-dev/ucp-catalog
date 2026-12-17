@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T11:52:20.029Z",
- "probed": 281368,
+ "generated": "2026-12-08T14:22:00.492Z",
+ "probed": 281467,
  "counts": {
-  "ucp": 10829,
-  "blocked": 30405,
-  "no-profile": 154235,
-  "throttled": 213,
-  "unreachable": 85686
+  "ucp": 10850,
+  "blocked": 30421,
+  "no-profile": 154286,
+  "throttled": 181,
+  "unreachable": 85729
  },
  "shops": [
   {
@@ -27470,6 +27470,47 @@
    "country": "US",
    "region": "North America",
    "delivery": "shipping"
+  },
+  {
+   "domain": "athletabrasil.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "pt-BR",
+   "profileUrl": "https://www.athletabrasil.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://athletabrasil.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-br"
   },
   {
    "domain": "athleticbrewing.com",
@@ -70920,6 +70961,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "casadecorloja.com.br",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://www.casadecorloja.com.br/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/38703dd3-c023-49a3-9709-9021e8c8f3ff",
+    "https://www.wixapis.com/ecom/ucp/38703dd3-c023-49a3-9709-9021e8c8f3ff/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-br",
+   "description": "",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "",
+   "country": "BR",
+   "region": "Latin America",
+   "delivery": ""
+  },
+  {
    "domain": "casadeluxe.ro",
    "status": "ucp",
    "platform": "Shopify",
@@ -70964,6 +71042,90 @@
    "offeredProducts": "Lenjerii de pat; Huse de pat",
    "country": "RO",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "casadoesporteoficial.com.br",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://casadoesporteoficial.com.br/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/4698561",
+    "https://ucp.tiendanube.com/stores/4698561/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-br",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "BR",
+   "region": "Latin America",
+   "delivery": "pickup; shipping"
+  },
+  {
+   "domain": "casaeartedecor.com.br",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "pt-BR",
+   "profileUrl": "https://casaeartedecor.com.br/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://casa-e-arte-loja-decor.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-br",
+   "description": "Artigos decorativos exclusivos para um lar cheio de design e personalidade. Frete grátis, parcelamento em 12x sem juros e desconto na primeira compra.",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "Escultura; Vaso; Pincel; Lupa; Porta Retrato; Taças e Copos; Centro de Mesa; Caixa/Livros Caixa",
+   "country": "BR",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -71156,6 +71318,53 @@
    "offeredProducts": "Parfum-odorizant ambient; Esenta parfum; Apa de Parfum Unisex; Extract Parfum Unisex; Extract Parfum Dama; Apa de Parfum Dama; Apa de Parfum Barbati; Extract Parfum Barbati",
    "country": "RO",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "casaquetem.com.br",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "pt-BR",
+   "profileUrl": "https://casaquetem.com.br/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://casaquetem.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-br",
+   "description": "casaquetem - Sua loja online de design e decoração. Utensílios e acessórios de decoração para sua casa, cozinha, quartos, sala e jardim.",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "Quadro; parafuso decorativo; Porta Retrato; Velas; travessas; Saboneteira; Escultura; Kit para Banheiro",
+   "country": "BR",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -118074,6 +118283,37 @@
    "delivery": "shipping"
   },
   {
+   "domain": "electronicsmexico.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.electronicsmexico.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/6131081",
+    "https://ucp.tiendanube.com/stores/6131081/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-mx"
+  },
+  {
    "domain": "elegantneastylove.cz",
    "status": "ucp",
    "platform": "Shoptet",
@@ -134248,6 +134488,49 @@
    "offeredProducts": "",
    "country": "",
    "region": "",
+   "delivery": ""
+  },
+  {
+   "domain": "farma24.mx",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-MX",
+   "profileUrl": "https://www.farma24.mx/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://nfefu8-wd.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-mx",
+   "description": "¡Grátis envíos express a todo México!",
+   "category": "Health & supplements",
+   "offeredProducts": "Genéricos; Cuidado Personal y Belleza; Bebidas; Material De Curación; Patentes; Vitaminas y Suplementos; Patentes Controlados; Genéricos Macros",
+   "country": "MX",
+   "region": "Latin America",
    "delivery": ""
   },
   {
@@ -166609,6 +166892,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "hapebrasil.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "pt-BR",
+   "profileUrl": "https://hapebrasil.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://hape-brasil.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-br",
+   "description": "Os melhores brinquedos educativos do mundo, com design premiado e madeira sustentável. Desenvolvidos para estimular criatividade, aprendizado e desenvolvimento infantil, com qualidade, diversão e propósito.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "Cozinha e Comidinhas de Brinquedo; Instrumento Musical Infantil; Brinquedo Sensorial para Bebê; Brinquedo Educativo; Faz de Conta e Profissões; Quebra-Cabeça; Brinquedo Musical Interativo; Jogo de Tabuleiro e Habilidade",
+   "country": "",
+   "region": "",
+   "delivery": ""
+  },
+  {
    "domain": "happilo.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -181451,6 +181781,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "houzerstore.com.mx",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-MX",
+   "profileUrl": "https://houzerstore.com.mx/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://hauzer-merama.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-mx",
+   "description": "Descubre Houzer, tu tienda en línea en México con una amplia variedad de productos para el hogar y oficina. Desde muebles para interiores, exteriores y asadores hasta albercas y cavas de vino. ¡Compra calidad y estilo hoy mismo!",
+   "category": "",
+   "offeredProducts": "Recámara; Sala y Comedor; Sombrillas; Baño; Escritorios/Restiradores; Albercas; Calentadores; Árboles de Navidad",
+   "country": "MX",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "howarth-timber.co.uk",
    "status": "ucp",
    "platform": "",
@@ -181920,6 +182297,49 @@
    "country": "SK",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "htmuebles.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-MX",
+   "profileUrl": "https://htmuebles.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://ht-muebles.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-mx",
+   "description": "Escritorios, mesas, sillas, closets, archiveros y más muebles para la oficina y el hogar. Ofrecemos una gran variedad de muebles de diseño moderno y de alta calidad. Somos la tienda oficial de uno de los mejores fabricantes del sector. Productos 100% mexicanos.",
+   "category": "",
+   "offeredProducts": "Escritorio; Silla de oficina; Zapatera; Closet modular colgador; Closets Repiseros; Silla multiusos; closet con cajon; Archivero",
+   "country": "MX",
+   "region": "Latin America",
+   "delivery": "shipping"
   },
   {
    "domain": "hubeni-skudcu.cz",
@@ -188265,6 +188685,53 @@
    "offeredProducts": "Accesorios; Cafés de origen; Packs de café en grano; Packs; Cafeteras Incapto; Cafeteras Sage; Cafés blend; Suscripción",
    "country": "ES",
    "region": "Southern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "incassa.mx",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-MX",
+   "profileUrl": "https://incassa.mx/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://qwaizc-t4.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-mx",
+   "description": "Compra muebles modernos en InCassa Muebles: sala, recámara, comedor, cocina, oficina, baño y decoración. Atención en CDMX, EDOMEX e Hidalgo.",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "mws_apo_generated",
+   "country": "MX",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -237134,6 +237601,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "lob.com.mx",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-MX",
+   "profileUrl": "https://lob.com.mx/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://lob-site.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-mx",
+   "description": "",
+   "category": "",
+   "offeredProducts": "Vestido Maxi; Pantalón Recto; Blusa Manga Larga; Vestido Midi; Chaleco; Playera Manga Corta; Chamarra; Jogger",
+   "country": "MX",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "lobey.cz",
    "status": "ucp",
    "platform": "Shoptet",
@@ -237645,6 +238155,53 @@
    "offeredProducts": "Bekleidung > Damen > Oberteile > Pullover; Bekleidung > Damen > Oberteile > Strickjacken; Bekleidung > Damen > Jacken & Mäntel > Jacken; Bekleidung > Damen > Oberteile > Sweatshirts; Bekleidung > Damen > Jacken & Mäntel > Mäntel; Schuhe > Herren > Stiefel; Bekleidung > Damen > Oberteile > Hoodies; B",
    "country": "HK",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "lojapalaciodosbrinquedos.com.br",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "pt-BR",
+   "profileUrl": "https://lojapalaciodosbrinquedos.com.br/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://palacio-dos-brinquedos-oficial.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-br",
+   "description": "Diversão garantida para todas as idades com novidades, educativos e presentes especiais. Compre online e receba em casa com praticidade e segurança.",
+   "category": "",
+   "offeredProducts": "Triciclo Infantil; Patinete Infantil; Carrinho de Passeio e Pedal",
+   "country": "BR",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -268285,6 +268842,53 @@
    "offeredProducts": "knit_sweater; shirt_blouse; cardigan; tote_bag; long_pants; jacket; blouson; parka",
    "country": "JP",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "mixed.com.br",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "pt-BR",
+   "profileUrl": "https://mixed.com.br/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://lojamixedstore.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-br",
+   "description": "Explore a moda feminina da Mixed. Descubra blusas, calças, casacos e acessórios para compor looks com elegância e personalidade. Encontre seu estilo.",
+   "category": "",
+   "offeredProducts": "Nacional",
+   "country": "BR",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -380640,6 +381244,43 @@
    "delivery": ""
   },
   {
+   "domain": "smarteletronicos.com.br",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://smarteletronicos.com.br/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/05f86ddb-3281-459a-a19e-f53f6109f50c",
+    "https://www.wixapis.com/ecom/ucp/05f86ddb-3281-459a-a19e-f53f6109f50c/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-br",
+   "description": "Encontre na SmartEletronicos os melhores acessórios para celulares e laptops. Gadgets inteligentes e tecnologia de ponta com promoções exclusivas e entrega segura. Transforme seu dia a dia com soluções práticas, qualidade garantida e o melhor preço do mercado. Explore nossa loja online, aproveite no",
+   "category": "",
+   "offeredProducts": "",
+   "country": "BR",
+   "region": "Latin America",
+   "delivery": ""
+  },
+  {
    "domain": "smartfit.gr",
    "status": "ucp",
    "platform": "Shopify",
@@ -386698,6 +387339,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "soubrasileirissima.com.br",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.soubrasileirissima.com.br/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/4289908",
+    "https://ucp.tiendanube.com/stores/4289908/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-br",
+   "description": "A Brasileir&iacute;ssima nasceu da paix&atilde;o pela beleza e a riqueza da cultura brasileira. Origin&aacute;ria de Salvador, desde 2003, estampamos em cada detalhe a diversidade.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "BR",
+   "region": "Latin America",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "soulflower.in",
    "status": "ucp",
    "platform": "Shopify",
@@ -390260,6 +390938,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "sportbras.com.br",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.sportbras.com.br/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/7654808",
+    "https://ucp.tiendanube.com/stores/7654808/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-br",
+   "description": "Outlet das melhores marcas de t&ecirc;nis, roupas e acess&oacute;rios com os menores pre&ccedil;os. Compre com 5% OFF no PIX ou parcele em at&eacute; 6x sem juros. Aproveite j&aacute;!",
+   "category": "Sports & outdoors",
+   "offeredProducts": "",
+   "country": "BR",
+   "region": "Latin America",
+   "delivery": ""
+  },
+  {
    "domain": "sportcarp.cz",
    "status": "ucp",
    "platform": "Shoptet",
@@ -390483,6 +391198,47 @@
    "delivery": "shipping"
   },
   {
+   "domain": "sportmasters.com.mx",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-MX",
+   "profileUrl": "https://sportmasters.com.mx/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://sportmasters-mx.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-mx"
+  },
+  {
    "domain": "sportnahrung-wehle.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -390575,6 +391331,49 @@
    "country": "DE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "sportpalace.com.mx",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-419",
+   "profileUrl": "https://sportpalace.com.mx/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://sport-palace-online.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-mx",
+   "description": "Compra tenis casuales y deportivos, playeras, shorts y sudaderas de Adidas, Puma, Asics, Reebok, Converse y más. Envío gratis en México. ¡Encuentra tu estilo en Sport Palace!",
+   "category": "Sports & outdoors",
+   "offeredProducts": "CALZADO; TEXTIL",
+   "country": "MX",
+   "region": "Latin America",
+   "delivery": ""
   },
   {
    "domain": "sportrabat.pl",
@@ -400654,6 +401453,55 @@
    "offeredProducts": "casasigradina; auto; ingrijire; bijuterii; copii",
    "country": "RO",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "suplementaria.com.br",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "pt-BR",
+   "profileUrl": "https://www.suplementaria.com.br/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://21m3mk-bz.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-br",
+   "description": "Compre whey protein, creatina, vitaminas, ômega 3 e mais na Suplementaria. Curadoria especializada, 4 lojas em Cuiabá e entrega para todo o Brasil.",
+   "category": "Health & supplements",
+   "offeredProducts": "Alimento Funcional; Whey Protein; Colágeno; Ômega-3; Aminoácidos; Barra de Proteína; Multivitamínico; Adoçante",
+   "country": "BR",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -438343,6 +439191,43 @@
    "country": "BR",
    "region": "Latin America",
    "delivery": "shipping"
+  },
+  {
+   "domain": "usebrasileiras.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.usebrasileiras.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/1211539",
+    "https://ucp.tiendanube.com/stores/1211539/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-br",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": ""
   },
   {
    "domain": "uspartshop.cz",
