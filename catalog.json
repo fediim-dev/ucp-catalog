@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T01:57:34.725Z",
- "probed": 281346,
+ "generated": "2026-12-19T02:00:15.260Z",
+ "probed": 281518,
  "counts": {
-  "ucp": 10900,
-  "blocked": 30409,
-  "no-profile": 154158,
+  "ucp": 10949,
+  "blocked": 30422,
+  "no-profile": 154257,
   "throttled": 135,
-  "unreachable": 85744
+  "unreachable": 85755
  },
  "shops": [
   {
@@ -15165,6 +15165,51 @@
    "delivery": "shipping"
   },
   {
+   "domain": "americanpetspanama.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://americanpetspanama.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://american-pets-panama.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "shipping"
+  },
+  {
    "domain": "americantourister.in",
    "status": "ucp",
    "platform": "Shopify",
@@ -21877,6 +21922,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "arcadenoe.com.gt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-419",
+   "profileUrl": "https://arcadenoe.com.gt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://arcade-noe.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "¡La MEJOR asesoría, surtido y calidad para tu mascota!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "arcadia.pt",
    "status": "ucp",
    "platform": "Shopify",
@@ -24425,6 +24517,49 @@
    "offeredProducts": "Aromă gel Turtă cu Julfă; Calendar Advent Aromat; Calendar Advent Aromat; Aromă Gel Caise; Aromă băuturi alcoolice Caise",
    "country": "RO",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "arrocha.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://arrocha.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://farmacias-arrocha.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -30336,6 +30471,49 @@
    "country": "US",
    "region": "North America",
    "delivery": ""
+  },
+  {
+   "domain": "autopartesyrepuestospty.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://autopartesyrepuestospty.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://partes-y-repuestos-inc.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "shipping"
   },
   {
    "domain": "autopia.bg",
@@ -38834,6 +39012,53 @@
    "delivery": ""
   },
   {
+   "domain": "bbb.com.pa",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://bbb.com.pa/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://e80fd9-3.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Encuentra en bbb Shoes & Boots la mayor variedad de zapatos de marca para toda la familia. Deportivos, mocasines y más. ¿Buscas renovar tu estilo? ¡Entra ya!",
+   "category": "Apparel & footwear",
+   "offeredProducts": "",
+   "country": "NL",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "bbguns4less.co.uk",
    "status": "ucp",
    "platform": "",
@@ -42882,6 +43107,53 @@
    "offeredProducts": "Vorratsgläser; Vasen; Küchenutensilien; Servierplatten; Salz & Pfefferstreuer; Frischhaltedosen; Schneidebretter; Backformen",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "benbetesh.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://benbetesh.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://benbeteshonline.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Tienda online de ropa y calzado en Panamá: polos, camisas, conjuntos deportivos, trajes de baño y accesorios para toda la familia. Compra fácil y rápido.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -63204,6 +63476,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "bulksupplements.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-US",
+   "profileUrl": "https://bulksupplements.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://bulksupplements.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "BulkSupplements.com Offers Pure Bulk Supplements, Vitamins, Minerals, Amino Acids, Herbal Extracts, Sweeteners and Protein Powders. Pure bulk powders.",
+   "category": "Health & supplements",
+   "offeredProducts": "",
+   "country": "US",
+   "region": "North America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "bulldogskincare.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -72625,6 +72944,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "caterpillargt.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://caterpillargt.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://cat-gt.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Compra aquí nuestra variedad de accesorios y calzado casual, formal e industrial, ofreciéndote la protección que necesitas. ¡Ofrecemos envío gratis!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "catit.co.uk",
    "status": "ucp",
    "platform": "Shopify",
@@ -73541,6 +73907,49 @@
    "offeredProducts": "Leather Sofas; Coffee/Side Tables; Fabric Sofas; Bed Frames; armchairs; Dining Tables; accessories; Dining Chairs",
    "country": "ID",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "cellmaxstore.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://cellmaxstore.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://ezi6et-nv.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "tu tienda de tecnología con mejores precios en Panamá, ubicados en el Dorado Mall",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -83512,6 +83921,102 @@
    "delivery": "shipping"
   },
   {
+   "domain": "columbiasportswear.gt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://columbiasportswear.gt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://ygp1iy-q8.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Bienvenido a Columbia Guatemala Descubre nuestra tienda online oficial en Guatemala, Somos tu aliado experto en aventuras al aire libre: desde caminatas y pesca hasta exploraciones urbanas y viajes.",
+   "category": "Sports & outdoors",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "columbiasportswear.pa",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://columbiasportswear.pa/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://columbiagt.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Descubre la tienda oficial de Columbia Sportswear en Panamá. Encuentra ropa, calzado, mochilas y accesorios de alta calidad para tus aventuras outdoor. Visítanos en Multiplaza, Albrook Mall, Metro Mall y Aeropuerto de Tocumen. ¡Equipos diseñados para deportes y outdoor!",
+   "category": "Sports & outdoors",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "columbovet.ro",
    "status": "ucp",
    "platform": "Shopify",
@@ -91073,6 +91578,45 @@
    "delivery": ""
   },
   {
+   "domain": "cuesapanama.com",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://cuesapanama.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/085ed49a-a308-4a1b-ac0b-b14090836689",
+    "https://www.wixapis.com/ecom/ucp/085ed49a-a308-4a1b-ac0b-b14090836689/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.common.ask",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Fabricación y venta de cuadernos, papelería y útiles escolares en Panamá.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": ""
+  },
+  {
    "domain": "cukierniabialecki.twojmarket.pl",
    "status": "ucp",
    "platform": "Shopify",
@@ -97354,6 +97898,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "decathlon.com.pa",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://decathlon.com.pa/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://decathlon-pan.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Compre productos deportivos auténticos y de alta calidad en línea con Decathlon Panamá. Echa un vistazo a las mejores ofertas en nuestros principales productos y accesorios deportivos.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "deciem.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -102066,6 +102653,51 @@
    "delivery": "shipping"
   },
   {
+   "domain": "dgjoyeros.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://dgjoyeros.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://dgjoyeros.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Encuentra la joya perfecta en DGjoyeros! Marketplace de joyería online con un amplio catálogo de joyas de plata y de oro. La mejor selección de joyas y complementos.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "dhaga.com.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -104356,6 +104988,53 @@
    "offeredProducts": "VOJ; JK; RAJENDER CLAY HANDICRAFT; Jewel City; Dr. Willmar Schwabe India; JS Fashion; Unanico",
    "country": "US",
    "region": "North America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "distritobelleza.com.gt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://distritobelleza.com.gt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://distrito-belleza-2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Distribuidores de marcas profesionales para la belleza por mayor y menor. Allure - Ardell - Be You - Duo - Gena - Gigi - Hollywood fashion secrets - Saphira - Supernail",
+   "category": "Apparel & footwear",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -124207,6 +124886,55 @@
    "delivery": ""
   },
   {
+   "domain": "epkpanama.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://epkpanama.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://epk-uat.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Diseño Francés de 0 a 14 años.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "epomaker.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -137119,6 +137847,55 @@
    "offeredProducts": "bundle",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "felix.com.pa",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://felix.com.pa/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://felix-maduro.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "ENVÍO GRATIS* en las Mejores Marcas de Lujo, Moda, Belleza, Perfumes, Maquillaje, Juguetes, Videojuegos, Accesorios y mucho más. Felix Online. Panamá",
+   "category": "Beauty & personal care",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -163684,6 +164461,100 @@
    "offeredProducts": "Mobilieji telefonai; Ekranų apsaugos; Telefonų dėklai; Išorinės baterijos; Buitiniai įkrovikliai; Kabeliai",
    "country": "LT",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "gt.kennethcolelatino.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://gt.kennethcolelatino.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kenneth-cole-guatemala.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Encuentra zapatos formales, tenis, ropa y accesorios Kenneth Cole para hombre y mujer en Guatemala. Compra online con envío nacional.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "gt.loccitane.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://gt.loccitane.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://loccitane-guatemala.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Descubra los productos naturales de L'Occitane para el cuidado de la piel, belleza y cosméticos orgánicos. Inspirados en la belleza de la Provenza Francesa.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -197691,6 +198562,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "jamar.com.pa",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://jamar.com.pa/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://jamarpty.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "La tienda No. 1 de Muebles para el hogar en Panamá líderes en diseño, calidad y garantía. Tenemos crédito fácil sin Abono Inicial.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "jamesfox.ie",
    "status": "ucp",
    "platform": "Shopify",
@@ -206293,6 +207211,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "kalea.com.gt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://kalea.com.gt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kalea-guatemala.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Descubre los muebles que marcan tendencia para dormitorios, salas, comedores y oficinas y accesorios para decoración. Gran variedad de estilos y diseños para los ambientes de tu casa.",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "kalendersale.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -209876,6 +210841,53 @@
    "offeredProducts": "VINYL; ミニチュアコレクション; ソフビ; 書籍",
    "country": "JP",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "kennedyhome.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-PA",
+   "profileUrl": "https://kennedyhome.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kennedyhome.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Encuentra de todo para tu hogar con una gran variedad de productos. Muebles, Alfombras, Hogar , Lamparas , Papel decorativo , Electronica, Ferreteria y mas!",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -231183,6 +232195,51 @@
    "delivery": ""
   },
   {
+   "domain": "lenarastoregt.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://lenarastoregt.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://elcisne-7888.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Encuentra los mejores productos de belleza en Lenara, incluyendo marcas como L'Oréal, Skala, Bissu, Nivea, Remington, Wahl, Babyliss y muchos más. Compra cosméticos, cuidado capilar, y más con descuentos exclusivos. ¡Visítanos y recibe asesoría personalizada!",
+   "category": "Beauty & personal care",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "lenawarszawa.pl",
    "status": "ucp",
    "platform": "Shopify",
@@ -242399,6 +243456,45 @@
    "delivery": ""
   },
   {
+   "domain": "lozurytech.com",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://lozurytech.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/bf481f36-0896-471e-88a0-26b1e4be0ae4",
+    "https://www.wixapis.com/ecom/ucp/bf481f36-0896-471e-88a0-26b1e4be0ae4/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.common.ask",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Descubre soluciones de impresión 3D en Panamá con Lozury Tech. Encuentra impresoras, filamentos y más para tus proyectos.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": ""
+  },
+  {
    "domain": "lskd.co",
    "status": "ucp",
    "platform": "Shopify",
@@ -250986,6 +252082,49 @@
    "offeredProducts": "",
    "country": "IN",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "maissibeautyshop.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://maissibeautyshop.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://maissi-beauty-shop-panama.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Maissi Beauty Shop Panamá",
+   "category": "Beauty & personal care",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -266933,6 +268072,53 @@
    "delivery": "pickup; shipping"
   },
   {
+   "domain": "miniaturapty.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://miniaturapty.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://miniaturapa.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Juguetes educativos, artículos para bebés y regalos para niños en Panamá. Marcas como Melissa & Doug, Picasso Tiles, Sassy e Infantino. ¡Compra en línea o visítanos!",
+   "category": "Books, art & hobby",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "minibrits.uk",
    "status": "ucp",
    "platform": "Shopify",
@@ -279108,6 +280294,92 @@
    "offeredProducts": "DOODLE DAISY | MATERNITY GEORGETTE MAXI ANKLE LENGTH; HEARTS & STAR | ZIPLESS MATERNITY PUFF SLEEVES | FULL LENGTH MAXI; LINES | ZIPLESS MATERNITY PUFF SLEEVES | FULL LENGTH MAXI; KAMADHENU& LOTUS | MATERNITY MAXI FULL LENGTH; GARDENORA | MATERNITY MAXI FULL LENGTH",
    "country": "IN",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "multidespensa.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-PA",
+   "profileUrl": "https://multidespensa.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://multidespensa.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Supermercado 100% online, ofreciendo productos de calidad y con renombre en el mercado panameño. Estamos disponibles para abastecer tu hogar y sin salir de casa, con una gran variedad de alimentos, bebidas y desechables, con precios asequibles y entrega rápida, donde tú nos indiques.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "multimax.net",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://multimax.net/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://tienda-multimax.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Tienda Multimax online, donde la tecnología se convierte en diversión. Envío a domicilio a todo Panamá o retira tus pedidos en nuestras sucursales. Compra en línea de forma segura y rápida y paga con Visa, Mastercard, AMEX o Yappy.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -293358,6 +294630,49 @@
    "offeredProducts": "Tops; Shorts; Pants; Tights; Sports Bras; Sweats; Outerwear; Accessories",
    "country": "AU",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "ninacosmeticos.com.gt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://ninacosmeticos.com.gt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://ninacosmeticsonline-9579.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Compra maquillaje original en Guatemala en Nina Cosméticos. Productos 100% auténticos de marcas como Maybelline, L’Oréal, e.l.f. y más. Envíos rápidos y precios competitivos. ¡Compra segura y promociones exclusivas para ti!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -311869,6 +313184,96 @@
    "delivery": "shipping"
   },
   {
+   "domain": "pa.attenza.net",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://pa.attenza.net/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://attenza-net.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Attenza Panamá",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "pa.kennethcolelatino.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://pa.kennethcolelatino.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kennethcole-panama.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Viste tu estilo con Kenneth Cole en Panamá. Calzado, ropa y accesorios para hombre y mujer con diseño moderno, calidad premium y compra online 100% seguro.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "pabex.hr",
    "status": "ucp",
    "platform": "Shoptet",
@@ -314514,6 +315919,53 @@
    "offeredProducts": "RFID Portemonnaie; RFID Portemonnaie Pro; Münzbörse; RFID Reisepasscover; Kulturbeutel; Rucksack Pouch; Kyoto; Valencia",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "par2.pa",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-US",
+   "profileUrl": "https://par2.pa/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://par2-panam-prod.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Conoce nuestra variedad de zapatos de vestir, casual, tenis, botas, sandalias, escolares, tacones y mucho más. ¡Entra aquí para comprar ahora!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -321794,6 +323246,55 @@
    "delivery": "shipping"
   },
   {
+   "domain": "perfumeplanet.com.pa",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GB",
+   "profileUrl": "https://perfumeplanet.com.pa/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://perfume-planet-sa.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Compra en línea los mejores perfumes para damas y caballeros, con envíos a todo el país, devoluciones fáciles y los mejores precios de Panamá. Disfruta de nuestra amplia colección de fragancias 100% originales y paga seguro online. ¡Entra ya!",
+   "category": "Beauty & personal care",
+   "offeredProducts": "",
+   "country": "US",
+   "region": "North America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "perfumeria.pl",
    "status": "ucp",
    "platform": "Shopify",
@@ -322728,6 +324229,45 @@
    "country": "AU",
    "region": "Asia-Pacific",
    "delivery": "shipping"
+  },
+  {
+   "domain": "petclickgt.com",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://petclickgt.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/2e3e3291-addf-44b0-aa38-b6afa95e2a08",
+    "https://www.wixapis.com/ecom/ucp/2e3e3291-addf-44b0-aa38-b6afa95e2a08/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.common.ask",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "PetClick Guatemala Rascadores para gatos, arañadores y escaladores. Accesorios para mascotas",
+   "category": "Pets",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
+   "delivery": ""
   },
   {
    "domain": "petermurphyelectrical.ie",
@@ -323911,6 +325451,49 @@
    "offeredProducts": "PETTENA ペットサークル オプションパーツ｜給水器・フードボウル・収納・マット; ARGO - 車輪; ［TITAN専用］ ペットカートクッション｜100%コットン・関節サポート・防水防汚; PETTENA 差額支払い専用リンク; 🖤【BLACK FRIDAY限定】 TERRA/ ORION 購入特典ギフト",
    "country": "JP",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "petto-shop.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://petto-shop.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://vhqses-dx.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Petto Panamá, tienda online de ropa, accesorios, juguetes, higiene y productos para perros y mascotas. Compra online en Petto Shop.",
+   "category": "Pets",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -351279,6 +352862,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "rikeli.com.gt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://rikeli.com.gt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://u0qedm-te.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Descubre en Rikeli el mejor calzado para dama, caballero y niños, junto con exclusivos accesorios para mujer. Estilo, confort y calidad en cada paso. ¡Compra online en Guatemala con envío rápido y seguro!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "rilancio.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -353697,6 +355327,53 @@
    "offeredProducts": "Chocolate Assorted; Chocolate Bars; Truffles; Nibble Bag; Custom; Hamper; Wafer Thins; christmas special",
    "country": "GB",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "rodelag.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://rodelag.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://rodelag-panama.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Encuentra la mejor selección de productos electrónicos en Rodelag Panamá, 75 años liderando el mercado. Los mejores precios y ofertas en lavadoras, televisores LED, celulares y mucho más.",
+   "category": "Electronics",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -364141,6 +365818,53 @@
    "category": "",
    "offeredProducts": "STALOC Turbo Wipes Reinigungstücher 80St.; STALOC Heavy Duty Wipes Reinigungstücher 80St; Illbruck Reinigungstücher AA292, 100 St.; STALOC Biokraftreiniger 1 Liter; STALOC Biokraftreiniger 5 Liter",
    "country": "AT",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "schuhe.shop",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-DE",
+   "profileUrl": "https://schuhe.shop/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://vnzuay-q3.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-de",
+   "description": "Schuhe shoppen mit Style: Entdecke vegane Highlights & Top-Marken wie Tamaris, Skechers & Dr. Martens – jetzt auf Schuhe.Shop. Versand? Easy gemacht – 3,95 €, das war’s.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "DE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -392959,6 +394683,45 @@
    "country": "HU",
    "region": "Central & Eastern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "sportmaniaonline.com",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://sportmaniaonline.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/99701ac3-fc53-4651-8a8b-5ade888d1c25",
+    "https://www.wixapis.com/ecom/ucp/99701ac3-fc53-4651-8a8b-5ade888d1c25/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.common.ask",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Todo para tu deporte favorito. Calzado, ropa, accesorios y equipamiento deportivo con entrega en toda Guatemala. Compra online de forma rápida y segura.",
+   "category": "Sports & outdoors",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
+   "delivery": ""
   },
   {
    "domain": "sportmasters.com.mx",
@@ -423321,6 +425084,100 @@
    "delivery": "shipping"
   },
   {
+   "domain": "tienda.cuadernosaguila.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://tienda.cuadernosaguila.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://cuadernos-aguila.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "¡Compra online cuadernos, útiles escolares, útiles de oficina y papelería!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "US",
+   "region": "North America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "tiendapanama.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://tiendapanama.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://tiendapanama.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "TiendaPanama",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "tierbedarf-pro.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -424861,6 +426718,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "titan.com.pa",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://titan.com.pa/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://titan-panama.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "Tienda online en Panamá. Electrónica, celulares, electrodomésticos, muebles, juguetes y más. Envío a domicilio en todo el país. Paga con Yappy o tarjeta.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "titan.fitness",
    "status": "ucp",
    "platform": "Shopify",
@@ -425826,6 +427730,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "todoaquigt.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://todoaquigt.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://n4ew9n-1r.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "TodoAqui Guatemala",
+   "category": "",
+   "offeredProducts": "",
+   "country": "BR",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "toggi.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -426548,6 +428495,55 @@
    "offeredProducts": "",
    "country": "US",
    "region": "North America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "tommysgrooming.pet",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://tommysgrooming.pet/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://txek0i-1z.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Compra alimento, snacks, juguetes, higiene, bienestar y accesorios para perros y gatos en Guatemala. Envío a domicilio y respaldo Tommy’s.",
+   "category": "Pets",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -438206,6 +440202,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "unimart.com.gt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GB",
+   "profileUrl": "https://unimart.com.gt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://unimart-gt.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Laptops, celulares, electrodomésticos, moda, hogar y más. Tienda online con envíos rápidos y compras 100% seguras en Guatemala.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "unionroasted.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -442981,6 +445024,53 @@
    "offeredProducts": "T-Shirt; Hoodie; Cap; Kissenhülle; ZIP-Hoodie; Handelsware (100000); Jacke; Poncho",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "vans.com.pa",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-PA",
+   "profileUrl": "https://vans.com.pa/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://vans-pa-prod.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-pa",
+   "description": "¡Bienvenido a tiendas Vans Panamá! Encuentra: calzado, accesorios y ropa para hombre, mujer y niño. Compra en línea con envío a domicilio o recoge en tienda.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "PA",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -449759,6 +451849,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "vinos.gt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://vinos.gt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://vinosgt.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Descubre la mejor selección de vinos importados y nacionales en Vinos.gt. Compra en línea con entrega en toda Guatemala. Calidad, sabor y elegancia en cada botella.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "vinoscout.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -449805,6 +451942,53 @@
    "offeredProducts": "rotwein; weisswein; whisky; grappa; likör; champagne; roséwein; geschenkverpackungen",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "vinoteca.gt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://vinoteca.gt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://vinoteca-gt.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "Vinoteca Guatemala. Seleccionamos y Comercializamos Vinos, Licores, Champagne, comida gourmet y productos de alta calidad para consentirte",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -471830,6 +474014,53 @@
    "offeredProducts": "Mules; Wedges; Heels; Flats",
    "country": "PK",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "zapatos.gt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GT",
+   "profileUrl": "https://zapatos.gt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://zapatos-gt.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-gt",
+   "description": "¡HASTA UN 70% DE DESCUENTO! Encuentra las mejores ofertas en zapatos, ropa y accesorios para toda ocasión. Compra en línea, fácil y seguro.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GT",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
