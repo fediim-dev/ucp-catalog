@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T01:52:13.740Z",
- "probed": 281247,
+ "generated": "2026-12-19T01:53:29.087Z",
+ "probed": 281286,
  "counts": {
-  "ucp": 10867,
+  "ucp": 10896,
   "blocked": 30398,
-  "no-profile": 154118,
+  "no-profile": 154123,
   "throttled": 135,
-  "unreachable": 85729
+  "unreachable": 85734
  },
  "shops": [
   {
@@ -5713,6 +5713,43 @@
    "country": "PK",
    "region": "Asia-Pacific",
    "delivery": "shipping"
+  },
+  {
+   "domain": "adrenaline.com.ar",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://adrenaline.com.ar/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/4853818",
+    "https://ucp.tiendanube.com/stores/4853818/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "Gafas de Sol en 8X1 &iexcl;Pag&aacute; 1 y llevate 8 gafas! Descubr&iacute; mas de +100 Modelos y colores. 6 Cuotas Sin Inter&eacute;s.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AR",
+   "region": "Latin America",
+   "delivery": ""
   },
   {
    "domain": "adrianwolf.co.uk",
@@ -13640,6 +13677,43 @@
    "delivery": ""
   },
   {
+   "domain": "alteregoitalycolombia.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.alteregoitalycolombia.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/6077371",
+    "https://ucp.tiendanube.com/stores/6077371/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "alternatescents.in",
    "status": "ucp",
    "platform": "Shopify",
@@ -21429,6 +21503,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "ar.ilovea2.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://ar.ilovea2.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/681876",
+    "https://ucp.tiendanube.com/stores/681876/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "Compr&aacute; productos de Salud y Belleza por internet. Tenemos promos , ojos y m&aacute;s. Hac&eacute; tu pedido y pagalo online.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "arabianaroma.in",
    "status": "ucp",
    "platform": "Shopify",
@@ -27510,7 +27621,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "world-br"
+   "list": "world-br",
+   "description": "Desde 1935, vestindo diversos athletas e clubes!!! Em nossa loja, você encontra os melhores produtos de futebol, futevôlei, futsal e muito mais",
+   "category": "",
+   "offeredProducts": "Camiseta Oficial Confiança 2027 Azul; Camiseta Oficial Confiança 2027 Branca; Camiseta Oficial Confiança 2027 Amarela; Camiseta Oficial Confiança 2027 Preto; Camisa Oficial Sancor",
+   "country": "BR",
+   "region": "Latin America",
+   "delivery": "shipping"
   },
   {
    "domain": "athleticbrewing.com",
@@ -66486,6 +66603,43 @@
    "delivery": ""
   },
   {
+   "domain": "cafekumanday.com.co",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.cafekumanday.com.co/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/5577196",
+    "https://ucp.tiendanube.com/stores/5577196/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "cafemontana.cz",
    "status": "ucp",
    "platform": "Shoptet",
@@ -72291,6 +72445,43 @@
    "country": "RO",
    "region": "Central & Eastern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "cataleia.com.ar",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://cataleia.com.ar/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/4950110",
+    "https://ucp.tiendanube.com/stores/4950110/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "Cataleia: ropa femenina online. Vestidos, jeans, sweaters y accesorios en tendencia. Dise&ntilde;o propio, env&iacute;os a todo el pa&iacute;s y cuotas sin inter&eacute;s.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AR",
+   "region": "Latin America",
+   "delivery": ""
   },
   {
    "domain": "catalina.sk",
@@ -79344,6 +79535,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "claramentebebes.com.ar",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://claramentebebes.com.ar/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/317286",
+    "https://ucp.tiendanube.com/stores/317286/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "Una compra, todo resuelto. Ajuares para bebes, bodies, babuchas, camperitas, mantas y mucho m&aacute;s. Todo para reci&eacute;n nacidos 100% Algod&oacute;n. Compr&aacute; online ahora y ..",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AR",
+   "region": "Latin America",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "clare.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -83356,6 +83584,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "comajoyeria.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.comajoyeria.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/5914042",
+    "https://ucp.tiendanube.com/stores/5914042/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "Joyas &uacute;nicas en plata 925 hechas a mano en Bogot&aacute;. COMA crea piezas en ediciones limitadas con dise&ntilde;o consciente y formas org&aacute;nicas.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "comauto.bg",
    "status": "ucp",
    "platform": "Shopify",
@@ -83914,6 +84179,43 @@
    "country": "RO",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "companiadechocolates.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.companiadechocolates.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/1848220",
+    "https://ucp.tiendanube.com/stores/1848220/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "Desarrollamos la m&aacute;s alta l&iacute;nea de chocolates gourmet, innovando y respetando los or&iacute;genes del cacao y las t&eacute;cnicas antiguas de elaboraci&oacute;n.",
+   "category": "Food & drink",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
   },
   {
    "domain": "compartes.com",
@@ -114262,6 +114564,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "eatbox.com.ar",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.eatbox.com.ar/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/1157505",
+    "https://ucp.tiendanube.com/stores/1157505/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AR",
+   "region": "Latin America",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "eatfishwife.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -118389,7 +118728,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "world-mx"
+   "list": "world-mx",
+   "description": "Compra productos de Electr&oacute;nica/IT/Computaci&oacute;n por internet. Tenemos computaci&oacute;n, videojuegos y m&aacute;s. Haz tu pedido y paga en l&iacute;nea.",
+   "category": "Electronics",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
   },
   {
    "domain": "elegantneastylove.cz",
@@ -127588,6 +127933,37 @@
    "country": "IN",
    "region": "Asia-Pacific",
    "delivery": "shipping"
+  },
+  {
+   "domain": "etiquetanegra.us",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://etiquetanegra.us/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/6873416",
+    "https://ucp.tiendanube.com/stores/6873416/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar"
   },
   {
    "domain": "etrafika.cz",
@@ -151483,6 +151859,43 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "garmin.com.ar",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://garmin.com.ar/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/7799432",
+    "https://ucp.tiendanube.com/stores/7799432/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "Tres simples palabras que describen nuestros productos, nuestra empresa, nuestra cultura&hellip; nuestro futuro. Dise&ntilde;ados para durar.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AR",
+   "region": "Latin America",
+   "delivery": "pickup; shipping"
   },
   {
    "domain": "garnelio.de",
@@ -208583,6 +208996,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "kbeautyshop.com.co",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://kbeautyshop.com.co/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/1945369",
+    "https://ucp.tiendanube.com/stores/1945369/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "kcshop.sk",
    "status": "ucp",
    "platform": "Shoptet",
@@ -223530,6 +223980,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "lagrimal.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://lagrimal.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/996109",
+    "https://ucp.tiendanube.com/stores/996109/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "Marca de ropa inspirada en la est&eacute;tica del tatuaje tradicional, creada en Medell&iacute;n Colombia a finales del 2018.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "lahorestationers.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -225545,6 +226032,43 @@
    "offeredProducts": "",
    "country": "CZ",
    "region": "Central & Eastern Europe",
+   "delivery": ""
+  },
+  {
+   "domain": "laska.com.co",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.laska.com.co/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/553318",
+    "https://ucp.tiendanube.com/stores/553318/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "Compr&aacute; productos de Indumentaria por internet. Tenemos nuevo, blackweek y m&aacute;s. Hac&eacute; tu pedido y pagalo online.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
    "delivery": ""
   },
   {
@@ -229502,6 +230026,43 @@
    "country": "DE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "legionextranjera.com.ar",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://legionextranjera.com.ar/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/6015919",
+    "https://ucp.tiendanube.com/stores/6015919/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AR",
+   "region": "Latin America",
+   "delivery": "pickup; shipping"
   },
   {
    "domain": "legit.co.za",
@@ -252375,6 +252936,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "mandipets.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://mandipets.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/3239156",
+    "https://ucp.tiendanube.com/stores/3239156/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "Compra productos de Mandi Pets por internet. Tenemos para perros, para gatos y m&aacute;s. Haz tu pedido y paga en l&iacute;nea.",
+   "category": "Pets",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "mandjur.co.id",
    "status": "ucp",
    "platform": "Shopify",
@@ -254368,6 +254966,43 @@
    "country": "LT",
    "region": "Central & Eastern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "maria-cher.com.ar",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://maria-cher.com.ar/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/7995786",
+    "https://ucp.tiendanube.com/stores/7995786/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "Maria Cher: indumentaria y accesorios de mujer con estilo propio. Jeans, vestidos, carteras y beauty. Env&iacute;o a toda Argentina y cuotas sin inter&eacute;s.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "",
+   "country": "AR",
+   "region": "Latin America",
+   "delivery": "pickup; shipping"
   },
   {
    "domain": "marialina-juwelen.de",
@@ -266119,6 +266754,43 @@
    "country": "JP",
    "region": "Asia-Pacific",
    "delivery": "shipping"
+  },
+  {
+   "domain": "minianima.com.ar",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://minianima.com.ar/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/91614",
+    "https://ucp.tiendanube.com/stores/91614/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "Ropa para beb&eacute;s y chicos de 0 a 8 a&ntilde;os, de dise&ntilde;o propio y fabricada en Argentina. 4,9 ★ en Google. Env&iacute;os a todo el pa&iacute;s y cambios en 60 d&iacute;as.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AR",
+   "region": "Latin America",
+   "delivery": "pickup; shipping"
   },
   {
    "domain": "minibrits.uk",
@@ -306736,6 +307408,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "orangeupcol.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.orangeupcol.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/3983106",
+    "https://ucp.tiendanube.com/stores/3983106/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "Asesor&iacute;as y Cursos de Marketing Digital en para Emprendedores, Instagram y Facebook Marketing.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": ""
+  },
+  {
    "domain": "orbitkey.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -314344,6 +315053,43 @@
    "delivery": ""
   },
   {
+   "domain": "parpar.com.co",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://parpar.com.co/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/6044324",
+    "https://ucp.tiendanube.com/stores/6044324/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "Descubre shampoos, t&oacute;nicos, aguas micelares, difusores y m&aacute;s. Productos PARPAR naturales, libres de alcohol, parabenos, colorantes. Compra online en Colombia.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "parrotup.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -320440,6 +321186,43 @@
    "country": "GB",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "perfectaaccesorios.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://perfectaaccesorios.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/5520655",
+    "https://ucp.tiendanube.com/stores/5520655/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
   },
   {
    "domain": "perfectcollections.shop",
@@ -334152,6 +334935,43 @@
    "country": "PL",
    "region": "Central & Eastern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "primia.com.co",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.primia.com.co/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/430276",
+    "https://ucp.tiendanube.com/stores/430276/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
   },
   {
    "domain": "primium.in",
@@ -353394,6 +354214,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "roosteralhorno.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.roosteralhorno.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/206939",
+    "https://ucp.tiendanube.com/stores/206939/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "rootandsoil.in",
    "status": "ucp",
    "platform": "Shopify",
@@ -361194,6 +362051,43 @@
    "offeredProducts": "",
    "country": "CZ",
    "region": "Central & Eastern Europe",
+   "delivery": ""
+  },
+  {
+   "domain": "saucony.com.ar",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://saucony.com.ar/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/1498432",
+    "https://ucp.tiendanube.com/stores/1498432/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "Corr&eacute; con comodidad, seguridad y estilo. Descubr&iacute; zapatillas e indumentaria Saucony. Env&iacute;os a todo el pa&iacute;s, cuotas sin inter&eacute;s y ofertas imperdibles.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AR",
+   "region": "Latin America",
    "delivery": ""
   },
   {
@@ -379344,6 +380238,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "skinfree.com.ar",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://skinfree.com.ar/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/324065",
+    "https://ucp.tiendanube.com/stores/324065/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ar",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AR",
+   "region": "Latin America",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "skingredients.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -391839,7 +392770,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "world-mx"
+   "list": "world-mx",
+   "description": "Tienda de Deportes en linea y tienda Oficial Club Puebla. Practica tu deporte favorito con el calzado, ropa y accesorios deportivos adecuados. Ofertas únicas en ropa, calzado y accesorios deportivos. ¡Disfruta del deporte al máximo!",
+   "category": "Sports & outdoors",
+   "offeredProducts": "Calzado; Accesorios y Equipo; Ropa; Textil",
+   "country": "MX",
+   "region": "Latin America",
+   "delivery": "shipping"
   },
   {
    "domain": "sportnahrung-wehle.de",
@@ -394029,6 +394966,43 @@
    "country": "IN",
    "region": "Asia-Pacific",
    "delivery": "shipping"
+  },
+  {
+   "domain": "stanziahome.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.stanziahome.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/794186",
+    "https://ucp.tiendanube.com/stores/794186/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
   },
   {
    "domain": "stapelstein.de",
@@ -441613,6 +442587,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "vanessanino.com.co",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.vanessanino.com.co/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/1125785",
+    "https://ucp.tiendanube.com/stores/1125785/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
+  },
+  {
    "domain": "vanocniretezy.cz",
    "status": "ucp",
    "platform": "Shoptet",
@@ -444379,6 +445390,43 @@
    "offeredProducts": "",
    "country": "SK",
    "region": "Central & Eastern Europe",
+   "delivery": ""
+  },
+  {
+   "domain": "velmost.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://velmost.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/105052",
+    "https://ucp.tiendanube.com/stores/105052/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "Streetwear hecho en Colombia desde 2012. Ropa fresca para la playa y la ciudad , env&iacute;os a toda Colombia.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
    "delivery": ""
   },
   {
@@ -472316,6 +473364,43 @@
    "country": "RO",
    "region": "Central & Eastern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "zenplug.co",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://zenplug.co/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://ucp.tiendanube.com/stores/4373628",
+    "https://ucp.tiendanube.com/stores/4373628/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-co",
+   "description": "Zenplug una marca de Native Brands SAS NIT 901.843.694-7",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "pickup; shipping"
   },
   {
    "domain": "zenvorasmart.in",
