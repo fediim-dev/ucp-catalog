@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T14:22:00.492Z",
- "probed": 281467,
+ "generated": "2026-12-19T01:48:52.042Z",
+ "probed": 281209,
  "counts": {
-  "ucp": 10850,
-  "blocked": 30421,
-  "no-profile": 154286,
-  "throttled": 181,
-  "unreachable": 85729
+  "ucp": 10867,
+  "blocked": 30390,
+  "no-profile": 154103,
+  "throttled": 135,
+  "unreachable": 85714
  },
  "shops": [
   {
@@ -49744,6 +49744,47 @@
    "delivery": "shipping"
   },
   {
+   "domain": "blackhorse.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://blackhorse.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://blackhorsefi.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fi"
+  },
+  {
    "domain": "blackhorselane.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -61826,6 +61867,43 @@
    "country": "DE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "bubbleroom.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://bubbleroom.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://bubbleroom-finland.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-fi"
   },
   {
    "domain": "bubufabrics.hr",
@@ -165529,6 +165607,47 @@
    "delivery": "shipping"
   },
   {
+   "domain": "hairlust.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://hairlust.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://hairlust-fi.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fi"
+  },
+  {
    "domain": "hairoriginals.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -166013,6 +166132,47 @@
    "country": "FI",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "halti.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://halti.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://halti-store.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fi"
   },
   {
    "domain": "hamachi.mk",
@@ -176641,6 +176801,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "hiustuote.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://hiustuote.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://hiustuote.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-fi"
+  },
+  {
    "domain": "hiutdenim.co.uk",
    "status": "ucp",
    "platform": "Shopify",
@@ -181744,6 +181941,47 @@
    "country": "IN",
    "region": "Asia-Pacific",
    "delivery": "shipping"
+  },
+  {
+   "domain": "houseoforganic.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-GB",
+   "profileUrl": "https://houseoforganic.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://houseoforganic.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fi"
   },
   {
    "domain": "houseofrohl.com",
@@ -221469,6 +221707,47 @@
    "delivery": "shipping"
   },
   {
+   "domain": "laatukoru.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://laatukoru.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://laatukoru.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fi"
+  },
+  {
    "domain": "labbok.gr",
    "status": "ucp",
    "platform": "Shopify",
@@ -238250,6 +238529,47 @@
    "country": "BR",
    "region": "Latin America",
    "delivery": "shipping"
+  },
+  {
+   "domain": "lolalykke.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-FI",
+   "profileUrl": "https://lolalykke.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://lola-lykke.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fi"
   },
   {
    "domain": "lolaraefashion.co.uk",
@@ -274752,6 +275072,45 @@
    "delivery": "shipping"
   },
   {
+   "domain": "mosainteriors.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://mosainteriors.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://n1e1q6-sd.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-fi"
+  },
+  {
    "domain": "mosbeauty.ro",
    "status": "ucp",
    "platform": "Shopify",
@@ -278196,6 +278555,47 @@
    "country": "EE",
    "region": "Central & Eastern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "muotitassu.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://muotitassu.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://virtari.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fi"
   },
   {
    "domain": "mura.ne.jp",
@@ -286559,6 +286959,47 @@
    "country": "GB",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "naturelle.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-GB",
+   "profileUrl": "https://naturelle.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://naturelle-fi.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fi"
   },
   {
    "domain": "naturemade.com",
@@ -295523,6 +295964,49 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "northoutdoor.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://northoutdoor.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://northoutdoor-fi.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fi"
   },
   {
    "domain": "northstarroast.com",
@@ -339496,6 +339980,43 @@
    "delivery": "shipping"
   },
   {
+   "domain": "puuhabox.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://puuhabox.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://1h0emu-h2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-fi"
+  },
+  {
    "domain": "puzzlegarden.hu",
    "status": "ucp",
    "platform": "Shopify",
@@ -377236,6 +377757,47 @@
    "delivery": "shipping"
   },
   {
+   "domain": "sisustusrustiikki.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://sisustusrustiikki.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://1f4ms7-mu.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fi"
+  },
+  {
    "domain": "sitarastudio.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -391102,6 +391664,47 @@
    "country": "IT",
    "region": "Southern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "sporthammer.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://sporthammer.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://09rt0t-kt.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fi"
   },
   {
    "domain": "sportitfirst.co.uk",
@@ -435060,6 +435663,45 @@
    "delivery": "shipping"
   },
   {
+   "domain": "uittokalusto.fi",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fi-FI",
+   "profileUrl": "https://uittokalusto.fi/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://uittokalusto-live-2paz6esv.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-fi"
+  },
+  {
    "domain": "uk.gymshark.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -443738,6 +444380,49 @@
    "country": "SK",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "veloboutiquepro.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fr-FR",
+   "profileUrl": "https://veloboutiquepro.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://https-www-veloboutiquepro-com.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-fr"
   },
   {
    "domain": "velocity-group.de",
