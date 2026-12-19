@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T01:54:58.519Z",
- "probed": 281288,
+ "generated": "2026-12-19T01:56:02.721Z",
+ "probed": 281321,
  "counts": {
-  "ucp": 10896,
-  "blocked": 30399,
-  "no-profile": 154124,
+  "ucp": 10897,
+  "blocked": 30404,
+  "no-profile": 154144,
   "throttled": 135,
-  "unreachable": 85734
+  "unreachable": 85741
  },
  "shops": [
   {
@@ -49899,7 +49899,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "blackhorselane.com",
@@ -62020,7 +62026,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "bubufabrics.hr",
@@ -118177,6 +118189,49 @@
    "delivery": ""
   },
   {
+   "domain": "ekuhogar.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-GB",
+   "profileUrl": "https://ekuhogar.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://hkcjit-a2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ec",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": "shipping"
+  },
+  {
    "domain": "elan.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -166064,7 +166119,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "Perustuen pohjoismaisiin juuriimme valmistamme laadukasta, luonnollista ja leikkisää hiustenhoitoa kestävän kehityksen, innovatiivisuuden ja läpinäkyvyyden periaatteilla.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "hairoriginals.com",
@@ -166591,7 +166652,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "hamachi.mk",
@@ -177254,7 +177321,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "Shoppaile kotimaisesta verkkokaupasta hiustenpidennykset ja hiustuotteet nopealla toimituksella! Paljon hiustuote & pidennys uutuuksia ja tarjouksia, tutustu shampoihin, hoitoaineisiin, hiusöljyihin, muotoilutuotteeisiin ja tarvikkeisiin netissä.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "hiutdenim.co.uk",
@@ -182400,7 +182473,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "Löydät valikoimasta luonnonkosmetiikkaa, luomutuotteita ja luonnollisia valintoja. Suomalainen yritys, jolle on tärkeää ystävälliset hinnat ja palvelu sekä nopeat toimitukset. Suosittuja brändejä ovat Evolve Organic Beauty, Djusie, Uoga Uoga, Lily Lolo ja Laboratoires de Biarritz - Alga Maris sekä m",
+   "category": "Beauty & personal care",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "houseofrohl.com",
@@ -222201,7 +222280,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "Tuhansien tuotteiden valikoima sormuksia, koruja, kelloja, älykelloja ja lahjatavaroita. 30 päivän vaihto- ja palautusoikeus. Tutustu verkkokauppaan.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "labbok.gr",
@@ -239136,7 +239221,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "Explore breast pumps, pregnancy support belts and postpartum belly wraps from Lola&Lykke. Discover Bloome, our wearable pump with built-in warmth.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "lolaraefashion.co.uk",
@@ -275786,7 +275877,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "mosbeauty.ro",
@@ -279273,7 +279370,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "Muotitassu on suomalainen verkkokauppa, joka on erikoistunut lemmikkien designiin, lemmikkirattaisiin ja turvalliseen matkustamiseen koirien ja kissojen kanssa.",
+   "category": "Pets",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "mura.ne.jp",
@@ -287677,7 +287780,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "Naturelle.fi - suomalainen luonnonkosmetiikan verkkokauppa | Olemme valinneet Sinua varten luonnonkosmetiikan parhaat merkit.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "naturemade.com",
@@ -296684,7 +296793,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "North Outdoor on suomalainen merinovillabrändi, joka suunnittelee Pohjolan olosuhteisiin tehtyjä laadukkaita merinovaatteita. Löydät valikoimastamme ajattomia neuleita, kerrastoja ja asusteita, joissa yhdistyvät mukavuus, kestävyys ja monikäyttöisyys.",
+   "category": "Sports & outdoors",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "northstarroast.com",
@@ -340840,7 +340955,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "Laadukkaat seksilelut, liukuvoiteet ja seksikkäät alusvaatteet huomaamattomasti kotiisi. Nopea ja huomaamaton toimitus – tervetuloa ostoksille PuuhaBoxiin!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "puzzlegarden.hu",
@@ -378695,7 +378816,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "Sisustusrustiikki",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "sitarastudio.pk",
@@ -392641,7 +392768,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "Sporthammer",
+   "category": "Sports & outdoors",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "sportitfirst.co.uk",
@@ -436679,7 +436812,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "eu-fi"
+   "list": "eu-fi",
+   "description": "Uittokalustolta löydät välineet metsätöihin, puutarhaan, metsästykseen, kalastukseen, metsäteollisuuteen, koneyrittäjille ja retkeilyyn. Tilaa verkosta tai käy Savonlinnan tai Tampereen myymälässä.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "uk.gymshark.com",
@@ -445476,7 +445615,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "eu-fr"
+   "list": "eu-fr",
+   "description": "Votre vélo idéal parmi notre large gamme : vélos de route, VTT, vélos électriques, etc. Livraison Gratuite. Accessoires et équipements cyclistes à bas prix.",
+   "category": "Sports & outdoors",
+   "offeredProducts": "",
+   "country": "FR",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "velocity-group.de",
