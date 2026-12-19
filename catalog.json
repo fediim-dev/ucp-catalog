@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-19T01:53:29.087Z",
- "probed": 281286,
+ "generated": "2026-12-19T01:54:58.519Z",
+ "probed": 281288,
  "counts": {
   "ucp": 10896,
-  "blocked": 30398,
-  "no-profile": 154123,
+  "blocked": 30399,
+  "no-profile": 154124,
   "throttled": 135,
   "unreachable": 85734
  },
@@ -127963,7 +127963,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "world-ar"
+   "list": "world-ar",
+   "description": "Descubr&iacute; prendas, accesorios y calzado con estilo, calidad e identidad propia. Compr&aacute; en nuestra web y recib&iacute; en tu casa, en cualquier punto del pa&iacute;s.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "US",
+   "region": "North America",
+   "delivery": ""
   },
   {
    "domain": "etrafika.cz",
