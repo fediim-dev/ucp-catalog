@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T01:56:02.721Z",
- "probed": 281321,
+ "generated": "2026-12-19T01:57:34.725Z",
+ "probed": 281346,
  "counts": {
-  "ucp": 10897,
-  "blocked": 30404,
-  "no-profile": 154144,
+  "ucp": 10900,
+  "blocked": 30409,
+  "no-profile": 154158,
   "throttled": 135,
-  "unreachable": 85741
+  "unreachable": 85744
  },
  "shops": [
   {
@@ -188040,6 +188040,49 @@
    "delivery": ""
   },
   {
+   "domain": "ilumel.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-DO",
+   "profileUrl": "https://ilumel.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://ilumel-santo-domigo.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-do",
+   "description": "Descubre la experiencia de ILUMEL en la web. Ordena y recoge tu pedido en nuestras tiendas!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "DO",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "ilva.dk",
    "status": "ucp",
    "platform": "Shopify",
@@ -292367,6 +292410,53 @@
    "offeredProducts": "shop-bundle; Sweater; Women Shirts & Tops; Women Pants; Apparel & Accessories; Dog Apparel; Decor; Women Dresses",
    "country": "IN",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "nicolajoyeria.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-CR",
+   "profileUrl": "https://nicolajoyeria.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://nicola-joyeria.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-cr",
+   "description": "Compra online la joyería más linda del mundo mundial 😀 Encuentra anillos, pulseras, cadenas, aretes, tobilleras, charms PANDORA, acero y plata 925 😇 al detalle o al mayor en Costa Rica",
+   "category": "",
+   "offeredProducts": "",
+   "country": "CR",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -438065,6 +438155,55 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "unimart.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-CR",
+   "profileUrl": "https://unimart.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://comprasmax.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-cr",
+   "description": "Laptops, celulares, electrodomésticos, moda, hogar y más. Tienda online con envíos rápidos y compras 100% seguras en Costa Rica.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "CR",
+   "region": "Latin America",
+   "delivery": "shipping"
   },
   {
    "domain": "unionroasted.com",
