@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T02:00:15.260Z",
- "probed": 281518,
+ "generated": "2026-12-23T11:54:01.381Z",
+ "probed": 282110,
  "counts": {
-  "ucp": 10949,
-  "blocked": 30422,
-  "no-profile": 154257,
-  "throttled": 135,
-  "unreachable": 85755
+  "ucp": 10994,
+  "blocked": 30471,
+  "no-profile": 154688,
+  "throttled": 121,
+  "unreachable": 85836
  },
  "shops": [
   {
@@ -17853,6 +17853,51 @@
    "delivery": "shipping"
   },
   {
+   "domain": "angeles-fashion.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-HN",
+   "profileUrl": "https://angeles-fashion.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://angeles-fashion-store.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-hn",
+   "description": "Somos Tienda de Ropa y Calzado para mujer, estamos presentes con tiendas en Juticalpa, Catacamas, Comayagua, Tegucigalpa, y Santa Rosa de Copan. Hacemos envíos a nivel nacional.",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Zapatos; Vestido; Conjunto; Falda; Blusa",
+   "country": "HN",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "angeleyes.sk",
    "status": "ucp",
    "platform": "Shoptet",
@@ -20203,6 +20248,53 @@
    "offeredProducts": "Bundle; OUTDOOR CAMERA KIT; OUTDOOR CAMERA; INDOOR CAMERA; Video Doorbell; Seel Protection; Price Difference Compensation Product; FLOODLIGHT CAMERA",
    "country": "HK",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "apavi40plus.lv",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "lv-GB",
+   "profileUrl": "https://apavi40plus.lv/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://1j0vjb-9u.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-lv",
+   "description": "Apavi 40+ – kvalitatīvi apavi lieliem izmēriem Latvijā",
+   "category": "",
+   "offeredProducts": "Pulso Komfort+ melnas spīdīgās lakotas ādas klasiskās kurpes ar pelēkiem akcentiem; Pulso Komfort+ tumši zilas ādas laiviņas ar dizaina papēdi; Pulso Komfort+ gaiši bēšas ādas laiviņas ar dizaina papēdi; Pulso Komfort+ melnas ādas laiviņas uz eleganta smailpapēža; Lizard melnas lakādas kurpes ar sik",
+   "country": "LV",
+   "region": "Central & Eastern Europe",
    "delivery": "shipping"
   },
   {
@@ -33367,6 +33459,49 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "babybaby.lt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "lt-GB",
+   "profileUrl": "https://babybaby.lt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://familija.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-lt",
+   "description": "Kūdikių ir vaikų prekės inovatyviai tėvystei: monitoriai (kūdikio saugus miegas), naujausi išradimai palengvinantys tėvystę, geriausi migdukai pasaulyje, lavinantys žaislai ir lavinamieji kilimėliai, miegmaišiai, mobilios auklės, naujagimio kraitelis, vaikų priežiūros prekės.",
+   "category": "Baby, kids & toys",
+   "offeredProducts": "Ugdymo priemonės; Čiulptukai; Įrankiai, indeliai ir lėkštutės vaikams; Vaikų higiena; Priedai vežimėliams; Žaislai; Gertuvės ir puodeliai vaikams; Patalynė kūdikiams, vaikams",
+   "country": "LT",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "babybazar.pk",
@@ -72991,6 +73126,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "caterpillarnic.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-NI",
+   "profileUrl": "https://caterpillarnic.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://cat-ni.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-ni",
+   "description": "Sitio oficial de Caterpillar en Nicaragua- Descubre nuestros productos con tecnología y alto rendimiento para hombre y mujer. Exclusivas colecciones en: botas, botas industriales, tenis, ropa, accesorios y más.",
+   "category": "",
+   "offeredProducts": "ACCESORIOS; ROPA; CALZADO",
+   "country": "NI",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "catit.co.uk",
    "status": "ucp",
    "platform": "Shopify",
@@ -76301,6 +76483,55 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "chemcopharmacy.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://chemcopharmacy.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://chemcopharmacy.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Chemco is a PSI registered Irish online pharmacy, trusted nationwide for safe, reliable healthcare. We offer fast delivery across Ireland, pharmacist support, and great value on skincare, supplements, OTC medicines and more. Shop online with confidence or visit our community pharmacies.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "Skincare; Tanning; Hair & Scalp Care Products; Gift Sets; Travel Size Sun & Skincare; FOOT CARE; Beauty Tools & Accessories; Sculpted by Aimee Lip & Eyes",
+   "country": "IE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "chemicalguys.com",
@@ -85094,6 +85325,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "condiva.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://condiva.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://condiva.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-gr",
+   "description": "Shop online elegant & handmade tango dresses, tops, skirts, pants and the famous Comme Il Faut Shoes.",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Dress; Clothing; Top; Skirt; Men's Shirt; Pants; Men's Vests; Scrunchie",
+   "country": "GR",
+   "region": "Southern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "condorcycles.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -89651,6 +89929,49 @@
    "offeredProducts": "Gift Set; Sample; Atomiser; Fragrance; Candle; Soap; Shower Gel; Atomiser Refill Set",
    "country": "GB",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "creha.hn",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-HN",
+   "profileUrl": "https://creha.hn/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://creha-honduras.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-hn",
+   "description": "Somos tienda líder en marcas deportivas y casuales: Nike, Puma, Macron, Under Armour, Adidas y más. Encuentra tenis, accesorios y ropa. Envío GRATIS.",
+   "category": "",
+   "offeredProducts": "Camiseta Deportiva; CHUMPA; Calzado; SUETER; Polo; SHORT; Camisa; BUZO",
+   "country": "HN",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -97937,6 +98258,53 @@
    "category": "",
    "offeredProducts": "",
    "country": "PA",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "decathlon.com.sv",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-SV",
+   "profileUrl": "https://decathlon.com.sv/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://decathlon-slv.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-sv",
+   "description": "",
+   "category": "",
+   "offeredProducts": "Zapatillas; Chaqueta; Calcetines; Camiseta; Traje neopreno; Esquís; MTB ; bicicleta de montaña; Chaqueta acolchada",
+   "country": "SV",
    "region": "Latin America",
    "delivery": "shipping"
   },
@@ -121186,6 +121554,36 @@
    "delivery": "shipping"
   },
   {
+   "domain": "elko.is",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://elko.is/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp"
+   ],
+   "endpoints": [
+    "https://elko.is/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-is",
+   "description": "ELKO - Mesta úrval landsins af raftækjum. Sendum um allt land eða í næstu verslun. Það er einfalt og þægilegt að versla á elko.is.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "IS",
+   "region": "Western & Northern Europe",
+   "delivery": ""
+  },
+  {
    "domain": "ellaandjo.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -133581,6 +133979,53 @@
    "offeredProducts": "Makeup; product; Skin Care; Bundle; Fragrance; Lip Gloss",
    "country": "IN",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "faerly.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-IE",
+   "profileUrl": "https://faerly.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://simply-good-fair.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Natural products that are kind to you and our environment | A handpicked collection of everyday items and beautiful products from small Irish makers and eco-friendly suppliers",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "Food Storage Containers; Candles; Cards; Decoration; Print Books; Deodorant; Flavored Carbonated Water; Homewares",
+   "country": "IE",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -158021,6 +158466,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "gmtbeauty.lv",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "lv-LV",
+   "profileUrl": "https://gmtbeauty.lv/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://gmt-beauty-lv.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-lv",
+   "description": "Latvijā ražota sejas un ķermeņa kosmētika kopš 2008. gada. Krēmi 40+, serumi, acu krēmi, pretstriju un pretcelulīta produkti. Pasūti e-veikalā.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "Procedūra; Serums; Krēms sejai; Attīrošs gels; Krēma / Gela maska; Gels ķermenim; Krēms kājām; Toniks",
+   "country": "LV",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "gnoce.pl",
    "status": "ucp",
    "platform": "Shopify",
@@ -168238,6 +168730,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "hanley.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://hanley.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://hanleyco.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Shop premium menswear from leading brands at Hanley & Co, Galway. Explore the top brands and latest styles including new in men's clothing and must-have for your wardrobe.",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Jackets; Socks; Knitwear; Footwear; Wallet; Shirt; Chino; Hoodies & Sweatshirts",
+   "country": "IE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "hannahats.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -171687,6 +172226,53 @@
    "offeredProducts": "Testing; 1 pack; Longform; Trial; ShopWill",
    "country": "LT",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "healthwave.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-IE",
+   "profileUrl": "https://healthwave.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://41hapa-7r.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Healthwave is an online Irish pharmacy offering affordable prescription medicines delivered anywhere in Ireland. Save up to 50% on your prescription.",
+   "category": "Health & supplements",
+   "offeredProducts": "Medicines & Treatments; Children; Breast Cancer; Supplements; Caution Laxative; Bulk Offer; Omega 3; Eyes",
+   "country": "IE",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -177892,6 +178478,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "hispamer.com.ni",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-NI",
+   "profileUrl": "https://hispamer.com.ni/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://hispamer.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-ni",
+   "description": "Somos distribuidores de los mejores libros en Nicaragua, desde 1991 ofrecemos más de 25,000 libros de calidad en español, inglés y francés. Adquiere el tuyo en nuestra tienda online o en nuestras librerías. Envíos a todo el país.",
+   "category": "",
+   "offeredProducts": "Interes General; Interes general; Inglés",
+   "country": "NI",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "histaminikus.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -178292,6 +178925,53 @@
    "offeredProducts": "Wohnen > Nachhaltige Produkte; Wohnen > Schatztruhen; Sicherheitstechnik > Tresore > Möbeltresore; Sicherheitstechnik > Dokumentenaufbewahrung > Feuerfeste Dokumentenboxen; Sicherheitstechnik > Dokumentenaufbewahrung > Dokumentenkassetten; Sicherheitstechnik > Schlüsselaufbewahrung > Schlüsselschrän",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "hn.kennethcolelatino.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-HN",
+   "profileUrl": "https://hn.kennethcolelatino.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kenneth-cole-honduras.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-hn",
+   "description": "Encuentra zapatos formales, tenis, ropa y accesorios Kenneth Cole para hombre y mujer en Honduras. Compra online con envío nacional.",
+   "category": "Apparel & footwear",
+   "offeredProducts": "FOOTWEAR; ACCESSORIES; APPAREL; SPORT",
+   "country": "HN",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -191768,6 +192448,53 @@
    "offeredProducts": "Facial Serum; Moisturiser; Foundation; Skincare Kit; Lip Makeup; Cosmetic Bag; Face Makeup; Makeup Brush",
    "country": "AU",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "inishpharmacy.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://inishpharmacy.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://inishpharmacy.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Ireland's most-reviewed online pharmacy. Most orders dispatched same working day: medicines, vitamins and skincare. Advice from Irish pharmacists.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "Dry Eye; Serums & Oils; Cleanser; Makeup Brush Sets & Cases; Facial Moisturisers; Menopause; First Aid Accessories; Energy & Wellbeing",
+   "country": "IE",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -216212,6 +216939,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "kmmotos.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-HN",
+   "profileUrl": "https://kmmotos.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kmmotoshn.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-hn",
+   "description": "MotoRepuestos, Accesorios, Llantas, Cascos, Lubricantes, todo lo que buscas para tu motocicleta y Cuatrimoto (Yamaha, Italika, Honda, Suzuki, KMF, Genesis, Serpento, Ryder, Atv, Bajaj) lideres en innovación en el área de motorepuestos.",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "Casco Integral; Pepes; Protector Decorativo; Estribos; Escape; Hule de Estribos; Pedal de Cambio; Estrivo",
+   "country": "HN",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "knauermann.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -224843,6 +225613,51 @@
    "offeredProducts": "T-Shirt; Hoodie (pullover); Tote; Longsleeve T-Shirt; Dad Hat; Digital; Lithograph; 2LP",
    "country": "US",
    "region": "North America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "ladylee.net",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-HN",
+   "profileUrl": "https://ladylee.net/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://knmhz1-ev.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-hn",
+   "description": "Compra en Almacenes Lady Lee Honduras electrodomésticos, Línea Blanca, Muebles y artículos para el hogar. Ofertas en línea, envíos rápidos y paga hasta en 12 cuotas sin intereses.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "LL020203; LL021409; LL020307; LL021416; LL0309; LL04; LL02; LL021410",
+   "country": "HN",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -238028,6 +238843,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "lipstick.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-IE",
+   "profileUrl": "https://lipstick.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://lipstick-clothing.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Discover the latest in women’s fashion at Lipstick Clothing – your go-to online boutique for stylish clothing and footwear. Shop top brands like CECIL, Street One, Vila, Freequent, and Rieker, with new arrivals landing every week.",
+   "category": "Apparel & footwear",
+   "offeredProducts": "TOP; BAG; JEANS; JACKET; BLOUSE; T-SHIRT; SHIRT; DRESS",
+   "country": "IE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "liquid-iv.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -238212,6 +239074,55 @@
    "category": "Electronics",
    "offeredProducts": "Atelier d'écriture; Numéros; Archives du Magazine Littéraire; Accessoire; Numéros Spéciaux Hors-Séries; Classiques de Lire Magazine; Bibliothèque audio; Cadeaux Maison Joliette",
    "country": "FR",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "lirpharmacy.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-IE",
+   "profileUrl": "https://lirpharmacy.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://lirpharmacy.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Irish online pharmacy, PSI-registered (ISL No. 10002187). Rated Excellent on Trustpilot from 8,100+ reviews. Shop vitamins, skincare and pharmacy essentials with free delivery over €50 and free Click & Collect at Plaza Pharmacy, Swords, Co. Dublin. New customers save 10% with code LIR10.",
+   "category": "Health & supplements",
+   "offeredProducts": "Vitamins & Supplements; Multi Vitamins; Essential Oils; HAND CLEANSER; FIRST AID; Hair Care; Skincare and Body; Eye Health",
+   "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -250758,6 +251669,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "mago.lt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "lt-LT",
+   "profileUrl": "https://mago.lt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://magoboards.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-lt",
+   "description": "Magnetinės ugdymo lentos, dėlionės ir edukacinės priemonės vaikams, darželiams bei šeimoms. Pagaminta Lietuvoje. Skatina kūrybą ir mokymąsi.",
+   "category": "",
+   "offeredProducts": "Edukacinės dėlionės vaikams;Magnetinės lentos vaikams;Perkamiausios;Rekomenduojame2;Visi produktai; Magnetinės lentos vaikams;Magnetinės lentos vaikams 1;Perkamiausios;Rekomenduojame2;Visi produktai; Kalendoriai;Mūsų gaminiai;Perkamiausios;Rekomenduojame2;Visi produktai;Šeimos tapetas; Mūsų gaminiai",
+   "country": "LT",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "magrit.es",
    "status": "ucp",
    "platform": "Shopify",
@@ -262880,6 +263838,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "mekid.eu",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "lv-LV",
+   "profileUrl": "https://mekid.eu/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://mekid-eu-8833.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-lv",
+   "description": "Shop high-quality, meaningful, multifunctional toys for kids at meKid. Our eco-friendly and sustainable toys encourage imaginative play and promote child development. Find Montessori, BS toys, Goki, and more inspired toys for toddlers and preschoolers. Here you can find educational toys for kids.",
+   "category": "Baby, kids & toys",
+   "offeredProducts": "Diski; Līdzsvars",
+   "country": "LV",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "meletrix.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -268891,6 +269892,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "miniso.ni",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-NI",
+   "profileUrl": "https://miniso.ni/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://minisonicaragua1.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-ni",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "NI",
+   "region": "Latin America",
+   "delivery": ""
+  },
+  {
    "domain": "miniso.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -268935,6 +269983,49 @@
    "offeredProducts": "Toys; Stationery",
    "country": "PK",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "miniso.sv",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-SV",
+   "profileUrl": "https://miniso.sv/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://miniso-el-salvador.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-sv",
+   "description": "Compra artículos de tecnología, hogar, cuidado personal y mucho más. Compra en MINISO para obtener productos de alta calidad al mejor precio. Hacemos envíos directo a tu casa o lo puedes recoger en tienda.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "Harry Potter; Peluches; Accesorios para pelo; BT21; Juguetes; Escandalosos; Mascarillas; Peluche",
+   "country": "SV",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -272006,6 +273097,53 @@
    "category": "Apparel & footwear",
    "offeredProducts": "Colțar modular HUG, 350X220cm lungime, în forma L, configurabil, material premium; Colțar modular CLOUD 352X200 cm lungime, configurabil, material premium; Coltar modular ROBERTO, 322x223cm lungime, configurabil, in forma L, material premium; Coltar modular DAKOTA, 385x240 cm, configurabil, material",
    "country": "RO",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "mobilfox.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-DE",
+   "profileUrl": "https://mobilfox.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://mobilfox-eu.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-hu",
+   "description": "",
+   "category": "",
+   "offeredProducts": "Silver Rain - Apple iPhone XR; Silver Rain - Apple iPhone SE 2022; Silver Rain - Apple iPhone SE 2020; Silver Rain - Apple iPhone X; Silver Rain - Apple iPhone XS",
+   "country": "HU",
    "region": "Central & Eastern Europe",
    "delivery": "shipping"
   },
@@ -293454,6 +294592,45 @@
    "delivery": "shipping"
   },
   {
+   "domain": "nicashopping.com",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://nicashopping.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/9c8f958c-b746-4651-8f0f-622cc47e1356",
+    "https://www.wixapis.com/ecom/ucp/9c8f958c-b746-4651-8f0f-622cc47e1356/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.common.ask",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ni",
+   "description": "En Nicashopping encuentras productos de Shein, Amazon y más. Traemos tus compras directamente, sin intermediarios ni costos adicionales. Descubre moda y artículos de calidad a precios accesibles.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "",
+   "country": "NI",
+   "region": "Latin America",
+   "delivery": ""
+  },
+  {
    "domain": "niceboy.cz",
    "status": "ucp",
    "platform": "Shopify",
@@ -310951,6 +312128,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "osullivanspharmacy.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://osullivanspharmacy.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://osullivans-pharmacy.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Browse our pharmacy online or visit in-store today & get incredible deals on skincare, makeup and fragrance. Now offering FREE delivery on orders over €45.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "Vitamins; Skincare; Toiletries; Medicines & Health; Fragrance & Gift; Mother & Baby; Beauty",
+   "country": "IE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "otherland.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -315919,6 +317143,53 @@
    "offeredProducts": "RFID Portemonnaie; RFID Portemonnaie Pro; Münzbörse; RFID Reisepasscover; Kulturbeutel; Rucksack Pouch; Kyoto; Valencia",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "par2.ni",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-US",
+   "profileUrl": "https://par2.ni/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://par2nic.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-ni",
+   "description": "✅¡MÁS VALOR POR TU DINERO! Descubre la variedad de zapatos para toda la familia. Compra tu estilo preferido, encuentra estilos para Mujer, Hombre, Niño, Niña e Infante a precios increibles y únicos.",
+   "category": "",
+   "offeredProducts": "CALZADO; ACCESORIOS",
+   "country": "NI",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -326247,6 +327518,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "phonesonline.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-IE",
+   "profileUrl": "https://phonesonline.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://phonesonline-ie.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "PhonesOnline.ie SIM-free, unlocked phones in Ireland — new and pre-owned Apple, Samsung, Nokia, Xiaomi and more. Irish owned since 2004, with up to 24-month warranty",
+   "category": "Electronics",
+   "offeredProducts": "Cases; Phones; Screen Protector; Chargers; Mobile Phone Cases; Data / Charging Cables; Memory Card; Unlocked Mobile Phones",
+   "country": "IE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "phonevilla.in",
    "status": "ucp",
    "platform": "Shopify",
@@ -332176,6 +333494,49 @@
    "category": "Jewellery & accessories",
    "offeredProducts": "Handbags; Décoration de Noël; Jewellery; Accessoires; Fleurs",
    "country": "FR",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "polesport.is",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-IS",
+   "profileUrl": "https://polesport.is/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://wq4qmu-j1.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-is",
+   "description": "Pole Sport",
+   "category": "Sports & outdoors",
+   "offeredProducts": "Einkatími; Daytime classes; Pole Basics; Bungee Basics; Gjafabréf; Loftfimleikar; Showcase; Bungee Basics Biðlisti",
+   "country": "IS",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -353663,6 +355024,51 @@
    "delivery": ""
   },
   {
+   "domain": "rito.lv",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "lv-LV",
+   "profileUrl": "https://rito.lv/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://rito369.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-lv",
+   "description": "Virtuves trauki, glāzes, pannas, termosi, galda piederumi un mājas dekori no Eiropas zīmoliem. Iepērcieties RITO interneta veikalā vai apmeklējiet mūs klātienē!",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "Mugs and cups; Serving tableware; Bowls; Kitchen utensils; Decors; vases; Plates; Serving accessories",
+   "country": "LV",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "ritori.kr",
    "status": "ucp",
    "platform": "",
@@ -355328,6 +356734,43 @@
    "country": "GB",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "rodamasrepuestos.com",
+   "status": "ucp",
+   "platform": "Wix",
+   "language": "",
+   "profileUrl": "https://rodamasrepuestos.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wixapis.com/ecom/ucp/0dc9c237-e554-49fb-844a-6024f680f2e1",
+    "https://www.wixapis.com/ecom/ucp/0dc9c237-e554-49fb-844a-6024f680f2e1/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ni",
+   "description": "Venta de repuestos y accesorios para motocicletas en Managua, Nicaragua. Repuestos originales y genéricos, al mejor precio. contáctanos por WhatsApp.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "NI",
+   "region": "Latin America",
+   "delivery": ""
   },
   {
    "domain": "rodelag.com",
@@ -358313,6 +359756,51 @@
    "delivery": "shipping"
   },
   {
+   "domain": "rudra.lv",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "lv-LV",
+   "profileUrl": "https://rudra.lv/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://rudra-yoga-store.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-lv",
+   "description": "Jogas inventārs un veselīgs uzturs. Yoga equipment and healthy food.",
+   "category": "Food & drink",
+   "offeredProducts": "Product; BOM",
+   "country": "LV",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "rudsak.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -359429,6 +360917,51 @@
    "offeredProducts": "Ties; Pants; Blazers & Sport Coats; Socks; Sweaters; Caps, Hats & Beanies; Shirts; Coats & Jackets",
    "country": "CA",
    "region": "North America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "rw.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://rw.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://evergreenrw.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Rathwood in Tullow, Co. Carlow: woodland walks, the Ark Playcentre, the Merry Tree Restaurant and Santa Train, plus home and garden shopping. An Evergreen company.",
+   "category": "Jewellery & accessories",
+   "offeredProducts": "Beds, Frames & Bases; Dressing Tables; Seating for Dining; Tables; Sofas; Bean Bag Chairs & Lazy Sofa Chair; TV & Entertainment Furniture; Sheds",
+   "country": "IE",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -378361,6 +379894,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "sigloapotek.is",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "is-IS",
+   "profileUrl": "https://sigloapotek.is/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://siglotek.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-is",
+   "description": "Apótek lyfjabúð lyf vítamín heilsa bætiefni",
+   "category": "Health & supplements",
+   "offeredProducts": "Húðvörur; Vítamín og bætiefni; Hárvörur; snyrtivörur; Hjúkrunarvörur; Vitamins & Supplements; Móðir og barn",
+   "country": "IS",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "sigmanortec.ro",
    "status": "ucp",
    "platform": "",
@@ -382589,6 +384165,53 @@
    "offeredProducts": "Produse de ingrijire a tenului; Produse pentru par; Make up; Accesorii; Produse pentru corp",
    "country": "RO",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "skinshop.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-IE",
+   "profileUrl": "https://skinshop.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://skinshopie.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Ireland’s home of clinical skincare and your Korean skincare favourites, too. Shop SkinCeuticals, Medik8, Dermalogica, ZO Skin Health, The Skin Diary, Omnilux, Image Skincare, Obagi, Korean Skincare and more.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "Skincare Bundles; Serums; Toners & Mists; Moisturisers; Samples; Cleansers; Eye Care; Free Gifts",
+   "country": "IE",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -390108,6 +391731,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "sonneg.lu",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://sonneg.lu/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://sonneg.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-lu",
+   "description": "Sonneg founded in 2014 in Luxembourg. Sonneg is an eco-conscious, high quality and wallet-friendly underwear brand. Sonneg strive to sell sustainable, comfortable and fair garment products. We sell durable products and suitable for many seasons.",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Socks; T-Shirt; Underwear; Tanktops; Undershirts; Tank Tops",
+   "country": "LU",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "sonni24.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -393571,6 +395241,55 @@
    "offeredProducts": "Top; Swimwear; Bottoms; Sports Bra; Jacket; Skorts; Dress; Winter-wear",
    "country": "IN",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "spiritclothing.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://spiritclothing.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://spiritclothingireland.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Shop the huge range of Women's Clothing, Mens Clothing and Kids Clothes from huge brands such as Superdry, Jack & Jones, Carhartt WIP and more!",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Shirts; Over the head Hoodie; Sweatshirt; Jackets; Polo Shirts; T-Shirts; Tops; Jeans",
+   "country": "IE",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -404167,6 +405886,51 @@
    "delivery": "shipping"
   },
   {
+   "domain": "supercolonial.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-HN",
+   "profileUrl": "https://supercolonial.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://bm1gbx-tm.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-hn",
+   "description": "SuperColonial, Supercolonial, supermercados colonial, Supermercados Colonial",
+   "category": "Food & drink",
+   "offeredProducts": "Snack; Bebidas Alcohólicas; Abarrotes; Hogar y Limpieza; Bebidas No Alcohólicas; Carnes y Refrigerados; Cuidado Personal; Colonial",
+   "country": "HN",
+   "region": "Latin America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "superette.co.nz",
    "status": "ucp",
    "platform": "Shopify",
@@ -412735,6 +414499,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "techkosova.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-XK",
+   "profileUrl": "https://techkosova.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://tech-kosova.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-xk",
+   "description": "TechKosova Online Store is owned by TechKosova LLC which is based in Pristina, Kosovo.",
+   "category": "",
+   "offeredProducts": "Smartphone; Accessories; Printer",
+   "country": "XK",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "techmanistan.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -418882,6 +420689,53 @@
    "offeredProducts": "Sweaters; Clothing; Homeware Gifts; Jewelry; Hamper; Accessories; Cardigans; Blankets",
    "country": "IE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "thejacketmaker.lu",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-LU",
+   "profileUrl": "https://thejacketmaker.lu/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://35d34f-2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-lu",
+   "description": "Shop Finest Quality Men's & Women's Leather Jackets or Customize Your Own Jackets. Made to Measure Option & Free Shipping",
+   "category": "Jewellery & accessories",
+   "offeredProducts": "Jacket; Suit; Leather Bag; Leather Accessories",
+   "country": "US",
+   "region": "North America",
    "delivery": "shipping"
   },
   {
@@ -425128,6 +426982,49 @@
    "offeredProducts": "",
    "country": "US",
    "region": "North America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "tiendalafe.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-HN",
+   "profileUrl": "https://tiendalafe.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://sanwilmer1.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-hn",
+   "description": "Descubre en Tienda La Fe y Joyas Shirel la mayor variedad de perfumes de diseñador, fragancias árabes y opciones económicas. Ventas al detalle y al por mayor con envíos a todo el país. ¡Calidad y excelentes precios en un solo lugar!",
+   "category": "Beauty & personal care",
+   "offeredProducts": "JOYERIA; HOGAR; PERFUMERIA; BELLEZA Y SALUD; FRAGANCIAS CORPORALES; ACCESORIOS DE REGALO Y CELEBRACION",
+   "country": "HN",
+   "region": "Latin America",
    "delivery": "shipping"
   },
   {
@@ -431580,6 +433477,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "trackspikes.co",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://trackspikes.co/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://track-spikes-co.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Explore the best track spikes and take your running to the next level. Shop the best affordable track and field running spikes. Free shipping.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "IE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "tradecoffeeco.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -437029,6 +438973,53 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "tweed.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://tweed.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://tweed-ie.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Buy authentic Donegal tweed fabric, whiskey cloaks, capes and accessories. Authentic Donegal tweed sourced from local weavers and shipped worldwide from Donegal Town, Ireland.",
+   "category": "",
+   "offeredProducts": "Donegal Socks; Tweed Scarf; Tweed Cap; Neck Scarf; Donegal Tweed Golf Head Cover; Cape; Roll Neck Sweater; Tweed",
+   "country": "IE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "tweezerman.de",
@@ -447452,6 +449443,49 @@
    "offeredProducts": "Hot Water Bottle; Bread Bag; Heater; Stuffed Animal; Home Shoes; Lighting & Lamps; Kids Toys; Eisregen Lichterkette",
    "country": "NL",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "veikalsberniem.lv",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "lv-LV",
+   "profileUrl": "https://veikalsberniem.lv/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://8c6548-c4.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-lv",
+   "description": "Preces bērniem un māmiņām. Viss nepieciešamais mazuļa aprūpei un bērnu ikdienai - autiņbiksītes, aprūpes produkti, attīstošās rotaļlietas, bērnu apģērbi.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "\"Idea Art\" pildspalvu darbnīcas komplekts; Zinātnes un rotaļu kristālu audzēšanas laboratorijas komplekts; Pildspalvu darbnīca Stitch; Pildspalvu darbnīca Gabby’s Dollhouse; Krāsaino pildspalvu radošā laboratorija",
+   "country": "LV",
+   "region": "Central & Eastern Europe",
    "delivery": "shipping"
   },
   {
