@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:29:53.201Z",
+ "generated": "2026-12-24T14:12:36.497Z",
  "probed": 282121,
  "counts": {
   "ucp": 10998,
@@ -76527,8 +76527,8 @@
    "type": "shop",
    "list": "eu-ie",
    "description": "Chemco is a PSI registered Irish online pharmacy, trusted nationwide for safe, reliable healthcare. We offer fast delivery across Ireland, pharmacist support, and great value on skincare, supplements, OTC medicines and more. Shop online with confidence or visit our community pharmacies.",
-   "category": "Health & supplements",
-   "offeredProducts": "",
+   "category": "Beauty & personal care",
+   "offeredProducts": "Skincare; Tanning; Hair & Scalp Care Products; Gift Sets; Travel Size Sun & Skincare; FOOT CARE; Beauty Tools & Accessories; Sculpted by Aimee Lip & Eyes",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -85366,7 +85366,7 @@
    "list": "eu-gr",
    "description": "Shop online elegant & handmade tango dresses, tops, skirts, pants and the famous Comme Il Faut Shoes.",
    "category": "Apparel & footwear",
-   "offeredProducts": "Dress; Clothing; Skirt; Top; Men's Shirt; Pants; Scrunchie; Jumpsuit",
+   "offeredProducts": "Dress; Clothing; Top; Skirt; Men's Shirt; Pants; Men's Vests; Scrunchie",
    "country": "GR",
    "region": "Southern Europe",
    "delivery": "shipping"
@@ -90602,7 +90602,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "world-ve"
+   "list": "world-ve",
+   "description": "*La tienda oficial de Venezuela, las ultimas tendencias en moda y comodidad, ¡súmate a la familia Crocs! Envíos a cualquier parte de Venezuela. *",
+   "category": "",
+   "offeredProducts": "",
+   "country": "MX",
+   "region": "Latin America",
+   "delivery": "shipping"
   },
   {
    "domain": "crocs.com.vn",
@@ -98340,7 +98346,7 @@
    "list": "world-sv",
    "description": "",
    "category": "",
-   "offeredProducts": "Zapatillas; Calcetines; Camiseta; MTB ; bicicleta de montaña; Esquís; Chaqueta; Chaqueta acolchada; Gafas de sol",
+   "offeredProducts": "Zapatillas; Chaqueta; Calcetines; Camiseta; Traje neopreno; Esquís; MTB ; bicicleta de montaña; Chaqueta acolchada",
    "country": "SV",
    "region": "Latin America",
    "delivery": "shipping"
@@ -134059,8 +134065,8 @@
    "type": "shop",
    "list": "eu-ie",
    "description": "Natural products that are kind to you and our environment | A handpicked collection of everyday items and beautiful products from small Irish makers and eco-friendly suppliers",
-   "category": "",
-   "offeredProducts": "",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "Food Storage Containers; Candles; Cards; Decoration; Print Books; Deodorant; Flavored Carbonated Water; Homewares",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -151560,7 +151566,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "world-ve"
+   "list": "world-ve",
+   "description": "Galería Avanti",
+   "category": "",
+   "offeredProducts": "",
+   "country": "VE",
+   "region": "Latin America",
+   "delivery": "shipping"
   },
   {
    "domain": "galeriadebijuterii.ro",
@@ -168845,7 +168857,7 @@
    "list": "eu-ie",
    "description": "Shop premium menswear from leading brands at Hanley & Co, Galway. Explore the top brands and latest styles including new in men's clothing and must-have for your wardrobe.",
    "category": "Apparel & footwear",
-   "offeredProducts": "",
+   "offeredProducts": "Jackets; Socks; Knitwear; Footwear; Wallet; Shirt; Chino; Hoodies & Sweatshirts",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -172344,7 +172356,7 @@
    "list": "eu-ie",
    "description": "Healthwave is an online Irish pharmacy offering affordable prescription medicines delivered anywhere in Ireland. Save up to 50% on your prescription.",
    "category": "Health & supplements",
-   "offeredProducts": "",
+   "offeredProducts": "Medicines & Treatments; Children; Breast Cancer; Supplements; Caution Laxative; Bulk Offer; Omega 3; Eyes",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -192565,8 +192577,8 @@
    "type": "shop",
    "list": "eu-ie",
    "description": "Ireland's most-reviewed online pharmacy. Most orders dispatched same working day: medicines, vitamins and skincare. Advice from Irish pharmacists.",
-   "category": "Health & supplements",
-   "offeredProducts": "",
+   "category": "Beauty & personal care",
+   "offeredProducts": "Dry Eye; Serums & Oils; Cleanser; Makeup Brush Sets & Cases; Facial Moisturisers; Menopause; First Aid Accessories; Energy & Wellbeing",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -238958,7 +238970,7 @@
    "list": "eu-ie",
    "description": "Discover the latest in women’s fashion at Lipstick Clothing – your go-to online boutique for stylish clothing and footwear. Shop top brands like CECIL, Street One, Vila, Freequent, and Rieker, with new arrivals landing every week.",
    "category": "Apparel & footwear",
-   "offeredProducts": "",
+   "offeredProducts": "TOP; BAG; JEANS; JACKET; BLOUSE; T-SHIRT; SHIRT; DRESS",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -239195,7 +239207,7 @@
    "list": "eu-ie",
    "description": "Irish online pharmacy, PSI-registered (ISL No. 10002187). Rated Excellent on Trustpilot from 8,100+ reviews. Shop vitamins, skincare and pharmacy essentials with free delivery over €50 and free Click & Collect at Plaza Pharmacy, Swords, Co. Dublin. New customers save 10% with code LIR10.",
    "category": "Health & supplements",
-   "offeredProducts": "",
+   "offeredProducts": "Vitamins & Supplements; Multi Vitamins; Essential Oils; HAND CLEANSER; FIRST AID; Hair Care; Skincare and Body; Eye Health",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -273216,7 +273228,7 @@
    "list": "eu-hu",
    "description": "",
    "category": "",
-   "offeredProducts": "Wild Scales - Apple iPhone 15 Pro Max; Winter Bloom - Apple iPhone 14 Plus; Winter Bloom - Xiaomi Redmi Note 9T 5G; Winter Bloom - Xiaomi Redmi Note 9 Pro; Winter Bloom - Xiaomi Redmi Note 9",
+   "offeredProducts": "Silver Rain - Apple iPhone XR; Silver Rain - Apple iPhone SE 2022; Silver Rain - Apple iPhone SE 2020; Silver Rain - Apple iPhone X; Silver Rain - Apple iPhone XS",
    "country": "HU",
    "region": "Central & Eastern Europe",
    "delivery": "shipping"
@@ -284094,7 +284106,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "world-ve"
+   "list": "world-ve",
+   "description": "El catálogo de productos de cuidado y belleza de Venezuela. Cuidado del Cabello, Cuidado de la Piel, Maquillaje, Salud y Bienestar.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "US",
+   "region": "North America",
+   "delivery": "shipping"
   },
   {
    "domain": "myfabulosa.co.uk",
@@ -312286,7 +312304,7 @@
    "list": "eu-ie",
    "description": "Browse our pharmacy online or visit in-store today & get incredible deals on skincare, makeup and fragrance. Now offering FREE delivery on orders over €45.",
    "category": "Beauty & personal care",
-   "offeredProducts": "",
+   "offeredProducts": "Vitamins; Skincare; Toiletries; Medicines & Health; Fragrance & Gift; Mother & Baby; Beauty",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -327676,7 +327694,7 @@
    "list": "eu-ie",
    "description": "PhonesOnline.ie SIM-free, unlocked phones in Ireland — new and pre-owned Apple, Samsung, Nokia, Xiaomi and more. Irish owned since 2004, with up to 24-month warranty",
    "category": "Electronics",
-   "offeredProducts": "",
+   "offeredProducts": "Cases; Phones; Screen Protector; Chargers; Mobile Phone Cases; Data / Charging Cables; Memory Card; Unlocked Mobile Phones",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -333652,7 +333670,7 @@
    "list": "eu-is",
    "description": "Pole Sport",
    "category": "Sports & outdoors",
-   "offeredProducts": "",
+   "offeredProducts": "Einkatími; Daytime classes; Pole Basics; Bungee Basics; Gjafabréf; Loftfimleikar; Showcase; Bungee Basics Biðlisti",
    "country": "IS",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -355180,7 +355198,7 @@
    "list": "eu-lv",
    "description": "Virtuves trauki, glāzes, pannas, termosi, galda piederumi un mājas dekori no Eiropas zīmoliem. Iepērcieties RITO interneta veikalā vai apmeklējiet mūs klātienē!",
    "category": "Home, furniture & garden",
-   "offeredProducts": "Mugs and cups; Decors; Serving tableware; Kitchen utensils; paper napkins; Plates; candle holders; Special drinkware",
+   "offeredProducts": "Mugs and cups; Serving tableware; Bowls; Kitchen utensils; Decors; vases; Plates; Serving accessories",
    "country": "LV",
    "region": "Central & Eastern Europe",
    "delivery": "shipping"
@@ -361075,8 +361093,8 @@
    "type": "shop",
    "list": "eu-ie",
    "description": "Rathwood in Tullow, Co. Carlow: woodland walks, the Ark Playcentre, the Merry Tree Restaurant and Santa Train, plus home and garden shopping. An Evergreen company.",
-   "category": "Home, furniture & garden",
-   "offeredProducts": "",
+   "category": "Jewellery & accessories",
+   "offeredProducts": "Beds, Frames & Bases; Dressing Tables; Seating for Dining; Tables; Sofas; Bean Bag Chairs & Lazy Sofa Chair; TV & Entertainment Furniture; Sheds",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -384326,7 +384344,7 @@
    "list": "eu-ie",
    "description": "Ireland’s home of clinical skincare and your Korean skincare favourites, too. Shop SkinCeuticals, Medik8, Dermalogica, ZO Skin Health, The Skin Diary, Omnilux, Image Skincare, Obagi, Korean Skincare and more.",
    "category": "Beauty & personal care",
-   "offeredProducts": "",
+   "offeredProducts": "Skincare Bundles; Serums; Toners & Mists; Moisturisers; Samples; Cleansers; Eye Care; Free Gifts",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -395404,7 +395422,7 @@
    "list": "eu-ie",
    "description": "Shop the huge range of Women's Clothing, Mens Clothing and Kids Clothes from huge brands such as Superdry, Jack & Jones, Carhartt WIP and more!",
    "category": "Apparel & footwear",
-   "offeredProducts": "",
+   "offeredProducts": "Shirts; Over the head Hoodie; Sweatshirt; Jackets; Polo Shirts; T-Shirts; Tops; Jeans",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -414653,7 +414671,7 @@
    "list": "eu-xk",
    "description": "TechKosova Online Store is owned by TechKosova LLC which is based in Pristina, Kosovo.",
    "category": "",
-   "offeredProducts": "Accessories; Printer",
+   "offeredProducts": "Smartphone; Accessories; Printer",
    "country": "XK",
    "region": "Central & Eastern Europe",
    "delivery": "shipping"
@@ -439133,7 +439151,7 @@
    "list": "eu-ie",
    "description": "Buy authentic Donegal tweed fabric, whiskey cloaks, capes and accessories. Authentic Donegal tweed sourced from local weavers and shipped worldwide from Donegal Town, Ireland.",
    "category": "",
-   "offeredProducts": "",
+   "offeredProducts": "Donegal Socks; Tweed Scarf; Tweed Cap; Neck Scarf; Donegal Tweed Golf Head Cover; Cape; Roll Neck Sweater; Tweed",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -468434,7 +468452,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "world-ve"
+   "list": "world-ve",
+   "description": "Libros infantiles elegidos con amor de mamá. Descubre cuentos por edad y tema, visita Casita Wonder en Caracas y recibe tus libros en toda Venezuela.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "",
+   "country": "US",
+   "region": "North America",
+   "delivery": "shipping"
   },
   {
    "domain": "wondercanvas.com",
