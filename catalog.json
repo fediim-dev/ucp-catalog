@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T11:54:01.381Z",
- "probed": 282110,
+ "generated": "2026-12-24T00:26:52.507Z",
+ "probed": 282121,
  "counts": {
-  "ucp": 10994,
-  "blocked": 30471,
-  "no-profile": 154688,
-  "throttled": 121,
-  "unreachable": 85836
+  "ucp": 10998,
+  "blocked": 30472,
+  "no-profile": 154694,
+  "throttled": 120,
+  "unreachable": 85837
  },
  "shops": [
   {
@@ -76527,8 +76527,8 @@
    "type": "shop",
    "list": "eu-ie",
    "description": "Chemco is a PSI registered Irish online pharmacy, trusted nationwide for safe, reliable healthcare. We offer fast delivery across Ireland, pharmacist support, and great value on skincare, supplements, OTC medicines and more. Shop online with confidence or visit our community pharmacies.",
-   "category": "Beauty & personal care",
-   "offeredProducts": "Skincare; Tanning; Hair & Scalp Care Products; Gift Sets; Travel Size Sun & Skincare; FOOT CARE; Beauty Tools & Accessories; Sculpted by Aimee Lip & Eyes",
+   "category": "Health & supplements",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -85366,7 +85366,7 @@
    "list": "eu-gr",
    "description": "Shop online elegant & handmade tango dresses, tops, skirts, pants and the famous Comme Il Faut Shoes.",
    "category": "Apparel & footwear",
-   "offeredProducts": "Dress; Clothing; Top; Skirt; Men's Shirt; Pants; Men's Vests; Scrunchie",
+   "offeredProducts": "Dress; Clothing; Skirt; Top; Men's Shirt; Pants; Scrunchie; Jumpsuit",
    "country": "GR",
    "region": "Southern Europe",
    "delivery": "shipping"
@@ -90566,6 +90566,43 @@
    "country": "PH",
    "region": "Asia-Pacific",
    "delivery": "shipping"
+  },
+  {
+   "domain": "crocs.com.ve",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-US",
+   "profileUrl": "https://crocs.com.ve/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://crocs-venezuela-oficial.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ve"
   },
   {
    "domain": "crocs.com.vn",
@@ -134022,8 +134059,8 @@
    "type": "shop",
    "list": "eu-ie",
    "description": "Natural products that are kind to you and our environment | A handpicked collection of everyday items and beautiful products from small Irish makers and eco-friendly suppliers",
-   "category": "Home, furniture & garden",
-   "offeredProducts": "Food Storage Containers; Candles; Cards; Decoration; Print Books; Deodorant; Flavored Carbonated Water; Homewares",
+   "category": "",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -151489,6 +151526,43 @@
    "delivery": ""
   },
   {
+   "domain": "galeriaavanti.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-VE",
+   "profileUrl": "https://galeriaavanti.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://f4864e-2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ve"
+  },
+  {
    "domain": "galeriadebijuterii.ro",
    "status": "ucp",
    "platform": "Shopify",
@@ -168771,7 +168845,7 @@
    "list": "eu-ie",
    "description": "Shop premium menswear from leading brands at Hanley & Co, Galway. Explore the top brands and latest styles including new in men's clothing and must-have for your wardrobe.",
    "category": "Apparel & footwear",
-   "offeredProducts": "Jackets; Socks; Knitwear; Footwear; Wallet; Shirt; Chino; Hoodies & Sweatshirts",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -172270,7 +172344,7 @@
    "list": "eu-ie",
    "description": "Healthwave is an online Irish pharmacy offering affordable prescription medicines delivered anywhere in Ireland. Save up to 50% on your prescription.",
    "category": "Health & supplements",
-   "offeredProducts": "Medicines & Treatments; Children; Breast Cancer; Supplements; Caution Laxative; Bulk Offer; Omega 3; Eyes",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -192491,8 +192565,8 @@
    "type": "shop",
    "list": "eu-ie",
    "description": "Ireland's most-reviewed online pharmacy. Most orders dispatched same working day: medicines, vitamins and skincare. Advice from Irish pharmacists.",
-   "category": "Beauty & personal care",
-   "offeredProducts": "Dry Eye; Serums & Oils; Cleanser; Makeup Brush Sets & Cases; Facial Moisturisers; Menopause; First Aid Accessories; Energy & Wellbeing",
+   "category": "Health & supplements",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -238884,7 +238958,7 @@
    "list": "eu-ie",
    "description": "Discover the latest in women’s fashion at Lipstick Clothing – your go-to online boutique for stylish clothing and footwear. Shop top brands like CECIL, Street One, Vila, Freequent, and Rieker, with new arrivals landing every week.",
    "category": "Apparel & footwear",
-   "offeredProducts": "TOP; BAG; JEANS; JACKET; BLOUSE; T-SHIRT; SHIRT; DRESS",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -239121,7 +239195,7 @@
    "list": "eu-ie",
    "description": "Irish online pharmacy, PSI-registered (ISL No. 10002187). Rated Excellent on Trustpilot from 8,100+ reviews. Shop vitamins, skincare and pharmacy essentials with free delivery over €50 and free Click & Collect at Plaza Pharmacy, Swords, Co. Dublin. New customers save 10% with code LIR10.",
    "category": "Health & supplements",
-   "offeredProducts": "Vitamins & Supplements; Multi Vitamins; Essential Oils; HAND CLEANSER; FIRST AID; Hair Care; Skincare and Body; Eye Health",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -273142,7 +273216,7 @@
    "list": "eu-hu",
    "description": "",
    "category": "",
-   "offeredProducts": "Silver Rain - Apple iPhone XR; Silver Rain - Apple iPhone SE 2022; Silver Rain - Apple iPhone SE 2020; Silver Rain - Apple iPhone X; Silver Rain - Apple iPhone XS",
+   "offeredProducts": "Wild Scales - Apple iPhone 15 Pro Max; Winter Bloom - Apple iPhone 14 Plus; Winter Bloom - Xiaomi Redmi Note 9T 5G; Winter Bloom - Xiaomi Redmi Note 9 Pro; Winter Bloom - Xiaomi Redmi Note 9",
    "country": "HU",
    "region": "Central & Eastern Europe",
    "delivery": "shipping"
@@ -283978,6 +284052,49 @@
    "country": "KR",
    "region": "Asia-Pacific",
    "delivery": ""
+  },
+  {
+   "domain": "myevastore.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-US",
+   "profileUrl": "https://myevastore.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://myevastore-com.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-ve"
   },
   {
    "domain": "myfabulosa.co.uk",
@@ -312169,7 +312286,7 @@
    "list": "eu-ie",
    "description": "Browse our pharmacy online or visit in-store today & get incredible deals on skincare, makeup and fragrance. Now offering FREE delivery on orders over €45.",
    "category": "Beauty & personal care",
-   "offeredProducts": "Vitamins; Skincare; Toiletries; Medicines & Health; Fragrance & Gift; Mother & Baby; Beauty",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -327559,7 +327676,7 @@
    "list": "eu-ie",
    "description": "PhonesOnline.ie SIM-free, unlocked phones in Ireland — new and pre-owned Apple, Samsung, Nokia, Xiaomi and more. Irish owned since 2004, with up to 24-month warranty",
    "category": "Electronics",
-   "offeredProducts": "Cases; Phones; Screen Protector; Chargers; Mobile Phone Cases; Data / Charging Cables; Memory Card; Unlocked Mobile Phones",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -333535,7 +333652,7 @@
    "list": "eu-is",
    "description": "Pole Sport",
    "category": "Sports & outdoors",
-   "offeredProducts": "Einkatími; Daytime classes; Pole Basics; Bungee Basics; Gjafabréf; Loftfimleikar; Showcase; Bungee Basics Biðlisti",
+   "offeredProducts": "",
    "country": "IS",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -360958,8 +361075,8 @@
    "type": "shop",
    "list": "eu-ie",
    "description": "Rathwood in Tullow, Co. Carlow: woodland walks, the Ark Playcentre, the Merry Tree Restaurant and Santa Train, plus home and garden shopping. An Evergreen company.",
-   "category": "Jewellery & accessories",
-   "offeredProducts": "Beds, Frames & Bases; Dressing Tables; Seating for Dining; Tables; Sofas; Bean Bag Chairs & Lazy Sofa Chair; TV & Entertainment Furniture; Sheds",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -384209,7 +384326,7 @@
    "list": "eu-ie",
    "description": "Ireland’s home of clinical skincare and your Korean skincare favourites, too. Shop SkinCeuticals, Medik8, Dermalogica, ZO Skin Health, The Skin Diary, Omnilux, Image Skincare, Obagi, Korean Skincare and more.",
    "category": "Beauty & personal care",
-   "offeredProducts": "Skincare Bundles; Serums; Toners & Mists; Moisturisers; Samples; Cleansers; Eye Care; Free Gifts",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -395287,7 +395404,7 @@
    "list": "eu-ie",
    "description": "Shop the huge range of Women's Clothing, Mens Clothing and Kids Clothes from huge brands such as Superdry, Jack & Jones, Carhartt WIP and more!",
    "category": "Apparel & footwear",
-   "offeredProducts": "Shirts; Over the head Hoodie; Sweatshirt; Jackets; Polo Shirts; T-Shirts; Tops; Jeans",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -439016,7 +439133,7 @@
    "list": "eu-ie",
    "description": "Buy authentic Donegal tweed fabric, whiskey cloaks, capes and accessories. Authentic Donegal tweed sourced from local weavers and shipped worldwide from Donegal Town, Ireland.",
    "category": "",
-   "offeredProducts": "Donegal Socks; Tweed Scarf; Tweed Cap; Neck Scarf; Donegal Tweed Golf Head Cover; Cape; Roll Neck Sweater; Tweed",
+   "offeredProducts": "",
    "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -468279,6 +468396,45 @@
    "country": "PK",
    "region": "Asia-Pacific",
    "delivery": "shipping"
+  },
+  {
+   "domain": "wonderbook.store",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "es-VE",
+   "profileUrl": "https://wonderbook.store/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://wonderbook-store.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-ve"
   },
   {
    "domain": "wondercanvas.com",

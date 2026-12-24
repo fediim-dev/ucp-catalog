@@ -1,0 +1,10 @@
+# searched 2026-12-19
+talisman.com.py
+shoppingchina.com.py
+superseis.com.py
+alemaniacell.com
+chilat.com
+aliexpress.com
+amazon.com
+ebay.com
+zara.com
