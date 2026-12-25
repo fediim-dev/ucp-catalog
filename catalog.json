@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T00:29:53.201Z",
- "probed": 282121,
+ "generated": "2026-12-25T10:08:47.113Z",
+ "probed": 282136,
  "counts": {
-  "ucp": 10998,
-  "blocked": 30472,
-  "no-profile": 154694,
-  "throttled": 120,
-  "unreachable": 85837
+  "ucp": 11001,
+  "blocked": 30473,
+  "no-profile": 154703,
+  "throttled": 119,
+  "unreachable": 85840
  },
  "shops": [
   {
@@ -90602,7 +90602,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "world-ve"
+   "list": "world-ve",
+   "description": "*La tienda oficial de Venezuela, las ultimas tendencias en moda y comodidad, ¡súmate a la familia Crocs! Envíos a cualquier parte de Venezuela. *",
+   "category": "",
+   "offeredProducts": "ACCESORIOS; CALZADO",
+   "country": "MX",
+   "region": "Latin America",
+   "delivery": "shipping"
   },
   {
    "domain": "crocs.com.vn",
@@ -151560,7 +151566,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "world-ve"
+   "list": "world-ve",
+   "description": "Galería Avanti",
+   "category": "",
+   "offeredProducts": "Casuales; Brillos Labiales; Coctel; Shorts; Manga Corta; Manga Larga",
+   "country": "VE",
+   "region": "Latin America",
+   "delivery": "shipping"
   },
   {
    "domain": "galeriadebijuterii.ro",
@@ -216717,6 +216729,51 @@
    "offeredProducts": "Prsten; Náušnice; Náramek; Přívěsek; Náhrdelník; Unknown; Brož; Dekoráció",
    "country": "HU",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "klikk.com.mt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-MT",
+   "profileUrl": "https://klikk.com.mt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://zmdfth-6k.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-mt",
+   "description": "Shop laptops, PCs, smartphones, gaming gear, smart home devices, TVs, appliances, electronics and more online at Klikk Malta.",
+   "category": "Electronics",
+   "offeredProducts": "Tablet Cover; Gaming Chairs; Handheld Fans; Printers; Input Devices",
+   "country": "MT",
+   "region": "Southern Europe",
    "delivery": "shipping"
   },
   {
@@ -284094,7 +284151,13 @@
     "dev.shopify.shop_pay"
    ],
    "type": "shop",
-   "list": "world-ve"
+   "list": "world-ve",
+   "description": "El catálogo de productos de cuidado y belleza de Venezuela. Cuidado del Cabello, Cuidado de la Piel, Maquillaje, Salud y Bienestar.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "perfume; serum; mascarilla; hidratante; set; plancha; Shampoo; Mascara de pestañas",
+   "country": "US",
+   "region": "North America",
+   "delivery": "shipping"
   },
   {
    "domain": "myfabulosa.co.uk",
@@ -304109,6 +304172,49 @@
    "offeredProducts": "Dresses; Tops; Shorts; Knitwear; Jacket; Trousers; Skirts; Blazer",
    "country": "GB",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "odevalle.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://odevalle.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://odevalle.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-md",
+   "description": "Upgrade your wardrobe with O'devalle’s latest women’s knitwear—sweaters, vests, turtlenecks, cardigans, and pants—crafted from 100% premium, sustainable natural fibers. Discover timeless style and comfort, designed to reflect your personal style while embracing sustainability. Redefine your wardrobe",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Women; Men; accessories; New arrivals; Women Dresses",
+   "country": "MD",
+   "region": "Central & Eastern Europe",
    "delivery": "shipping"
   },
   {
@@ -428521,6 +428627,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "tirasphoto.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://tirasphoto.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://tirasphoto.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-md",
+   "description": "Vintage cinema and photographic equipment from the former USSR. High quality and inexpensive. Photography. Cinematography. Photo cameras, movie cameras, lenses and accessories.",
+   "category": "Electronics",
+   "offeredProducts": "Cameras & Photo:Lenses & Filters:Lenses; Medium Format Camera; Cine Lens; Lenses; 16mm Cine Camera; Developing Tanks/Drums; Cameras & Photo:Film Photography:Movie Camera Accessories; Cameras & Photo:Film Photography:Movie Cameras",
+   "country": "MD",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "tirendo.fr",
    "status": "ucp",
    "platform": "",
@@ -468434,7 +468587,13 @@
    ],
    "paymentHandlers": [],
    "type": "shop",
-   "list": "world-ve"
+   "list": "world-ve",
+   "description": "Libros infantiles elegidos con amor de mamá. Descubre cuentos por edad y tema, visita Casita Wonder en Caracas y recibe tus libros en toda Venezuela.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "Libros impresos; Descarga digital; Tarjetas de regalo; Pila; Entradas",
+   "country": "US",
+   "region": "North America",
+   "delivery": "shipping"
   },
   {
    "domain": "wondercanvas.com",
