@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T14:12:36.497Z",
- "probed": 282121,
+ "generated": "2026-12-26T09:32:41.795Z",
+ "probed": 282137,
  "counts": {
-  "ucp": 10998,
-  "blocked": 30472,
-  "no-profile": 154694,
-  "throttled": 120,
-  "unreachable": 85837
+  "ucp": 11002,
+  "blocked": 30474,
+  "no-profile": 154702,
+  "throttled": 119,
+  "unreachable": 85840
  },
  "shops": [
   {
@@ -216732,6 +216732,51 @@
    "delivery": "shipping"
   },
   {
+   "domain": "klikk.com.mt",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-MT",
+   "profileUrl": "https://klikk.com.mt/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://zmdfth-6k.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-mt",
+   "description": "Shop laptops, PCs, smartphones, gaming gear, smart home devices, TVs, appliances, electronics and more online at Klikk Malta.",
+   "category": "Electronics",
+   "offeredProducts": "Tablet Cover; Gaming Chairs; Handheld Fans; Printers; Input Devices",
+   "country": "MT",
+   "region": "Southern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "klimapreteba.sk",
    "status": "ucp",
    "platform": "Shoptet",
@@ -304130,6 +304175,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "odevalle.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://odevalle.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://odevalle.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-md",
+   "description": "Upgrade your wardrobe with O'devalle’s latest women’s knitwear—sweaters, vests, turtlenecks, cardigans, and pants—crafted from 100% premium, sustainable natural fibers. Discover timeless style and comfort, designed to reflect your personal style while embracing sustainability. Redefine your wardrobe",
+   "category": "Apparel & footwear",
+   "offeredProducts": "Women; Men; accessories; New arrivals; Women Dresses",
+   "country": "MD",
+   "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "odonnell.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -377442,6 +377530,39 @@
    "delivery": "shipping"
   },
   {
+   "domain": "shopcider.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.shopcider.com/.well-known/ucp",
+   "version": "2026-04-08",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://mcp.shopcider.com",
+    "https://mcp.shopcider.com/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "global-top",
+   "description": "Cider offers stylish and trendy women's clothing and accessories globally. Shop the latest dresses, tops, jackets, and more. Enjoy worldwide shipping.",
+   "category": "Apparel & footwear",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": ""
+  },
+  {
    "domain": "shopcircle.co",
    "status": "ucp",
    "platform": "Shopify",
@@ -428536,6 +428657,53 @@
    "offeredProducts": "TIPTOE; UNIT Steel; PLI; LOU; PANORAMA; BRACKET; DOMINO; SSD",
    "country": "FR",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "tirasphoto.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://tirasphoto.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://tirasphoto.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-md",
+   "description": "Vintage cinema and photographic equipment from the former USSR. High quality and inexpensive. Photography. Cinematography. Photo cameras, movie cameras, lenses and accessories.",
+   "category": "Electronics",
+   "offeredProducts": "Cameras & Photo:Lenses & Filters:Lenses; Medium Format Camera; Cine Lens; Lenses; 16mm Cine Camera; Developing Tanks/Drums; Cameras & Photo:Film Photography:Movie Camera Accessories; Cameras & Photo:Film Photography:Movie Cameras",
+   "country": "MD",
+   "region": "Central & Eastern Europe",
    "delivery": "shipping"
   },
   {
