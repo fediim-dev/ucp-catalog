@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-26T09:32:41.795Z",
- "probed": 282137,
+ "generated": "2026-12-26T14:11:51.321Z",
+ "probed": 282148,
  "counts": {
-  "ucp": 11002,
+  "ucp": 11003,
   "blocked": 30474,
-  "no-profile": 154702,
+  "no-profile": 154712,
   "throttled": 119,
   "unreachable": 85840
  },
@@ -242653,6 +242653,53 @@
    "offeredProducts": "Rajstopy > Wzorzyste/Fashion; Skarpetki > Wzorzyste/Fashion; Rajstopy > Koronkowe; Pończochy > Samonośne; Rajstopy > Kabaretki; Legginsy > Sportowe; Rajstopy > Ciepłe/Zimowe; Rajstopy > Klasyczne",
    "country": "PL",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "lorex.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-US",
+   "profileUrl": "https://lorex.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://stg-lorex-us.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-us",
+   "description": "Stay connected to what matters most with home and business security solutions that keep you aware and protected.",
+   "category": "Electronics",
+   "offeredProducts": "IP Security System; IP Security Cameras; Security NVR; Wi-Fi Security Cameras; Junction Boxes; Mounts and Brackets; Analog Security System; Wire-Free Security Cameras",
+   "country": "US",
+   "region": "North America",
    "delivery": "shipping"
   },
   {
