@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T09:32:41.795Z",
- "probed": 282137,
+ "generated": "2026-12-27T10:08:27.884Z",
+ "probed": 282170,
  "counts": {
-  "ucp": 11002,
-  "blocked": 30474,
-  "no-profile": 154702,
+  "ucp": 11004,
+  "blocked": 30476,
+  "no-profile": 154729,
   "throttled": 119,
-  "unreachable": 85840
+  "unreachable": 85842
  },
  "shops": [
   {
@@ -242656,6 +242656,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "lorex.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-US",
+   "profileUrl": "https://lorex.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://stg-lorex-us.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-us",
+   "description": "Stay connected to what matters most with home and business security solutions that keep you aware and protected.",
+   "category": "Electronics",
+   "offeredProducts": "IP Security System; IP Security Cameras; Security NVR; Wi-Fi Security Cameras; Junction Boxes; Mounts and Brackets; Analog Security System; Wire-Free Security Cameras",
+   "country": "US",
+   "region": "North America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "lori.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -376412,6 +376459,35 @@
    "offeredProducts": "",
    "country": "CZ",
    "region": "Central & Eastern Europe",
+   "delivery": ""
+  },
+  {
+   "domain": "shop.mango.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://shop.mango.com/.well-known/ucp",
+   "version": "2026-04-08",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "rest"
+   ],
+   "endpoints": [
+    "https://api.shop.mango.com/ncs/shopping-cart/ucp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-ad",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
    "delivery": ""
   },
   {
