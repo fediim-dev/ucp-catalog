@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T09:32:41.795Z",
- "probed": 282137,
+ "generated": "2026-12-28T14:12:20.363Z",
+ "probed": 282184,
  "counts": {
-  "ucp": 11002,
-  "blocked": 30474,
-  "no-profile": 154702,
+  "ucp": 11006,
+  "blocked": 30479,
+  "no-profile": 154737,
   "throttled": 119,
-  "unreachable": 85840
+  "unreachable": 85843
  },
  "shops": [
   {
@@ -23895,6 +23895,53 @@
    "offeredProducts": "null; Accessoires; Strick; Jersey Shirts; Jacken/Outerwear; Sweats; Hosen; Sonstiges",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "armenianspiritstore.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://armenianspiritstore.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://armenianspirit.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-am",
+   "description": "This Armenian jewelry artisan shop features a selection of modern and vintage inspired traditional ethnic jewelry, crafted from high-quality silver sterling 925. We also sell woolen Slavic shawls, ethnic carpets and Harry Potter collectible books.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "",
+   "country": "AM",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -242656,6 +242703,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "lorex.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-US",
+   "profileUrl": "https://lorex.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://stg-lorex-us.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-us",
+   "description": "Stay connected to what matters most with home and business security solutions that keep you aware and protected.",
+   "category": "Electronics",
+   "offeredProducts": "IP Security System; IP Security Cameras; Security NVR; Wi-Fi Security Cameras; Junction Boxes; Mounts and Brackets; Analog Security System; Wire-Free Security Cameras",
+   "country": "US",
+   "region": "North America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "lori.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -376415,6 +376509,35 @@
    "delivery": ""
   },
   {
+   "domain": "shop.mango.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://shop.mango.com/.well-known/ucp",
+   "version": "2026-04-08",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "rest"
+   ],
+   "endpoints": [
+    "https://api.shop.mango.com/ncs/shopping-cart/ucp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-ad",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": ""
+  },
+  {
    "domain": "shop.mizujin.co.jp",
    "status": "ucp",
    "platform": "Shopify",
@@ -377527,6 +377650,49 @@
    "offeredProducts": "SEGTUKAI / Visi segtukai; GUMELĖS / Natūralaus šilko gumelės; “Kap kap”; Plaukų šepečiai; Swarovski auskarai; GUMELĖS / Armani “šilko”, satino, veliūro",
    "country": "LT",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "shopchobs.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://shopchobs.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://chobs-shop.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-am",
+   "description": "Chob's official online storefront.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AM",
+   "region": "",
    "delivery": "shipping"
   },
   {
