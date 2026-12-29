@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T09:32:41.795Z",
- "probed": 282137,
+ "generated": "2026-12-29T14:12:42.881Z",
+ "probed": 282273,
  "counts": {
-  "ucp": 11002,
-  "blocked": 30474,
-  "no-profile": 154702,
+  "ucp": 11037,
+  "blocked": 30481,
+  "no-profile": 154792,
   "throttled": 119,
-  "unreachable": 85840
+  "unreachable": 85844
  },
  "shops": [
   {
@@ -3280,6 +3280,49 @@
    "offeredProducts": "Sheepskin; Ford Galaxy (2006-2015); Ford Galaxy (2015-2023); Ford S-Max (2006-2015); Ford S-Max (2015-2019); Ford S-Max (2019-2023)",
    "country": "LT",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "aabacus.tech",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "az-AZ",
+   "profileUrl": "https://aabacus.tech/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://aabacus-tech.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "AaBaCus Tech üçün sənaye kompüterləri və rabitə avadanlığı ilə təmin edir müxtəlif sənaye sahələri, istehsalın avtomatlaşdırılması və IIoT.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -6892,6 +6935,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "africa-blessings.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://africa-blessings.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://k7rtdu-6v.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Looking for unique and heartfelt greetings that bring joy and laughter? Our Africa Greeting Videos are the perfect choice! Whether it’s a funny video from Africa, heartfelt birthday wishes from Africa, or vibrant dance greetings from the heart of the continent, we’ve got you covered. Personalize gre",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GB",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "africaimports.com",
    "status": "ucp",
    "platform": "",
@@ -8667,6 +8757,49 @@
    "offeredProducts": "Fleshlight Fantasy GO Kayo Kure masturbatorius su diskretišku dėklu ir tekstūra; Pretty Love Jolyon minkštas realistinis TPE dildo su reguliuojamais dirželiais; Pretty Love Tommy RealDeal – realistinis vibratorius su judesiu ir vibracija; Pretty Love Jonathan RealDeal realistinis vibratorius su siur",
    "country": "LT",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "aiwibi.az",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "az-AZ",
+   "profileUrl": "https://aiwibi.az/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://pcuhkg-ta.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Aiwibi Azerbaijan",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -14974,6 +15107,49 @@
    "offeredProducts": "Perfume; Earrings; Bracelets; Hand Chains; Jewellery Sets; Perfume Gift Set; Bangles; Rings",
    "country": "PK",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "ameliebaku.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-US",
+   "profileUrl": "https://ameliebaku.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://ameliebaku.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Haute couture Amelie based in Azerbaijan, Baku, dresses, wedding dress, gown, couture, haute couture, designer clothing",
+   "category": "Apparel & footwear",
+   "offeredProducts": "",
+   "country": "US",
+   "region": "North America",
    "delivery": "shipping"
   },
   {
@@ -23898,6 +24074,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "armenianspiritstore.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://armenianspiritstore.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://armenianspirit.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-am",
+   "description": "This Armenian jewelry artisan shop features a selection of modern and vintage inspired traditional ethnic jewelry, crafted from high-quality silver sterling 925. We also sell woolen Slavic shawls, ethnic carpets and Harry Potter collectible books.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "",
+   "country": "AM",
+   "region": "",
+   "delivery": "shipping"
+  },
+  {
    "domain": "armodd.bg",
    "status": "ucp",
    "platform": "Shoptet",
@@ -29833,6 +30056,53 @@
    "offeredProducts": "Bedlinen Set; Tea Towel; Pillowcase Set; Basket; Pillowcase; Hand & Body Set; Platter; Quilt Cover",
    "country": "AU",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "auramaternity.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://auramaternity.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://fc15e5.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Ultra-soft over-bump cotton briefs, nursing bras & leggings for every trimester. Free size exchanges, plus free shipping over $35. Shop Aura Maternity.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "US",
+   "region": "North America",
    "delivery": "shipping"
   },
   {
@@ -38793,6 +39063,49 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "baxshshop.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://baxshshop.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://rka8yk-1u.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Baxshshop.com",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FR",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "baybee.co.in",
@@ -70472,6 +70785,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "carhobie.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-AZ",
+   "profileUrl": "https://carhobie.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://zri1sy-ty.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "TheCarHobie",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
+   "delivery": "shipping"
+  },
+  {
    "domain": "carlafernandez.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -73481,6 +73837,53 @@
    "offeredProducts": "Skateboard Deck; Skateboard Complete; Shoes; Hidden Variant; Hardware; Fingerboards & Handboards; Hoodie; Skate Bundles",
    "country": "US",
    "region": "North America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "ccsglobalparts.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://ccsglobalparts.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kt26y6-fh.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Custom steering wheels and accessories for BMW, made to order. Free worldwide shipping, duties and taxes included. We confirm fit before you pay. 1-year warranty.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GB",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -77850,6 +78253,49 @@
    "delivery": ""
   },
   {
+   "domain": "chocoodad.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "az-AZ",
+   "profileUrl": "https://chocoodad.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://jf94yd-z1.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Chocoodad is a family-owned chocolate gifting brand specializing in premium personalized chocolate gifts for weddings, engagements, birthdays, and baby celebrations. We create elegant, custom-made chocolates designed to become a meaningful part of life’s most important moments.",
+   "category": "Food & drink",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
+   "delivery": "shipping"
+  },
+  {
    "domain": "choetech.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -81564,6 +82010,53 @@
    "description": "Schöne und hochwertige Hundemäntel, Hundebetten, Hundeleinen, Halsbänder, Geschirre und mehr von CLOUD7 mit Fokus auf Design, Qualität & Nachhaltigkeit.",
    "category": "",
    "offeredProducts": "Hundebekleidung; Gassi gehen; Zubehör; Schlafen; Transport",
+   "country": "DE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "cloudart.shop",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://cloudart.shop/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://tsy010-cg.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Cloud Art",
+   "category": "Books, art & hobby",
+   "offeredProducts": "",
    "country": "DE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
@@ -87130,6 +87623,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "cosmendy.az",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "az-AZ",
+   "profileUrl": "https://cosmendy.az/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://965703-36.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Koreya bədən baxımı kosmetikasının markaları. 24 saat ərzində evə çatdırılma. Bütün kosmetik məhsullar yüksək keyfiyyətdə və originaldır.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
+   "delivery": "shipping"
+  },
+  {
    "domain": "cosmeticos.ro",
    "status": "ucp",
    "platform": "Shopify",
@@ -89392,6 +89928,49 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "crazyzombie.store",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://crazyzombie.store/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://npgb01-qj.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "CrazyZombie.us1",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
+   "delivery": "shipping"
   },
   {
    "domain": "crbnpickleball.com",
@@ -124007,6 +124586,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "emporium.az",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "az-AZ",
+   "profileUrl": "https://emporium.az/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://8sprw0-b0.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Shop designer clothing, bags, shoes, beauty and fragrances from the world's leading designers at Emporium, Baku. Discover new arrivals online.",
+   "category": "Beauty & personal care",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
+   "delivery": "shipping"
+  },
+  {
    "domain": "empty.seoul.kr",
    "status": "ucp",
    "platform": "",
@@ -139700,6 +140326,53 @@
    "offeredProducts": "",
    "country": "JP",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "fightingfilms.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://fightingfilms.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://fighting-films.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "The World's leading supplier of judo videos, judo books, judo gis and kimonos, judo tatami, judo accessories, judo clothing, face masks and Koka Kids Judo Magazine, Fighting Films. judo mats, judo kits, judogi, kids, martial arts belts, uniforms, judo uniform. clothes, t-shirts, hoodies, rash guards",
+   "category": "Baby, kids & toys",
+   "offeredProducts": "",
+   "country": "GB",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -157358,6 +158031,53 @@
    "category": "",
    "offeredProducts": "Bundle; Black Month Paket; Schlagschrauber",
    "country": "DE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "gla-ce.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fr-FR",
+   "profileUrl": "https://gla-ce.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://glace-by-romy.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "🦋 Si tu cherches des bijoux, du prêt à porter et des accessoires jolis et accessibles, alors tu es au bon endroit. Glacé est fait pour toi !",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FR",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -180705,6 +181425,49 @@
    "delivery": ""
   },
   {
+   "domain": "home-turko.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "tr-TR",
+   "profileUrl": "https://home-turko.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://2498f6-2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "El yapımı doğal jüt halı, kilim, kapı önü paspası, çamaşır sepeti ve dekorasyon ürünleri. 500 TL üzeri ücretsiz kargo, 14 gün içinde kolay iade.",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "Supla Runner; Banyo Paspasları; Jüt Halı Kilim; Kapı Önü Paspas; Kapı Stoperi; Duvar Süsü; Evcil Hayvan Mama Kabı Seti; Kadın Çanta",
+   "country": "TR",
+   "region": "Middle East & Africa",
+   "delivery": "shipping"
+  },
+  {
    "domain": "home.rosylily.co.jp",
    "status": "ucp",
    "platform": "Shopify",
@@ -181580,6 +182343,49 @@
    "offeredProducts": "Heavy; Light",
    "country": "IN",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "hometurko.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "tr-TR",
+   "profileUrl": "https://hometurko.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://2498f6-2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "El yapımı doğal jüt halı, kilim, kapı önü paspası, çamaşır sepeti ve dekorasyon ürünleri. 500 TL üzeri ücretsiz kargo, 14 gün içinde kolay iade.",
+   "category": "Home, furniture & garden",
+   "offeredProducts": "",
+   "country": "TR",
+   "region": "Middle East & Africa",
    "delivery": "shipping"
   },
   {
@@ -187891,6 +188697,49 @@
    "offeredProducts": "Skis; skis; Softgoods; Accessories; Artwork; Bindings; Retail",
    "country": "US",
    "region": "North America",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "icgsupply.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-AZ",
+   "profileUrl": "https://icgsupply.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://icg-supply.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Bakıda kabel və naqillər, IEK elektrik avadanlıqları, avtomatika və LED işıqlandırma. Pərakəndə və topdansatış, layihələr üçün məhsul seçimi və DIALux hesablaması. 1000VOLT by ICG Supply.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -224736,6 +225585,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "laboutiquedegregguillotin.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "fr-GB",
+   "profileUrl": "https://laboutiquedegregguillotin.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://gregguillotin.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Tous les personnages phares de Greg Guillotin et leurs expressions ont maintenant leur boutique de vêtements : laboutiquedegregguillotin.com ! Tu peux soutenir Greg et son équipe en achetant ici des produits qui te font kiffer. Carré.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FR",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "laboutiquedubracelet.fr",
    "status": "ucp",
    "platform": "Shopify",
@@ -242653,6 +243549,53 @@
    "offeredProducts": "Rajstopy > Wzorzyste/Fashion; Skarpetki > Wzorzyste/Fashion; Rajstopy > Koronkowe; Pończochy > Samonośne; Rajstopy > Kabaretki; Legginsy > Sportowe; Rajstopy > Ciepłe/Zimowe; Rajstopy > Klasyczne",
    "country": "PL",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "lorex.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-US",
+   "profileUrl": "https://lorex.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://stg-lorex-us.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "world-us",
+   "description": "Stay connected to what matters most with home and business security solutions that keep you aware and protected.",
+   "category": "Electronics",
+   "offeredProducts": "IP Security System; IP Security Cameras; Security NVR; Wi-Fi Security Cameras; Junction Boxes; Mounts and Brackets; Analog Security System; Wire-Free Security Cameras",
+   "country": "US",
+   "region": "North America",
    "delivery": "shipping"
   },
   {
@@ -261120,6 +262063,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "mazarineofficial.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://mazarineofficial.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://ax4vtf-gq.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Mazarine Official - Luxury Ready-to-Wear Slow Fashion Brand",
+   "category": "Apparel & footwear",
+   "offeredProducts": "",
+   "country": "AE",
+   "region": "Middle East & Africa",
+   "delivery": "shipping"
+  },
+  {
    "domain": "mbasics.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -271058,6 +272048,51 @@
    "offeredProducts": "",
    "country": "NL",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "mirvarist.az",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-AZ",
+   "profileUrl": "https://mirvarist.az/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://mirvarist.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Təbii mirvarilər, S925 əyar italyan gümüşü və 585 əyarlı qızıl zinət əşyalarının satışı. Boyunbağı, sırğa, qolbaq, üzük, dəst, broş, bürc kulonlar, hərf kulonlar, saatlar.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -307107,6 +308142,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "omid.az",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "az-AZ",
+   "profileUrl": "https://omid.az/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://eug2ss-0m.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Azərbaycanın tikinti materialları və məişət texnikası üzrə etibarlı mağazası. Divar kağızları, alətlər, boya, santexnika ləvazimatları və daha çoxunu münasib qiymətlərlə onlayn alın. Keyfiyyətli məhsullar və peşəkar xidmət!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
+   "delivery": "shipping"
+  },
+  {
    "domain": "omii.pk",
    "status": "ucp",
    "platform": "Shopify",
@@ -342441,6 +343519,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "pulblok.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://pulblok.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://a02jfx-js.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GB",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "pullup-dip.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -345406,6 +346531,49 @@
    "offeredProducts": "T-Shirt; Boardshorts; Swim Trunks; Rashguard; Hat; Tank; Shirt; Bags",
    "country": "AU",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "quins-solutions-az.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "az-AZ",
+   "profileUrl": "https://quins-solutions-az.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://rrajpy-qk.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Ləkə, məsamə, sıxlıq itkisi və saç zədələnməsi kimi problemlərə görə dəri və saç baxım məhsulları: Quins Derm və Ladymor. Bütün Azərbaycana pulsuz çatdırılma, 14 gün asan qaytarma.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -359237,6 +360405,49 @@
    "offeredProducts": "Toe Nails",
    "country": "FR",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "royal.az",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "az-AZ",
+   "profileUrl": "https://royal.az/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://txkhqf-cf.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Azərbaycanın ən böyük və birinci musiqi alətləri mağazası. Piano satışı, Gitara satışı, Skripka satışı, digər musiqi alətlərinin münasib qiymətdə satışı Royal",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -376415,6 +377626,35 @@
    "delivery": ""
   },
   {
+   "domain": "shop.mango.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://shop.mango.com/.well-known/ucp",
+   "version": "2026-04-08",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "rest"
+   ],
+   "endpoints": [
+    "https://api.shop.mango.com/ncs/shopping-cart/ucp"
+   ],
+   "capabilities": [
+    "dev.ucp.shopping.cart"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-ad",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": ""
+  },
+  {
    "domain": "shop.mizujin.co.jp",
    "status": "ucp",
    "platform": "Shopify",
@@ -377527,6 +378767,49 @@
    "offeredProducts": "SEGTUKAI / Visi segtukai; GUMELĖS / Natūralaus šilko gumelės; “Kap kap”; Plaukų šepečiai; Swarovski auskarai; GUMELĖS / Armani “šilko”, satino, veliūro",
    "country": "LT",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "shopchobs.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://shopchobs.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://chobs-shop.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-am",
+   "description": "Chob's official online storefront.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AM",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -382153,6 +383436,53 @@
    "offeredProducts": "Sandal; Court; Flats; ShortBoot; Wedge; TallBoot; Heels; Accessories",
    "country": "AU",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "sirinnur.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://sirinnur.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://mpbmmw-f4.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Frische Baklava & Paxlava kaufen – handgemachte aserbaidschanische & kaukasische Süßigkeiten direkt aus Deutschland. Jetzt online bestellen – schnelle Lieferung!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "DE",
+   "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
   {
@@ -434743,6 +436073,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "trendmallar.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-AZ",
+   "profileUrl": "https://trendmallar.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://hiafyc-bp.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Trend Mallar ilə ən yeni və ən çox satılan trend məhsullar bir ünvanda! Ev, mətbəx, texnologiya və praktik həyat məhsullarını sərfəli qiymətlərlə kəşf edin. Qapıda ödəniş rahatlığı, təhlükəsiz alış-veriş və tez çatdırılma ilə sifarişiniz qapınızda. Trendmallar.com-da fürsətləri qaçırmayın!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
+   "delivery": "shipping"
+  },
+  {
    "domain": "trendmoebel24.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -436696,6 +438069,49 @@
    "offeredProducts": "Rings",
    "country": "IN",
    "region": "Asia-Pacific",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "truefittandhill.az",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "az-AZ",
+   "profileUrl": "https://truefittandhill.az/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://339789-2.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "truefittandhill.az",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -462671,6 +464087,50 @@
    "delivery": "shipping"
   },
   {
+   "domain": "webwexcellence.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://webwexcellence.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://webwexcellence.com/_app/ucp",
+    "https://webwexcellence.com/_app/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [
+    "com.apple.pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "اكتشف مجموعة مميزة من تيشيرتات الأندية السعودية الأصلية الهدايا الفاخرة وإكسسوارات السيارات متجر التميز يوفر لك جودة عالية أسعار منافسة وتوصيل سريع داخل السعودية ودول الخليج",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": ""
+  },
+  {
    "domain": "wedgwood.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -474552,6 +476012,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "yoxyox.az",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "tr-US",
+   "profileUrl": "https://yoxyox.az/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://vr8di0-ak.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "YoxYox.az – Yalnız orijinal geyim, elektronika, gözəllik, ev-mətbəx və daha çoxu. 100+ brend bir yerdə. Amerikadan Azərbaycana sürətli çatdırılma və etibarlı ödəniş.",
+   "category": "Electronics",
+   "offeredProducts": "",
+   "country": "US",
+   "region": "North America",
+   "delivery": "shipping"
+  },
+  {
    "domain": "yse-paris.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -475254,6 +476761,49 @@
    "country": "PL",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "zafirabag.shop",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-AZ",
+   "profileUrl": "https://zafirabag.shop/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://i0zgrw-gr.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-az",
+   "description": "Bakıda qadın çantaları: çiyin, çarpaz, əl və mini çantalar. Online sifariş, qapıda ödəniş. ZAFİRA ilə şıq seçim edin.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "AZ",
+   "region": "",
+   "delivery": "shipping"
   },
   {
    "domain": "zagbijoux.fr",
