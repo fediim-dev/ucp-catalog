@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T09:57:21.193Z",
- "probed": 282280,
+ "generated": "2027-01-01T11:44:30.426Z",
+ "probed": 282342,
  "counts": {
-  "ucp": 11040,
-  "blocked": 30483,
-  "no-profile": 154793,
+  "ucp": 11053,
+  "blocked": 30490,
+  "no-profile": 154828,
   "throttled": 119,
-  "unreachable": 85845
+  "unreachable": 85852
  },
  "shops": [
   {
@@ -108527,6 +108527,55 @@
    "delivery": "shipping"
   },
   {
+   "domain": "doonails.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "de-DE",
+   "profileUrl": "https://doonails.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://doonails.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-cy",
+   "description": "Salon-Maniküre in unter 15 Minuten – ganz ohne Nagelstudio. Entdecke Press Ons und UV Nagelfolien von DOONAILS: bis zu 3 Wochen Halt, HEMA-frei und schonend für deine Naturnägel. Über 1.000.000+ zufriedene Kundinnen. Kostenloser Versand ab 49 €. 30 Tage Geld-zurück-Garantie. ➡️ Jetzt entdecken!",
+   "category": "",
+   "offeredProducts": "",
+   "country": "CY",
+   "region": "Southern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "dooney.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -120549,6 +120598,49 @@
    "delivery": "pickup; shipping"
   },
   {
+   "domain": "electroshock.com.cy",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-CY",
+   "profileUrl": "https://electroshock.com.cy/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://electroshock-3241.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-cy",
+   "description": "Cheap Smart phones accessories and gadgets Cyprus Shop, charging cables, wireless speakers, mobile car holder, memory stick, charge plugs, mobile phone tripods, computer peripherals, hoco earphones, wireless earphones, earphones, gaming head sets, headphones, printer inks, hp printer ink, printer to",
+   "category": "Electronics",
+   "offeredProducts": "",
+   "country": "CY",
+   "region": "Southern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "elegantneastylove.cz",
    "status": "ucp",
    "platform": "Shoptet",
@@ -124437,6 +124529,55 @@
    "category": "Pets",
    "offeredProducts": "emmiZyme + Mikrofaser Handtuch; emmiZyme + Dentalspray HappyDENT + Kuscheltier Happy; emmi-pet NEO x Luftreiniger Set UK; emmi-pet NEO x Luftreiniger Set; emmi-pet 2.0 Zahn- und Fellpflege-Set UK",
    "country": "DE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "emmystore.ee",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "et-EE",
+   "profileUrl": "https://emmystore.ee/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://emmy-clothing.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ee",
+   "description": "Tiimimme Lohjalla tarkistaa jokaisen tuotteen. Löydä second hand -merkkivaatteita, kenkiä ja asusteita koko perheelle – tai lähetä omasi myytäväksi. Me hoidamme loput.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "FI",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
@@ -180045,6 +180186,48 @@
    "delivery": "shipping"
   },
   {
+   "domain": "hobbmart.com.hk",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://hobbmart.com.hk/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://hobbmart.com.hk/apis/ucp",
+    "https://hobbmart.com.hk/apis/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment"
+   ],
+   "paymentHandlers": [
+    "dev.boutir.payment.bank_transfer",
+    "dev.boutir.payment.customized.pm_5723347561611264"
+   ],
+   "type": "shop",
+   "list": "world-hk",
+   "description": "貿易公司旗下網站💥所有產品接受批發及零售，接受全球運送🌎。歡迎各公司團體、教育機構、NGO Organisation 訂購/批發。 有關合作、產品邀約，請Email : cs@hobbmart.com.hk 或 whatsapp 69388829",
+   "category": "",
+   "offeredProducts": "",
+   "country": "HK",
+   "region": "Asia-Pacific",
+   "delivery": ""
+  },
+  {
    "domain": "hobby-horse.cz",
    "status": "ucp",
    "platform": "Shopify",
@@ -196952,6 +197135,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "isports.dk",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "da-DK",
+   "profileUrl": "https://isports.dk/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://workouthjem.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-dk",
+   "description": "Hos isports.dk sparer du altid op til 80 % på alle varer. Fodboldtrøjer til børn og unge, massageudstyr, billigt træningsudstyr og LED-lyskæder. E-mærket webshop. Leveringstid: 1 hverdag.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "DK",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "isseymiyake.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -197591,6 +197817,49 @@
    "offeredProducts": "iMac 24\" M6; AirPods náhradné diely; MacBook Air 13\" M5; MacBook Neo; Slúchadlá; Mac Studio M5 Ultra; Obaly a kryty; Napájacie adaptéry",
    "country": "SK",
    "region": "Central & Eastern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "isurve.ge",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "ka-GE",
+   "profileUrl": "https://isurve.ge/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://matrixtools.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-ge",
+   "description": "საუკეთესო ფასად, განვადებით და ფასდაკლებით ონლაინ მაღაზია Isurve.ge-ზე: საოჯახო ტექნიკა, ლეპტოპები, ტელევიზორები, ქვაბების ნაკრები, აუზები, ნაძვის ხეები, ინსტრუმენტების ნაკრებები, ელექტრო ტექნიკა, თავის მოვლის საშუალებები, ავტომობილის აქსესუარები, საბავშვო ნივთები და ჭურჭელი",
+   "category": "",
+   "offeredProducts": "ავეჯი; ქალი; რბილი ავეჯი; ორივე; კაცი",
+   "country": "GE",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -222547,6 +222816,49 @@
    "offeredProducts": "Bundle; Pferdebürste",
    "country": "DE",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "krivi.ge",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://krivi.ge/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://297190.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-ge",
+   "description": "Adidas Combat ოფიციალური დისტრიბუტორი საქართველოში. ორიგინალი ძიუდო, BJJ, კარატეს კიმონოები, კრივის და MMA აღჭურვილობა.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "GE",
+   "region": "",
    "delivery": "shipping"
   },
   {
@@ -347233,6 +347545,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "radiacode.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://radiacode.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://x1uvnu-tw.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-cy",
+   "description": "Explore the full Radiacode lineup: 100 Series spectrometers for discovery and the new Radiacode Zero high-range detector. Pocket-sized, app-connected, up to 20 times faster than regular Geiger counters.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "CY",
+   "region": "Southern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "radianne.jp",
    "status": "ucp",
    "platform": "Shopify",
@@ -352249,6 +352608,53 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "rehband.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-ZW",
+   "profileUrl": "https://rehband.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://c4031f-e7.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-cy",
+   "description": "Official Rehband store: 7 mm knee sleeves for lifting, volleyball & handball knee pads, elbow & wrist supports. Swedish design since 1955.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "CY",
+   "region": "Southern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "reidandtaylor.in",
@@ -393260,6 +393666,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "sommerswim.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://sommerswim.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://sommerusa.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-cy",
+   "description": "Shop bikini swimwear, beachwear and resort wear by Sommer Swim. Explore designer bikinis, bikini sets and one-piece swimsuits crafted for modern summer escapes. FREE SHIPPING on Orders Over $250.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "",
+   "country": "CY",
+   "region": "Southern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "sondeflor.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -402091,6 +402544,49 @@
    "offeredProducts": "CXEVALO Pferdepflege; CANELO Hundepflege; Geschenksets; CXEVALO Stallbedarf; Geschenkgutschein",
    "country": "AT",
    "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "stemtoy.com.hk",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "zh-TW",
+   "profileUrl": "https://stemtoy.com.hk/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://kidrise.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "world-hk",
+   "description": "🇭🇰香港童樂高飛Kidrise🔬有感兒童幼兒玩具是孩子STEM教育最好的夥伴，🔭通過實驗、搭建、編程STEM產品等👪STEAM科學玩具、小朋友玩具、STEM積木玩具、數學玩具、機器人STEM玩具車、早教啟發蒙特梭利教具的過程中🧲學習科學、技術、工程、數學，為孩子打好數理基礎，助長大腦邏輯發展，使孩子領先接觸STEM（STEAM)教育，快人一步。",
+   "category": "",
+   "offeredProducts": "卡牌遊戲; STEM玩具; 桌上遊戲; 蒙特梭利玩具; 解謎遊戲; 技巧桌遊; 聚會遊戲; 棋片策略遊戲",
+   "country": "HK",
+   "region": "Asia-Pacific",
    "delivery": "shipping"
   },
   {
@@ -456404,6 +456900,53 @@
    "delivery": "shipping"
   },
   {
+   "domain": "vionentus.com",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://vionentus.com/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://ca0992.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-cy",
+   "description": "Slim leather, AirTag and MagSafe wallets, screen protectors and Apple Watch bands. Free US shipping, 100-day returns, lifetime warranty.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "CY",
+   "region": "Southern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "viorica.md",
    "status": "ucp",
    "platform": "Shopify",
@@ -471785,6 +472328,43 @@
    "country": "GB",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
+  },
+  {
+   "domain": "wulflund.com",
+   "status": "ucp",
+   "platform": "",
+   "language": "",
+   "profileUrl": "https://www.wulflund.com/.well-known/ucp",
+   "version": "2026-04-08",
+   "services": [
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "mcp",
+    "rest"
+   ],
+   "endpoints": [
+    "https://www.wulflund.com/_/mcp",
+    "https://www.wulflund.com/_/ucp"
+   ],
+   "capabilities": [
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.checkout.discount",
+    "dev.ucp.shopping.checkout.fulfillment",
+    "dev.ucp.shopping.order"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-cz",
+   "description": "",
+   "category": "",
+   "offeredProducts": "",
+   "country": "",
+   "region": "",
+   "delivery": ""
   },
   {
    "domain": "wunderwelt.jp",
