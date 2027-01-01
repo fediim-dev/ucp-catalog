@@ -25,3 +25,8 @@ temu.com
 aliexpress.com
 pharmacy-medi-market.be
 pharmacodel.com
+
+# searched 2026-12-26
+amazon.fr
+2ememain.be
+hubo.be
