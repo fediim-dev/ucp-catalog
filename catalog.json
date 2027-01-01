@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-01T11:46:27.983Z",
- "probed": 282342,
+ "generated": "2027-01-01T14:11:43.097Z",
+ "probed": 282343,
  "counts": {
   "ucp": 11053,
   "blocked": 30490,
-  "no-profile": 154828,
+  "no-profile": 154829,
   "throttled": 119,
   "unreachable": 85852
  },
