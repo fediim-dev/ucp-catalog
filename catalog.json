@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T11:46:27.983Z",
- "probed": 282342,
+ "generated": "2027-01-02T10:13:25.215Z",
+ "probed": 282358,
  "counts": {
-  "ucp": 11053,
+  "ucp": 11059,
   "blocked": 30490,
-  "no-profile": 154828,
+  "no-profile": 154835,
   "throttled": 119,
-  "unreachable": 85852
+  "unreachable": 85855
  },
  "shops": [
   {
@@ -126026,6 +126026,51 @@
    "delivery": "shipping"
   },
   {
+   "domain": "epal.is",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "is-IS",
+   "profileUrl": "https://epal.is/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://vmjzpc-y0.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-is",
+   "description": "Epal er hönnunarverslun síðan 1975 með húsgögn, ljós og gjafavöru frá fremstu hönnuðum heims og íslenskri hönnun. Vefverslun og fimm verslanir.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "IS",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "epicgardening.com",
    "status": "ucp",
    "platform": "Shopify",
@@ -179959,6 +180004,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "hjarn.is",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-IS",
+   "profileUrl": "https://hjarn.is/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://regnstore.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-is",
+   "description": "Hjarn er netverslun með vandaðar og fallegar vörur fyrir heimilið og börnin.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "IS",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "hmf.de",
    "status": "ucp",
    "platform": "Shopify",
@@ -203763,6 +203851,53 @@
    "country": "CZ",
    "region": "Central & Eastern Europe",
    "delivery": ""
+  },
+  {
+   "domain": "jiminy.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-IE",
+   "profileUrl": "https://jiminy.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://jiminy-ie.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "Ireland's eco-friendly toy store for kids. Wooden toys, jigsaws, balance boards, arts, crafts, bubbles, face paints, parties. Non-toxic, plastic-free, sustainable.",
+   "category": "Baby, kids & toys",
+   "offeredProducts": "",
+   "country": "IE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
   },
   {
    "domain": "jimmyfairly.com",
@@ -338783,6 +338918,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "prentsmidur.is",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "is-IS",
+   "profileUrl": "https://prentsmidur.is/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://prentsmidur.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-is",
+   "description": "Vefverslun með mikið úrval af fallegum og einföldum skipulagsvörum",
+   "category": "",
+   "offeredProducts": "",
+   "country": "IS",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "prepmymeal.fr",
    "status": "ucp",
    "platform": "Shopify",
@@ -390925,6 +391103,49 @@
    "delivery": "shipping"
   },
   {
+   "domain": "snuran.is",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "is-IS",
+   "profileUrl": "https://snuran.is/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://snuran-is.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [],
+   "type": "shop",
+   "list": "eu-is",
+   "description": "Snúran er netverslun og verslun. Markmið Snúrunnar er að bjóða ávallt viðskiptavinum sínum upp á hágæðavörur. Allt fyrir heimilið.",
+   "category": "",
+   "offeredProducts": "",
+   "country": "IS",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
    "domain": "snusvikings.co.uk",
    "status": "ucp",
    "platform": "Shopify",
@@ -414246,6 +414467,55 @@
    "category": "Food & drink",
    "offeredProducts": "Snacks für Hunde; Trockenfutter für Hunde; Nahrungsergänzungsmittel; Nassfutter für Hunde; Futter-Topping; Leckerli für Hunde; Futtertube für Hunde; Nassfutter für Katzen",
    "country": "DE",
+   "region": "Western & Northern Europe",
+   "delivery": "shipping"
+  },
+  {
+   "domain": "talesfortadpoles.ie",
+   "status": "ucp",
+   "platform": "Shopify",
+   "language": "en-GB",
+   "profileUrl": "https://talesfortadpoles.ie/.well-known/ucp",
+   "version": "2026-08-25",
+   "services": [
+    "dev.ucp.common",
+    "dev.ucp.shopping"
+   ],
+   "transports": [
+    "embedded",
+    "mcp"
+   ],
+   "endpoints": [
+    "https://tales-for-tadpoles.myshopify.com/api/ucp/mcp"
+   ],
+   "capabilities": [
+    "dev.shopify.catalog",
+    "dev.shopify.shopping.declared_fields",
+    "dev.ucp.common.ask",
+    "dev.ucp.common.identity_linking",
+    "dev.ucp.common.location.lookup",
+    "dev.ucp.common.location.search",
+    "dev.ucp.shopping.buyer_consent",
+    "dev.ucp.shopping.cart",
+    "dev.ucp.shopping.catalog.lookup",
+    "dev.ucp.shopping.catalog.search",
+    "dev.ucp.shopping.checkout",
+    "dev.ucp.shopping.discount",
+    "dev.ucp.shopping.fulfillment",
+    "dev.ucp.shopping.order",
+    "dev.ucp.shopping.permalink"
+   ],
+   "paymentHandlers": [
+    "com.google.pay",
+    "dev.shopify.card",
+    "dev.shopify.shop_pay"
+   ],
+   "type": "shop",
+   "list": "eu-ie",
+   "description": "A celebration of children's book illustration. We sell beautiful books, stationery and prints - perfect gifts for both children and adults alike.",
+   "category": "Books, art & hobby",
+   "offeredProducts": "",
+   "country": "IE",
    "region": "Western & Northern Europe",
    "delivery": "shipping"
   },
