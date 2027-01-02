@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T10:13:25.215Z",
- "probed": 282358,
+ "generated": "2027-01-02T14:12:14.814Z",
+ "probed": 282364,
  "counts": {
   "ucp": 11059,
-  "blocked": 30490,
-  "no-profile": 154835,
+  "blocked": 30491,
+  "no-profile": 154839,
   "throttled": 119,
-  "unreachable": 85855
+  "unreachable": 85856
  },
  "shops": [
   {
